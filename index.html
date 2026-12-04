@@ -12,6 +12,7 @@
 <body>
 <p>GovTec, the Governance &amp; Technology Centre, is at <a href="https://govtec.org/">govtec.org</a>.</p>
 <!-- This branch only holds the Netlify Forms definitions for govtec.netlify.app: the forms on govtec.org post here. Field names must match app.js. -->
+<!-- Netlify Forms: static copy of the writeup form so Netlify registers it at deploy. The visible form is drawn by app.js with the same field names. -->
 <form name="writeup" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" hidden>
   <input type="hidden" name="form-name" value="writeup">
   <input type="hidden" name="subject" value="New writeup for GovTec (%{submissionId})">
@@ -21,6 +22,17 @@
   <input name="title" type="text"><select name="theme"><option>x</option></select><textarea name="summary"></textarea>
   <input name="writeup_file" type="file"><input name="photo" type="file">
   <input name="consent_original" type="checkbox"><input name="consent_publish" type="checkbox">
+</form>
+
+<!-- Netlify Forms: static copies of the Consulting Desk and contact forms (drawn by app.js with the same field names). -->
+<form name="consulting" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="consulting"><input type="hidden" name="subject" value="GovTec Consulting Desk request (%{submissionId})">
+  <input name="bot-field"><input name="name" type="text"><input name="organisation" type="text"><input name="email" type="email">
+  <select name="deliverable"><option>x</option></select><input name="country" type="text"><select name="needed_by"><option>x</option></select><textarea name="brief"></textarea>
+</form>
+<form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="contact"><input type="hidden" name="subject" value="GovTec contact form (%{submissionId})">
+  <input name="bot-field"><select name="topic"><option>x</option></select><input name="email" type="email"><textarea name="message"></textarea>
 </form>
 </body>
 </html>
