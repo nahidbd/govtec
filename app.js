@@ -1143,13 +1143,13 @@ document.addEventListener('input', e => {
   const k = e.target.dataset && e.target.dataset.input; if (!k) return;
   st[k] = e.target.value; rerenderKeepFocus(e.target.id);
 });
-/* Consulting and contact forms: stored by Netlify Forms on the original Netlify address (wherever the site is hosted),
+/* Consulting and contact forms: stored by Netlify Forms on govtec.netlify.app (wherever the site is hosted),
    which emails each submission to hello@synapseconsulting.services. */
 function netlifySend(f, btn, done, err, failMsg){
   const label = btn.textContent; btn.disabled = true; btn.textContent = 'Sending\u2026';
   const onNetlify = /netlify\.app$/.test(location.hostname);
   const body = new URLSearchParams(new FormData(f));
-  fetch(onNetlify ? '/' : 'https://digivern.netlify.app/', { method: 'POST', body, ...(onNetlify ? {} : { mode: 'no-cors' }) })
+  fetch(onNetlify ? '/' : 'https://govtec.netlify.app/', { method: 'POST', body, ...(onNetlify ? {} : { mode: 'no-cors' }) })
     .then(r => { if (r.type !== 'opaque' && !r.ok) throw new Error(r.status); f.reset(); err.hidden = true; btn.disabled = false; btn.textContent = label; done.hidden = false; done.scrollIntoView({block:'nearest'}); toast('Sent. Thank you.'); })
     .catch(() => { err.textContent = failMsg; err.hidden = false; btn.disabled = false; btn.textContent = label; });
 }
@@ -1170,9 +1170,9 @@ document.addEventListener('submit', e => {
     const big = [...f.querySelectorAll('input[type=file]')].reduce((a, el) => a + (el.files[0] ? el.files[0].size : 0), 0);
     if (big > 7.5 * 1024 * 1024) { err.textContent = 'Your files are too large. Please keep the writeup and photo together under 7.5 MB.'; err.hidden = false; return; }
     const btn = $('#w-send'); btn.disabled = true; btn.textContent = 'Sending\u2026';
-    /* Submissions are stored by Netlify Forms (free) on the original Netlify address, wherever the site itself is hosted. */
+    /* Submissions are stored by Netlify Forms (free) on govtec.netlify.app, wherever the site itself is hosted. */
     const onNetlify = /netlify\.app$/.test(location.hostname);
-    fetch(onNetlify ? '/' : 'https://digivern.netlify.app/', onNetlify ? { method: 'POST', body: new FormData(f) } : { method: 'POST', body: new FormData(f), mode: 'no-cors' })
+    fetch(onNetlify ? '/' : 'https://govtec.netlify.app/', onNetlify ? { method: 'POST', body: new FormData(f) } : { method: 'POST', body: new FormData(f), mode: 'no-cors' })
       .then(r => { if (r.type !== 'opaque' && !r.ok) throw new Error(r.status); f.hidden = true; $('#w-done').hidden = false; $('#w-done').scrollIntoView({block:'nearest'}); })
       .catch(() => { err.textContent = 'We could not send your writeup. Please check your connection and try again.'; err.hidden = false; btn.disabled = false; btn.textContent = 'Submit for review'; });
   }

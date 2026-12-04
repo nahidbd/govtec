@@ -1,5 +1,6 @@
-# Cloudflare Pages configuration for Digivern (static site + two small functions for site statistics).
-name = "digivern"
+# Cloudflare Pages configuration for GovTec (static site + small functions for site statistics, redirects and illustrations).
+# The statistics database keeps its original name, digivern-stats: Cloudflare does not allow renaming a D1 database.
+name = "govtec"
 pages_build_output_dir = "."
 compatibility_date = "2026-10-01"
 
