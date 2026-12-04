@@ -3,7 +3,7 @@
 Global intelligence on e-governance, digital public infrastructure (DPI), AI and cybersecurity.
 A knowledge venture of Synapse Consulting.
 
-Live site: https://govtec.org (GitHub repository `nahidbd/govtec`, Cloudflare Pages project `govtec`, Netlify project `govtec` for the forms; domain registered at Namecheap with DNS on Cloudflare). https://govtec.pages.dev and https://www.govtec.org redirect to govtec.org (functions/_middleware.js).
+Live site: https://govtec.org (GitHub repository `nahidbd/govtec`, Cloudflare Pages project `govtec`, Netlify project `govtec-org` for the forms (the name `govtec` was taken on Netlify); domain registered at Namecheap with DNS on Cloudflare). https://govtec.pages.dev and https://www.govtec.org redirect to govtec.org (functions/_middleware.js).
 
 Earlier names: the site was Digivern, then CGTK, before GovTec (December 2026 consolidation). The old repository `nahidbd/digivern`, the Cloudflare Pages projects `digivern` and `cgtk-sc` and the Netlify project `digivern` are kept unchanged for reference; their addresses redirect to govtec.org. The site statistics database keeps its original name `digivern-stats` (Cloudflare cannot rename D1 databases).
 
@@ -30,7 +30,7 @@ Earlier names: the site was Digivern, then CGTK, before GovTec (December 2026 co
 
 The repository is linked to Cloudflare Pages (project `govtec`, no build step). Every push to `main` publishes the site automatically within about a minute.
 
-The Write for GovTec, Consulting Desk and Contact forms are sent to Netlify Forms on govtec.netlify.app (Netlify project `govtec`, built from the `netlify-forms` branch, which holds only the form definitions). Every submission is emailed to hello@synapseconsulting.services and kept in Netlify.
+The Write for GovTec, Consulting Desk and Contact forms are sent to Netlify Forms on govtec-org.netlify.app (Netlify project `govtec-org`, built from the `netlify-forms` branch, which holds only the form definitions). Every submission is emailed to hello@synapseconsulting.services and kept in Netlify.
 
 ## Country profiles
 
