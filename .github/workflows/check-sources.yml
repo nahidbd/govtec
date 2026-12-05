@@ -1,4 +1,4 @@
-# Checks every link on the "Our sources" page (SOURCES in data.js) on the 1st of each month, and whenever the checker changes.
+# Checks every link on the "Our sources" page (SOURCES in data.js) on the 1st of each month, whenever the checker changes, and by hand.
 # Writes tools/sources-report.json and sets SOURCES_CHECKED in data.js. The daily update reads the report at the monthly source review.
 name: Check source links
 
