@@ -1,9 +1,9 @@
 {
  "checked": "2026-12-05",
  "total": 160,
- "ok": 108,
- "blocked": 45,
- "broken": 7,
+ "ok": 110,
+ "blocked": 44,
+ "broken": 6,
  "problems": [
   {
    "name": "UNDP Digital",
@@ -279,8 +279,8 @@
    "final": "https://english.elpais.com/"
   },
   {
-   "name": "Euractiv",
-   "url": "https://www.euractiv.com/",
+   "name": "Rapporteur (formerly Euractiv)",
+   "url": "https://www.rapporteur.com/",
    "status": "blocked",
    "code": 403,
    "final": "https://www.rapporteur.com/"
@@ -294,17 +294,10 @@
   },
   {
    "name": "UN E-Government Knowledgebase (EGDI)",
-   "url": "https://publicadministration.desa.un.org/egovkb",
+   "url": "https://publicadministration.un.org/egovkb/en-us/Data/Compare-Countries",
    "status": "broken",
    "code": 0,
    "error": "HPE_INVALID_HEADER_TOKEN"
-  },
-  {
-   "name": "UNCTAD Cyberlaw Tracker",
-   "url": "https://unctad.org/page/cyberlaw-tracker",
-   "status": "broken",
-   "code": 404,
-   "final": "https://unctad.org/page/cyberlaw-tracker"
   },
   {
    "name": "IMF Financial Access Survey",
@@ -342,13 +335,6 @@
    "final": "https://www.afdb.org/en/about-us/careers"
   },
   {
-   "name": "IDB careers",
-   "url": "https://www.iadb.org/en/careers",
-   "status": "blocked",
-   "code": 403,
-   "final": "https://www.iadb.org/en/careers"
-  },
-  {
    "name": "Omidyar Network",
    "url": "https://omidyar.com/",
    "status": "blocked",
@@ -364,10 +350,10 @@
   },
   {
    "name": "GSMA Innovation Fund",
-   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/",
+   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/the-gsma-innovation-fund/",
    "status": "blocked",
    "code": 403,
-   "final": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/"
+   "final": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/the-gsma-innovation-fund/"
   }
  ],
  "all": [
@@ -585,7 +571,7 @@
    "name": "EUR-Lex (EU law)",
    "url": "https://eur-lex.europa.eu/",
    "status": "ok",
-   "code": 200,
+   "code": 202,
    "final": "https://eur-lex.europa.eu/"
   },
   {
@@ -1219,8 +1205,8 @@
    "final": "https://www.bnamericas.com/"
   },
   {
-   "name": "Euractiv",
-   "url": "https://www.euractiv.com/",
+   "name": "Rapporteur (formerly Euractiv)",
+   "url": "https://www.rapporteur.com/",
    "status": "blocked",
    "code": 403,
    "final": "https://www.rapporteur.com/"
@@ -1241,7 +1227,7 @@
   },
   {
    "name": "UN E-Government Knowledgebase (EGDI)",
-   "url": "https://publicadministration.desa.un.org/egovkb",
+   "url": "https://publicadministration.un.org/egovkb/en-us/Data/Compare-Countries",
    "status": "broken",
    "code": 0,
    "error": "HPE_INVALID_HEADER_TOKEN"
@@ -1276,10 +1262,10 @@
   },
   {
    "name": "UNCTAD Cyberlaw Tracker",
-   "url": "https://unctad.org/page/cyberlaw-tracker",
-   "status": "broken",
-   "code": 404,
-   "final": "https://unctad.org/page/cyberlaw-tracker"
+   "url": "https://unctad.org/topic/ecommerce-and-digital-economy/ecommerce-law-reform/summary-adoption-e-commerce-legislation-worldwide",
+   "status": "ok",
+   "code": 200,
+   "final": "https://unctad.org/topic/ecommerce-and-digital-economy/ecommerce-law-reform/summary-adoption-e-commerce-legislation-worldwide"
   },
   {
    "name": "OECD.AI Policy Observatory",
@@ -1388,10 +1374,10 @@
   },
   {
    "name": "IDB careers",
-   "url": "https://www.iadb.org/en/careers",
-   "status": "blocked",
-   "code": 403,
-   "final": "https://www.iadb.org/en/careers"
+   "url": "https://jobs.iadb.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://jobs.iadb.org/"
   },
   {
    "name": "EU Careers (EPSO)",
@@ -1472,10 +1458,10 @@
   },
   {
    "name": "GSMA Innovation Fund",
-   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/",
+   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/the-gsma-innovation-fund/",
    "status": "blocked",
    "code": 403,
-   "final": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/"
+   "final": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/the-gsma-innovation-fund/"
   },
   {
    "name": "IDRC (Canada)",
