@@ -19,6 +19,235 @@
 */
 const ANALYSES = [
 {
+  id:"a7",
+  theme:"cyb",
+  sector:"Government",
+  region:"Africa",
+  country:"kenya",
+  date:"5 Dec 2026",
+  readMins:17,
+  kicker:"Cybersecurity · Kenya in global context",
+  title:"One gateway, 32 million records: what Kenya’s disputed eCitizen leak means for one-stop government portals",
+  standfirst:"A hacker group says it took 740 GB from eCitizen, the portal through which Kenyans reach some 24,000 government services, and files said to cover 32 million people have begun circulating. The operator denies any data was lost and the government has not confirmed a breach. How Kenya built one of Africa’s most centralised digital front doors, what the threat data show, how other countries handled similar attacks, and what has to happen next.",
+  infographic:{"title":"Kenya’s eCitizen leak at a glance","sub":"One portal now carries most of the state’s services and revenue; the claimed leak is still unconfirmed.","blocks":[
+    {"type":"stats","title":"The claim in four numbers","items":[
+      {"icon":"people","v":"32,128,394","l":"people’s records in the leaked files reviewed by the Nation (unverified)","c":3},
+      {"icon":"server","v":"740 GB","l":"data the ByteToBreach group claims to hold: KYC files, database content and source code","c":6},
+      {"icon":"person","v":"13.67 m","l":"registered eCitizen users (August 2025)","c":25},
+      {"icon":"globe","v":"24,000","l":"services reached through eCitizen in 2026, up from 500 in 2022 (ICT ministry)","c":6}
+    ]},
+    {"type":"flow","title":"From launch to leak","steps":[
+      {"date":"2014","status":"done","icon":"globe","label":"eCitizen deployed","c":[11]},
+      {"date":"Jul 2023","status":"done","icon":"alert","label":"DDoS attack disrupts eCitizen; no data taken, says government","c":[30]},
+      {"date":"Aug 2025","status":"done","icon":"law","label":"Government says it has taken over the eCitizen engine","c":[29]},
+      {"date":"15 Nov 2026","status":"unclear","icon":"alert","label":"Attackers allegedly enter through an e-KYC database","c":[3]},
+      {"date":"24 Nov 2026","status":"done","icon":"shield","label":"State Department says it is investigating","c":[1]},
+      {"date":"27 Nov 2026","status":"delayed","icon":"clock","label":"72-hour window to notify the regulator passes with no public filing","c":[9]},
+      {"date":"3 Dec 2026","status":"done","icon":"law","label":"Parliament approves a new Data Commissioner","c":[16]}
+    ]},
+    {"type":"iconArray","title":"Many services on the portal are not in use","pct":20,"icon":"data","big":"20%","label":"of the 28,373 services onboarded by 30 June 2025 were active (5,731), according to an audit","c":24,"legend":["active","inactive"]},
+    {"type":"compare","title":"The leak is bigger than the user base (million)","items":[
+      {"label":"Records in the leaked files (claimed)","v":32.1,"text":"32.1 m","icon":"data","hl":true},
+      {"label":"Social Health Authority members, who sign in through eCitizen","v":31,"text":"31 m","icon":"health"},
+      {"label":"Registered eCitizen users (Nov 2026)","v":13.7,"text":"13.7 m","icon":"person"}
+    ],"c":[3,9],"note":"The gap is one reason analysts question the files’ origin; it could also mean linked identity databases were reached."}
+  ]},
+  keynums:[
+    {"v":"32.1 m","l":"people’s records in the files reviewed by the Nation; not confirmed by the government","c":3},
+    {"v":"740 GB","l":"data the group claims to hold (600 GB KYC documents, 100 GB database, 40 GB source code)","c":1},
+    {"v":"72 hours","l":"deadline for a data controller to notify the regulator of a breach under Kenya’s Data Protection Act","c":9},
+    {"v":"2.7 bn","l":"cyber threat events detected in Kenya in July–September 2026, up 14.45% on the quarter","c":21},
+    {"v":"+163%","l":"rise in web application attacks year on year, to 27.4 m in the quarter to September 2026","c":4},
+    {"v":"KSh 5 m","l":"maximum administrative fine under the Data Protection Act","c":17}
+  ],
+  body:[
+    {"h":"The short version","p":[
+      "On 22 November 2026 a group calling itself ByteToBreach posted a claim that it had stolen 740 GB from eCitizen, the Kenyan government’s single online gateway to public services [6]. A US threat-intelligence firm flagged the post the next day [5], and on 24 November the State Department for Immigration and Citizen Services said it was investigating and that services remained available [1]. By 28 November the Nation reported that files holding records of 32,128,394 people — passport scans, ID numbers, dates of birth, tax PINs, fingerprints and Social Health Authority (SHA) digital health IDs — had begun circulating [3][1].",
+      "Nothing about the incident is settled. Electronic Citizen Solutions, the consortium that built and runs the platform, says eCitizen has never lost data to a successful attack since 2014 and has asked for independent forensic checks of the archive’s authenticity, source and age [11]. Analysts point to inconsistencies, such as a screenshot showing an 11.5 GB transfer against the 740 GB claimed, and 32 million identities against about 13.5 million registered accounts [13]. As of 3 December no public forensic assessment had confirmed the 32 million figure [12], and the government had issued no update since 24 November [9].",
+      "Whether or not the files came from eCitizen itself, the episode exposes the central trade-off of Kenya’s digital state. Since 2023 the government has pushed almost every service and payment through one portal, which now reaches about 24,000 services [6] and collected KSh100.8 billion in the year to June 2024 [25]. That makes services easier to find and revenue easier to trace — and makes one platform, and the identity systems behind it, the most valuable target in the country."
+    ]},
+    {"h":"Background and history: from a donor-funded pilot to the front door of the state","p":[
+      "eCitizen was deployed in 2014 [11]. It was built with financing from the International Finance Corporation, part of the World Bank Group, which contracted Webmasters Kenya and handed the contracts and source code to the National Treasury on 7 August 2017 [27]. The platform’s payments run through Pesaflow and its messaging through Olive Tree Media [29][28]; a handover agreement with Webmasters was signed on 13 January 2023 [27].",
+      "The real expansion came in 2023. The platform carried about 350 services in 2022; the number reached 2,800 in March 2023, 5,000 in May, more than 10,000 in October and more than 14,000 in December [24]. President Ruto said in November 2024 that eCitizen hosted 22,515 services for 13 million users [24], and the ICT Cabinet Secretary, William Kabogo, now puts the figure at 24,000 and calls eCitizen ‘the main gateway to government services in Kenya’ [6]. Revenue followed: Africa Check, drawing on official figures, records KSh21.2 billion collected in 2021/22 and KSh100.8 billion in the year to June 2024 [25].",
+      "Growth brought scrutiny. A special audit discussed by Parliament’s Public Accounts Committee in August 2025 found losses of about KSh9.4–9.6 billion, KSh2.6 billion overcharged through a flat convenience fee, and warned that ‘the control of the system by the vendor creates a single point of failure and a strategic risk’ [28]. Auditors also said the Treasury did not give them access to assess security at the application, database or network level, and found no evidence of third-party security assurance [27]. An earlier audit for the year to June 2023 found no approved ICT policy, business continuity plan or secondary backup site [15]. In August 2025 Immigration Principal Secretary Belio Kipsang told MPs the government had taken over the eCitizen engine and that the vendor’s contract now covered only maintenance [29][8].",
+      "Kenya’s legal frame for data protection is younger than the platform. The Data Protection Act came into force on 25 November 2019 [33]. In October 2021 the High Court quashed the roll-out of the Huduma Namba identity card because no data protection impact assessment had been done [33] — a ruling that still shapes how Kenya builds identity systems. The Computer Misuse and Cybercrimes Act of 2018 was amended in October 2025, giving the national cybercrimes committee new powers that rights groups criticised [34]."
+    ]},
+    {"h":"What the data show: more attacks, aimed at government web systems","p":[
+      "Kenya publishes unusually detailed threat data. The national computer incident response team (National KE-CIRT/CC) at the Communications Authority detected 11.12 billion cyber threat events in the 2025/26 financial year, up from 8.62 billion the year before [23]. Quarterly totals swing widely — from 842 million in July–September 2025 to 4.56 billion in the following quarter [20] — and stood at 2.7 billion in July–September 2026 [21].",
+      "The more telling trend is in the kind of attack. Web application attacks — the category that covers attacks on online portals — rose from 12.1 million in January–March 2026 to 17.4 million in April–June and 27.4 million in July–September [20][21], up 163% on a year earlier [4]. The Communications Authority’s reports name government systems as the main targets of web application and brute-force attacks [20], and the latest report acknowledged a breach in the e-government sector ‘earlier this year’ without naming the agency [22].",
+      "Enforcement data point the other way. By March 2025 the Office of the Data Protection Commissioner (ODPC) had received 7,128 complaints and issued 215 determinations [18]; an independent review counted 96 determinations in 2025, almost double 2024, with a highest fine of KES 1.5 million [19]. Kenya’s largest previous government data exposure, at the Business Registration Service, which exposed details of about 2.09 million addresses and 832,648 email addresses, ended in November 2026 with an enforcement notice and no financial penalty after an investigation of about 18 months [17].",
+      "The scale of the platform makes the stakes clear. eCitizen had 13.67 million registered users in August 2025 [25] and about 500,000 visits a day [29]. The SHA, which uses eCitizen’s single sign-on, has 31 million members [9]. Only part of the catalogue is in use: an audit counted 28,373 services onboarded by 30 June 2025 but only 5,731, or 20%, active [24]."
+    ]},
+    {"h":"What other countries did","p":[
+      "Kenya is not alone. In the same fortnight Poland took its ePUAP e-government platform offline as a precaution after an attack and said no data was lost [39]; Czechia’s Citizen Portal and eDoklady digital ID app went offline from 29 November after the portal’s content system was defaced [40]; and the UK’s Department for Work and Pensions took benefit portals offline after a deliberate attack, while payments continued [41]. In each case the authorities spoke publicly within days and said what had been affected.",
+      "Older cases show what follows a confirmed breach. Indonesia’s temporary national data centre was hit by ransomware on 20 June 2024; the government refused to pay a 131 billion rupiah demand, and one centre had not backed up 98% of its data, prompting a presidential audit [42]. Then Vice President Ma’ruf Amin observed that once the data were centralised and hacked, ‘everyone was affected’ [42]. South Africa’s Department of Justice said in October 2021 that a ransomware attack had encrypted all its information systems and that attackers might have accessed more than 1,200 files with personal data [43]. In India, a written reply to Parliament confirmed that five servers at AIIMS hospital had been affected and about 1.3 TB of data encrypted in November 2022 [44].",
+      "Estonia offers the clearest example of a state treating an identity failure as a national priority. When a flaw in the chips of about 800,000 ID cards was found in 2017, the state suspended 760,000 certificates and ran a mass update programme [45]. Its information system authority called the ID card ‘the cornerstone of our digital society’ [45]. The lesson for Kenya is less about technology than about disclosure: the countries that kept trust were the ones that told people quickly what was affected and what to do."
+    ]},
+    {"h":"Where Kenya stands now","p":[
+      "Eleven days after the government said it was investigating, there was still no official confirmation, denial or finding [9][12]. Under section 43 of the Data Protection Act, a processor must tell the data controller within 48 hours and the controller must notify the ODPC within 72 hours; HapaKenya noted that the window closed on 27 November with no public sign of a filing [9]. The operator’s director of government relations, David Kiprono, says ‘an attempted attack, an alleged breach and an actual breach are three fundamentally different things’ [11].",
+      "Private firms are not waiting. On 1 December the Nairobi cybersecurity firm SCIAT Africa advised organisations that rely on identity documents to tighten checks on remote account opening, SIM swaps, account recovery and first-time credit applications while the claims remain unresolved [12]. Business Daily reported that experts warn of extortion, phishing and attempts to trick people into revealing PINs and one-time codes [2].",
+      "The regulator is changing hands in the middle of the incident. Immaculate Kassait’s six-year term as Data Commissioner ended in November, and on 3 December the National Assembly approved Lydia Chelagat Sitienei, until now Director of Legal Services at the Communications Authority, as her successor; she has named tighter enforcement and better investigations as priorities [16]. In the same week the ODPC published guidance on artificial intelligence that treats personal data sent to AI models hosted abroad as a cross-border transfer [48] — a sign that the regulator’s ambitions are growing faster than its record of enforcing against the state."
+    ]},
+    {"h":"Outlook: three scenarios","p":[
+      "Confirmed and contained. An independent forensic review — which the operator itself has asked for [11] — establishes what was taken and from where, the ODPC opens an investigation, and affected people are notified and told what to do. This is the outcome most other governments reached within weeks, and it would let Kenya fix the weak point, whether in eCitizen or in a linked identity-check database.",
+      "Disputed and unresolved. Officials, the operator and the attackers keep offering competing accounts, as they have since 24 November [9][11][13]. The files keep circulating and fraud built on them grows, while the state neither confirms nor denies. This is the current path, and it leaves banks, telecom operators and lenders to manage the risk on their own [12].",
+      "Structural change. The incident becomes the trigger for changes that auditors and civil society have been asking for: a published forensic report, a data protection officer in every ministry and agency, a public compliance register, and Parliament acting on the audit findings [15]; plus clearer separation between the portal, its payment system and the identity databases behind it. Kenya’s work with France’s IN Groupe on a national authentication platform, announced in August 2026, could support this [8]."
+    ]},
+    {"h":"GovTec’s assessment","p":[
+      "The unanswered question is not only whether eCitizen was breached but who is in charge of saying so. Kenya has the laws — a data protection act with a 72-hour notification rule, a cybercrimes law, a national cybersecurity strategy — and it publishes better threat data than most countries [20][23]. What it lacks is a habit of timely public disclosure when the state itself is the data controller. The Business Registration Service case closed without a fine [17]; the July 2026 defacement of the presidency’s website was met with a statement that there was ‘no evidence of unauthorized access to sensitive data’ [15].",
+      "Centralising services on one portal has brought real gains in convenience and revenue [24][25]. But every service, identity check and payment added to a single front door raises the cost of failure. Fingerprints and ID numbers cannot be changed like passwords, as the rights advocate Irũngũ Houghton put it [14]. Kenya’s next step should be the same one other governments took this month: say what is known, appoint an independent investigator, and tell people what to do. The new Data Commissioner’s first test has arrived."
+    ]}
+  ],
+  policy:{"intro":"Kenya has a full set of laws on paper; the gap is in applying them when a state platform is the data controller.","rows":[
+    ["Data Protection Act","2019","Rights over personal data; ODPC as regulator; breach notification within 72 hours (s.43); fines of up to KSh5 m [9][17][33]","In force since 25 Nov 2019; new Data Commissioner approved 3 Dec 2026 [16]"],
+    ["Computer Misuse and Cybercrimes Act (and 2025 amendment)","2018; 2025","Cybercrime offences; the 2025 amendment gives the national cybercrimes committee power to make sites or apps inaccessible, under judicial oversight [34]","In force; parts of s.27 suspended by the High Court in Oct 2025 [34]"],
+    ["National Cybersecurity Strategy 2022–2027","2022","Six pillars, including governance, protection of critical information infrastructure and reducing incidents [36]","Being implemented"],
+    ["ODPC guidance note for ministries, departments and agencies","Nov 2025","How public bodies should meet data protection duties [15]","Issued"],
+    ["eCitizen handover agreement","Jan 2023","Sets government ownership of the platform built and run by private vendors [27]","Government says it controls the engine; auditors still see vendor dependence [27][29]"],
+    ["Draft National Data Governance Policy","May 2026","National framework for data governance [14]","Being finalised"]
+  ]},
+  implementation:{"intro":"Service onboarding raced ahead; security assurance, disclosure and regulator capacity lag behind.","rows":[
+    ["Move government services onto eCitizen","2023–2026","done","24,000 services in 2026, up from about 350 in 2022 [6][24]"],
+    ["Services actually used","30 Jun 2025","delayed","5,731 of 28,373 onboarded services active (20%) [24]"],
+    ["Government control of the platform","Aug 2025","unclear","State says it took over the engine; auditors found no evidence of third-party security assurance [29][27]"],
+    ["Breach notification to the ODPC","27 Nov 2026","delayed","72-hour window passed with no public filing [9]"],
+    ["Independent forensic review of the claimed leak","Not set","not started","Requested by the operator; none published by 3 Dec [11][12]"],
+    ["New Data Commissioner in office","Dec 2026","on track","Approved by the National Assembly on 3 Dec 2026 [16]"],
+    ["National authentication platform with IN Groupe","Announced Aug 2026","unclear","No timetable published [8]"]
+  ]},
+  economics:{"figures":[
+    {"v":"KSh 100.8 bn","l":"collected through eCitizen in the year to June 2024","c":25},
+    {"v":"Up to KSh 1 bn","l":"collected on some days, according to the government spokesperson (Feb 2026)","c":26},
+    {"v":"KSh 9.4–9.6 bn","l":"losses flagged in the special audit discussed by MPs in Aug 2025","c":28},
+    {"v":"KSh 8.6 bn","l":"ICT and digital economy budget for 2026/27, down from KSh12.7 bn","c":37},
+    {"v":"KSh 382 m","l":"for cybersecurity programmes under the Digital Superhighway in 2026/27","c":37},
+    {"v":"US$4.99 m","l":"global average cost of a data breach, IBM 2026 study","c":35}
+  ],"p":[
+    "eCitizen is now a revenue system as much as a service portal. Collections rose from KSh21.2 billion in 2021/22 to KSh100.8 billion in the year to June 2024 [25], and monthly collections went from about KSh1.45 billion in 2022 to KSh8.2 billion in 2025 according to the draft 2026 Budget Policy Statement [24]. Government spokesperson Isaac Mwaura said in February 2026 that the platform sometimes collects a billion shillings a day [26].",
+    "Spending on protecting that system is modest by comparison. The 2026/27 budget cut the ICT and digital economy allocation by about 32% to KSh8.6 billion, with KSh382 million for cybersecurity programmes under the Digital Superhighway [37]. The World Bank-backed Kenya Digital Economy Acceleration Project, approved at US$390 million in 2023, aims to digitise 80% of public services [38].",
+    "The cost of a breach is hard to put a number on for Kenya. IBM’s 2026 study put the global average cost of a data breach at a record US$4.99 million [35][47], up from US$4.44 million in 2025 [46]. For a breach of identity data the larger costs fall on citizens and on the banks, telecom operators and lenders who must absorb fraud — costs that no budget line captures."
+  ]},
+  charts:[
+    {"type":"bar","title":"Cyber threat events detected in Kenya swing widely from quarter to quarter","sub":"Threat events detected by National KE-CIRT/CC, billion","fmt":"dec","rows":[["Apr–Jun 2025",4.59,""],["Jul–Sep 2025",0.84,""],["Oct–Dec 2025",4.56,""],["Jan–Mar 2026",3.37,""],["Apr–Jun 2026",2.36,""],["Jul–Sep 2026",2.70,"hl"]],"c":[20,21]},
+    {"type":"bar","title":"Attacks on web applications, the main threat to portals, more than doubled in a year","sub":"Web application attacks detected, million per quarter","fmt":"dec","rows":[["Jul–Sep 2025",10.4,""],["Jan–Mar 2026",12.12,""],["Apr–Jun 2026",17.41,""],["Jul–Sep 2026",27.44,"hl"]],"c":[4,20,21]},
+    {"type":"bar","title":"Services on eCitizen grew almost seventyfold in four years","sub":"Government services available on eCitizen","fmt":"int","rows":[["2022",350,""],["Mar 2023",2800,""],["May 2023",5000,""],["Oct 2023",10000,""],["Dec 2023",14000,""],["Nov 2024",22515,""],["2026",24000,"hl"]],"c":[24,6]},
+    {"type":"bar","title":"Revenue collected through eCitizen","sub":"KSh billion per financial year","fmt":"dec","rows":[["2021/22",21.2,""],["2022/23 (to June 2023)",26.4,""],["Year to June 2024",100.8,"hl"]],"c":[25]}
+  ],
+  timeline:{"title":"Kenya’s eCitizen, from launch to leak","items":[
+    ["2014","eCitizen deployed",11],
+    ["7 Aug 2017","IFC hands eCitizen contracts and source code to the Treasury",27],
+    ["25 Nov 2019","Data Protection Act comes into force",33],
+    ["14 Oct 2021","High Court quashes Huduma Namba roll-out for lack of an impact assessment",33],
+    ["13 Jan 2023","Handover agreement with Webmasters Kenya signed",27],
+    ["May 2023","eCitizen reaches 5,000 services",24],
+    ["Jul 2023","DDoS attack disrupts eCitizen and other Kenyan services",31],
+    ["Aug 2025","MPs hear audit findings; government says it controls the eCitizen engine",28],
+    ["15 Oct 2025","Computer Misuse and Cybercrimes (Amendment) Act signed",34],
+    ["18 Jul 2026","Presidency website defaced with a ransom note",15],
+    ["26 Oct 2026","Communications Authority acknowledges an unnamed e-government breach",22],
+    ["17 Nov 2026","ODPC closes Business Registration Service case without a fine",17],
+    ["22 Nov 2026","ByteToBreach posts its eCitizen claim",6],
+    ["24 Nov 2026","State Department says it is investigating",1],
+    ["28 Nov 2026","Nation reports leaked files covering 32 million people; operator denies data loss",3],
+    ["1 Dec 2026","SCIAT Africa fraud advisory to organisations relying on ID documents",12],
+    ["3 Dec 2026","National Assembly approves Lydia Chelagat Sitienei as Data Commissioner",16]
+  ]},
+  impact:[
+    {"who":"Citizens and residents","dir":"−","size":"High","text":"If the files are genuine, ID numbers, passport scans and fingerprints are exposed for years and cannot be reset [3][14]; risk of extortion and phishing [2]."},
+    {"who":"SHA members and patients","dir":"−","size":"Medium","text":"Digital health IDs appear in the files; the SHA signs in 31 million members through eCitizen [1][9]."},
+    {"who":"Banks, telecom operators and lenders","dir":"−","size":"High","text":"Must tighten identity checks on remote onboarding, SIM swaps and account recovery [12]."},
+    {"who":"Government agencies","dir":"±","size":"High","text":"One platform simplifies services and revenue [24][25], but concentrates risk; a confirmed breach would reach linked identity systems [3]."},
+    {"who":"Platform operator and vendors","dir":"−","size":"Medium","text":"Reputation at stake; operator denies any data loss and seeks independent forensic checks [11]."},
+    {"who":"Data protection regulator","dir":"±","size":"Medium","text":"New Data Commissioner faces an early test of enforcement against the state [16][17]."}
+  ],
+  voices:[
+    {"who":"William Kabogo, Cabinet Secretary for ICT and the Digital Economy","group":"Government","stance":"support","view":"Calls eCitizen ‘the main gateway to government services in Kenya’, with services up from 500 in 2022 to 24,000 in 2026.","c":6},
+    {"who":"State Department for Immigration and Citizen Services","group":"Government","stance":"mixed","view":"Said it was ‘working with the relevant government agencies to respond to the incident’ and that services remained available.","c":1},
+    {"who":"David Kiprono, Director of Government Relations and Public Affairs, Electronic Citizen Solutions","group":"Industry","stance":"concern","view":"Rejects the breach claim: ‘An attempted attack, an alleged breach and an actual breach are three fundamentally different things.’","c":11},
+    {"who":"Dr Bright Gameli, CEO, Cyber Guard Africa","group":"Expert","stance":"concern","view":"Warned that ‘a compromise of a central authentication system could provide a route into other connected services’.","c":3},
+    {"who":"Irũngũ Houghton, human rights advocate","group":"Civil society","stance":"concern","view":"‘We can reset a password, but not an ID number or a passport scan’; called on the Data Commissioner to confirm an independent investigation.","c":14},
+    {"who":"Sharlene Muthuri, writing on Amnesty International Kenya’s blog in a personal capacity","group":"Civil society","stance":"concern","view":"Argued that without disclosure ‘the 72-hour clock never starts’, and called for published forensic reports and a public compliance register.","c":15},
+    {"who":"SCIAT Africa, Nairobi cybersecurity firm","group":"Industry","stance":"concern","view":"Advised organisations to tighten checks on remote account opening, SIM swaps and account recovery while the claims are unresolved.","c":12},
+    {"who":"Isack Ng’ang’a, Deputy Auditor-General","group":"Government","stance":"concern","view":"Told MPs in 2025 that Webmasters Kenya ‘should unconditionally hand over the eCitizen Platform’.","c":28},
+    {"who":"Kevin Ngugi, Techweez","group":"Expert","stance":"mixed","view":"Cautioned that ‘until an official investigation confirms the facts, the breach on eCitizen is still unconfirmed’.","c":7}
+  ],
+  world:{"title":"How other governments handled attacks on central platforms","cols":["Country","Platform","What happened","Response or lesson"],"rows":[
+    ["Indonesia","Temporary national data centre","Ransomware, 20 Jun 2024; 131 bn rupiah demanded [42]","Ransom refused; 98% of one centre’s data had no backup; presidential audit ordered [42]"],
+    ["South Africa","Department of Justice systems","Ransomware, Sep 2021, encrypted all information systems [43]","Department disclosed that 1,200+ files with personal data may have been accessed [43]"],
+    ["India","AIIMS hospital servers","Ransomware, Nov 2022; 1.3 TB encrypted [44]","Minister gave figures to Parliament; data restored from backup [44]"],
+    ["Estonia","National ID card","Chip flaw affecting about 800,000 cards, 2017 [45]","760,000 certificates suspended and replaced through a mass update [45]"],
+    ["Poland","ePUAP e-government platform","Attack, Nov 2026 [39]","Platform taken offline as a precaution; no data loss reported [39]"],
+    ["Czechia","Citizen Portal and eDoklady","Defacement, 29 Nov 2026 [40]","Services taken offline; police and cyber agency investigating; no leak found so far [40]"],
+    ["United Kingdom","Department for Work and Pensions portals","Deliberate attack, Nov 2026 [41]","Portals offline, payments continued, data regulator informed [41]"]
+  ]},
+  home:{"title":"Inside Kenya: earlier incidents and rulings","cols":["Event","Who","When","What happened"],"rows":[
+    ["DDoS attack on eCitizen and other services","Anonymous Sudan","Jul 2023","Services disrupted; government said no data was accessed [30][31]"],
+    ["Business Registration Service data exposure","BRS; ODPC","Jan 2025 – Nov 2026","Details of about 2 m companies exposed; case closed with no fine [4][17]"],
+    ["Presidency website defaced","President’s office","18 Jul 2026","Ransom note demanding 5 BTC; government saw no evidence of access to sensitive data [15]"],
+    ["Unnamed e-government breach","Communications Authority","Reported Oct 2026","Acknowledged in the quarterly cybersecurity report without naming the agency [22]"],
+    ["Huduma Namba ruling","High Court","14 Oct 2021","Roll-out quashed for lack of a data protection impact assessment [33]"]
+  ]},
+  watch:[
+    "Whether the government or the operator publishes an independent forensic assessment of the 740 GB claim [11][12].",
+    "Whether the ODPC, under the new Data Commissioner, opens an investigation and requires notification of affected people [9][16].",
+    "Fraud linked to the files: SIM swaps, account takeovers and loan fraud reported by banks and telecom operators [2][12].",
+    "Parliament’s response, including follow-up on the eCitizen audit findings [15][28].",
+    "Progress on the national authentication platform announced in August 2026 [8].",
+    "The next Communications Authority quarterly cybersecurity report, due in early 2027 [21]."
+  ],
+  sources:[
+    ["Hackers Leak Kenyan eCitizen Records, Including Fingerprints, After Claimed Breach","ID Tech, 30 Nov 2026","https://idtechwire.com/hackers-leak-kenyan-ecitizen-records-including-fingerprints-after-claimed-breach/"],
+    ["eCitizen hack puts 32 million Kenyans at risk of extortion","Business Daily, 29 Nov 2026","https://www.businessdailyafrica.com/bd/corporate/technology/ecitizen-hack-puts-32-million-kenyans-at-risk-of-extortion-5688792"],
+    ["eCitizen hackers begin leaking data of 32 million Kenyans on dark web","Nation, 28 Nov 2026","https://nation.africa/kenya/news/ecitizen-hackers-begin-leaking-data-of-32-million-kenyans-on-dark-web-5687214"],
+    ["State investigates claims of eCitizen hack targeting government identity databases","Nation, Nov 2026","https://nation.africa/kenya/news/state-investigates-ecitizen-hack-government-identity-databases-5682984"],
+    ["Kenya Investigates Alleged eCitizen Breach as Hackers Claim Theft of Identity Records","Business Today Kenya, 26 Nov 2026","https://businesstoday.co.ke/kenya-investigates-alleged-ecitizen-breach-as-hackers-claim-theft-of-identity-records/"],
+    ["Kenya investigates 740GB breach claim","ITWeb Africa, 25 Nov 2026","https://itweb.africa/article/kenya-investigates-740gb-breach-claim/KA3WwqdzbEw7rydZ"],
+    ["Kenya’s eCitizen Platform Named in Unverified Data Breach Allegation","Techweez, 24 Nov 2026","https://techweez.com/2026/11/24/ecitizen-data-breach-claim-bytetobreach/"],
+    ["Kenya probes 740GB eCitizen data breach claim","Biometric Update, 27 Nov 2026","https://www.biometricupdate.com/202611/kenya-probes-740gb-ecitizen-data-breach-claim"],
+    ["Kenyan government remains silent on alleged 32 million eCitizen ID leak","HapaKenya, 29 Nov 2026","https://hapakenya.com/2026/11/29/kenyan-government-remains-silent-on-alleged-32-million-ecitizen-id-leak/"],
+    ["Kenya Silent On Alleged eCitizen Breach After 740GB Data Theft Claim","WeeTracker, 25 Nov 2026","https://weetracker.com/2026/11/25/kenya-ecitizen-740gb-breach-single-point-failure/"],
+    ["eCitizen Operator Dismisses Claims of Massive Data Breach","Kenyans.co.ke, 28 Nov 2026","https://www.kenyans.co.ke/news/129764-ecitizen-operator-dismisses-claims-massive-data-breach"],
+    ["Kenya’s eCitizen Operator Disputes Data Leak Claims as Fraud Concerns Mount","TechMoran, 3 Dec 2026","https://techmoran.com/2026/12/03/kenyas-ecitizen-operator-disputes-data-leak-claims-as-fraud-concerns-mount/"],
+    ["Hackers Claim Data of 32 Million Kenyans in Alleged eCitizen Breach as Operator Disputes It","BreachNews, 28 Nov 2026","https://breachnews.com/breaches/kenya-ecitizen-alleged-data-breach/"],
+    ["Post eCitizen Breach, How Safe is Our Personal Details?","Irũngũ Houghton, 28 Nov 2026","https://www.irunguhoughton.org/post/post-ecitizen-breach-how-safe-is-our-personal-details"],
+    ["Data breaches expose more than systems, they expose accountability failures","Amnesty International Kenya (Our Views), 11 Aug 2026","https://www.amnestykenya.org/data-breaches-expose-more-than-systems-they-expose-accountability-failures/"],
+    ["MPs approve Lydia Chelagat Sitienei as Kenya’s Data Commissioner","TechTrendsKE, 3 Dec 2026","https://techtrendske.co.ke/2026/12/03/mps-approve-lydia-chelagat-sitienei-as-kenyas-data-commissioner/"],
+    ["Kenya’s biggest government data breach ends with no financial penalty against BRS","TechTrendsKE, 17 Nov 2026","https://techtrendske.co.ke/2026/11/17/brs-data-breach-odpc-investigation/"],
+    ["ODPC Urges Public to Report Personal Data Misuse Cases to Protect Their Rights","Office of the Data Protection Commissioner, 18 Mar 2025","https://www.odpc.go.ke/odpc-urges-public-to-report-personal-data-misuse-cases-to-protect-their-rights/"],
+    ["Review of 2025 ODPC determinations","Data Privacy and Governance Society of Kenya, 2026","https://www.dataprivacyke.africa/wp-content/uploads/2026/08/ODPC-Determinations-Report-2026.pdf"],
+    ["Cybersecurity Report, April–June 2026 (Q4 2025/26), and earlier quarterly editions","Communications Authority of Kenya / National KE-CIRT/CC, Jul 2026","https://ca.go.ke/sites/default/files/2026-07/Cyber%20Security%20Report%20Q4%202025-2026.pdf"],
+    ["Kenya Records 2.7 Billion Cyber Threat Events in Three Months","Techweez, 26 Oct 2026","https://techweez.com/2026/10/26/kenya-cyber-threats-q3-2026/"],
+    ["CA Confirms Government Cyber Breach Without Naming Agency","Techweez, 26 Oct 2026","https://techweez.com/2026/10/26/kenya-e-government-cyber-breach/"],
+    ["Kenya Records 29% Rise in Cyber Threats to 11.12 Billion","Techweez, 18 Sep 2026","https://techweez.com/2026/09/18/kenya-cyber-threats-2026-q4/"],
+    ["Ruto@Four: Digital government: How eCitizen has transformed public services","The Star, 4 Sep 2026","https://www.the-star.co.ke/news/2026-09-04-ruto-at-four-how-ecitizen-has-transformed-public-services"],
+    ["Fact-checking Kenyan president Ruto and governors’ chair Abdullahi at the 2025 devolution conference","Africa Check, Sep 2025","https://africacheck.org/fact-checks/reports/fact-checking-kenyan-president-ruto-and-governors-chair-abdullahi-2025"],
+    ["eCitizen Collects Up to Ksh1 Billion a Day, Says Gov’t Spokesperson Isaac Mwaura","Kenyans.co.ke, 9 Feb 2026","https://www.kenyans.co.ke/news/120620-ecitizen-collects-ksh1-billion-day-says-govt-spokesperson-isaac-mwaura"],
+    ["State insists it owns eCitizen, but how did the platform end up in Webmasters’ hands?","Nation, Mar 2026","https://nation.africa/kenya/news/state-owns-ecitizen-how-did-platform-end-up-webmasters-hands-5403526"],
+    ["MPs want eCitizen closed over Ksh10B scandal","People Daily, Aug 2025","https://peopledaily.digital/news/mps-want-ecitizen-closed-over-ksh10b-scandal"],
+    ["Govt Confirms Full Control Of E-Citizen Data","Kahawatungu, 16 Aug 2025","https://kahawatungu.com/govt-confirms-full-control-of-e-citizen-data/"],
+    ["Kenya cyber attacks claimed by Sudan hackers","Semafor, 28 Jul 2023","https://www.semafor.com/article/07/28/2023/kenya-cyber-attacks-claimed-by-sudan-hackers"],
+    ["Pro-Sudan hackers attack digital services in Kenya","TechCabal, 27 Jul 2023","https://techcabal.com/2023/07/27/pro-sudan-hackers-attack-digital-services-in-kenya/"],
+    ["Two Sudanese Nationals Indicted for Alleged Role in Anonymous Sudan Cyberattacks","US Attorney’s Office, Central District of California, 16 Oct 2024","https://www.justice.gov/usao-cdca/pr/two-sudanese-nationals-indicted-alleged-role-anonymous-sudan-cyberattacks-hospitals"],
+    ["Data Protection Impact Assessments and ID systems: the 2021 Kenyan ruling on Huduma Namba","Privacy International, 27 Jan 2022","https://privacyinternational.org/news-analysis/4778/data-protection-impact-assessments-and-id-systems-2021-kenyan-ruling-huduma"],
+    ["Kenya: New Cybercrime Amendments Threaten Online Expression","Human Rights Watch, 7 Nov 2025","https://www.hrw.org/news/2025/11/07/kenya-new-cybercrime-amendments-threaten-online-expression"],
+    ["2026 Cost of a Data Breach: AI adversaries and enterprise risk","IBM, 29 Jul 2026","https://www.ibm.com/think/x-force/2026-cost-of-a-data-breach-ai-adversaries-enterprise-risk"],
+    ["Kenyan National Cybersecurity Strategy (2022–2027)","Digital Watch Observatory","https://dig.watch/resource/kenyan-national-cybersecurity-strategy-2022-2027"],
+    ["Digital Priorities Survive as Kenya Cuts ICT Spending","TechTrendsKE, 12 Jun 2026","https://techtrendske.co.ke/2026/06/12/kenya-ict-budget-falls-digital-superhighway-2026/"],
+    ["Kenya and the World Bank Group Provide a $390 Million Boost the Digital Economy","World Bank, 5 Apr 2023","https://www.worldbank.org/en/news/press-release/2023/04/05/kenya-afe-and-the-world-bank-group-provide-a-390-million-boost-the-digital-economy"],
+    ["Poland takes e-government platform offline following cyberattack","SC Media, 12 Nov 2026","https://www.scworld.com/brief/poland-takes-e-government-platform-offline-following-cyberattack"],
+    ["Czech digital ID app eDoklady goes offline after Citizen Portal hack","Biometric Update, 30 Nov 2026","https://www.biometricupdate.com/202611/czech-digital-id-app-edoklady-goes-offline-after-citizen-portal-hack"],
+    ["DWP confirms it was targeted by cyber attack","ITV News, 28 Nov 2026","https://www.itv.com/news/2026-11-28/dwp-confirms-it-was-targeted-by-cyber-attack"],
+    ["Indonesia president orders audit of government data centers after it finds most of the data they store is not backed up","TechRadar Pro, 1 Jul 2024","https://www.techradar.com/pro/indonesia-president-orders-audit-of-government-data-centers-after-it-finds-most-of-the-data-they-store-is-not-backed-up"],
+    ["Personal information potentially compromised in ransomware attack, says Justice dept","SAnews, South African Government, 5 Oct 2021","https://www.sanews.gov.za/node/54239"],
+    ["Five AIIMS servers were affected, 1.3 TB of data encrypted in cyber attack: MoS IT","The News Minute (PTI), 17 Dec 2022","https://www.thenewsminute.com/news/five-aiims-servers-were-affected-13-tb-data-encrypted-cyber-attack-mos-it-171032"],
+    ["Estonia resolves its ID-card crisis","Estonian Information System Authority (RIA), 8 Dec 2017","https://ria.ee/en/news/estonia-resolves-its-id-card-crisis"],
+    ["IBM Report: 13% Of Organizations Reported Breaches Of AI Models or Applications","IBM Newsroom, 30 Jul 2025","https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls"],
+    ["How Much Does a Data Breach Cost? IBM’s 2026 Report Puts the US Average at $11.5 Million","Security Boulevard, 25 Aug 2026","https://securityboulevard.com/2026/08/how-much-does-a-data-breach-cost-ibms-2026-report-puts-the-us-average-at-11-5-million/"],
+    ["Kenya’s data regulator issues AI guidance, treats offshore AI prompts as data transfers","TechTrendsKE, 2 Dec 2026","https://techtrendske.co.ke/2026/12/02/kenyas-data-regulator-issues-ai-guidance/"]
+  ],
+  related:['n187','n202','n189','n184','n190','n185']
+},
+{
   id:"a6",
   theme:"dpi",
   sector:"Government",
