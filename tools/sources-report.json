@@ -1,0 +1,1495 @@
+{
+ "checked": "2026-12-05",
+ "total": 160,
+ "ok": 108,
+ "blocked": 45,
+ "broken": 7,
+ "problems": [
+  {
+   "name": "UNDP Digital",
+   "url": "https://www.undp.org/digital",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.undp.org/digital"
+  },
+  {
+   "name": "UNHCR (digital identity and inclusion)",
+   "url": "https://www.unhcr.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.unhcr.org/"
+  },
+  {
+   "name": "IMF",
+   "url": "https://www.imf.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.imf.org/"
+  },
+  {
+   "name": "OECD",
+   "url": "https://www.oecd.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.oecd.org/"
+  },
+  {
+   "name": "ASEAN",
+   "url": "https://asean.org/",
+   "status": "broken",
+   "code": 307,
+   "final": "https://asean.org/"
+  },
+  {
+   "name": "African Development Bank",
+   "url": "https://www.afdb.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.afdb.org/"
+  },
+  {
+   "name": "UN ECLAC",
+   "url": "https://www.cepal.org/en",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.cepal.org/en"
+  },
+  {
+   "name": "Inter-American Development Bank",
+   "url": "https://www.iadb.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.iadb.org/"
+  },
+  {
+   "name": "UN ESCWA",
+   "url": "https://www.unescwa.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.unescwa.org/"
+  },
+  {
+   "name": "Council of Europe",
+   "url": "https://www.coe.int/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.coe.int/"
+  },
+  {
+   "name": "a2i (Aspire to Innovate), Bangladesh",
+   "url": "https://a2i.gov.bd/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://a2i.gov.bd/"
+  },
+  {
+   "name": "BTRC, Bangladesh",
+   "url": "https://btrc.gov.bd/",
+   "status": "broken",
+   "code": 0,
+   "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+  },
+  {
+   "name": "Center for Global Development",
+   "url": "https://www.cgdev.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.cgdev.org/"
+  },
+  {
+   "name": "Open Government Partnership",
+   "url": "https://www.opengovpartnership.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.opengovpartnership.org/"
+  },
+  {
+   "name": "Global Forum on Cyber Expertise",
+   "url": "https://thegfce.org/",
+   "status": "broken",
+   "code": 0,
+   "error": "ECONNREFUSED"
+  },
+  {
+   "name": "StEP Initiative (e-waste)",
+   "url": "https://www.step-initiative.org/",
+   "status": "broken",
+   "code": 0,
+   "error": "UND_ERR_SOCKET"
+  },
+  {
+   "name": "GSMA (incl. mobile money)",
+   "url": "https://www.gsma.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.gsma.com/"
+  },
+  {
+   "name": "Better Than Cash Alliance",
+   "url": "https://www.betterthancash.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.betterthancash.org/"
+  },
+  {
+   "name": "LIRNEasia",
+   "url": "https://lirneasia.net/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://lirneasia.net/"
+  },
+  {
+   "name": "Reuters",
+   "url": "https://www.reuters.com/",
+   "status": "blocked",
+   "code": 401,
+   "final": "https://www.reuters.com/"
+  },
+  {
+   "name": "Associated Press",
+   "url": "https://apnews.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://apnews.com/"
+  },
+  {
+   "name": "AFP",
+   "url": "https://www.afp.com/en",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.afp.com/en"
+  },
+  {
+   "name": "Financial Times",
+   "url": "https://www.ft.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.ft.com/"
+  },
+  {
+   "name": "The Economist",
+   "url": "https://www.economist.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.economist.com/"
+  },
+  {
+   "name": "Bloomberg",
+   "url": "https://www.bloomberg.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.bloomberg.com/"
+  },
+  {
+   "name": "Devex",
+   "url": "https://www.devex.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.devex.com/"
+  },
+  {
+   "name": "OpenGov Asia",
+   "url": "https://opengovasia.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://opengovasia.com/"
+  },
+  {
+   "name": "The Financial Express",
+   "url": "https://thefinancialexpress.com.bd/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://thefinancialexpress.com.bd/"
+  },
+  {
+   "name": "Business Standard",
+   "url": "https://www.business-standard.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.business-standard.com/"
+  },
+  {
+   "name": "MediaNama",
+   "url": "https://www.medianama.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.medianama.com/"
+  },
+  {
+   "name": "Dawn",
+   "url": "https://www.dawn.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.dawn.com/"
+  },
+  {
+   "name": "Business Recorder",
+   "url": "https://www.brecorder.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.brecorder.com/"
+  },
+  {
+   "name": "EconomyNext",
+   "url": "https://economynext.com/",
+   "status": "broken",
+   "code": 520,
+   "final": "https://economynext.com/"
+  },
+  {
+   "name": "Nation",
+   "url": "https://nation.africa/kenya",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://nation.africa/kenya"
+  },
+  {
+   "name": "TechCabal",
+   "url": "https://techcabal.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://techcabal.com/"
+  },
+  {
+   "name": "Techpoint Africa",
+   "url": "https://techpoint.africa/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://techpoint.africa/"
+  },
+  {
+   "name": "Daily Monitor",
+   "url": "https://www.monitor.co.ug/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.monitor.co.ug/"
+  },
+  {
+   "name": "Nile Post",
+   "url": "https://nilepost.co.ug/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://nilepost.co.ug/"
+  },
+  {
+   "name": "El País (English)",
+   "url": "https://english.elpais.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://english.elpais.com/"
+  },
+  {
+   "name": "Euractiv",
+   "url": "https://www.euractiv.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.rapporteur.com/"
+  },
+  {
+   "name": "Computer Weekly",
+   "url": "https://www.computerweekly.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.computerweekly.com/"
+  },
+  {
+   "name": "UN E-Government Knowledgebase (EGDI)",
+   "url": "https://publicadministration.desa.un.org/egovkb",
+   "status": "broken",
+   "code": 0,
+   "error": "HPE_INVALID_HEADER_TOKEN"
+  },
+  {
+   "name": "UNCTAD Cyberlaw Tracker",
+   "url": "https://unctad.org/page/cyberlaw-tracker",
+   "status": "broken",
+   "code": 404,
+   "final": "https://unctad.org/page/cyberlaw-tracker"
+  },
+  {
+   "name": "IMF Financial Access Survey",
+   "url": "https://data.imf.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://data.imf.org/"
+  },
+  {
+   "name": "UNDP careers and consultant notices",
+   "url": "https://www.undp.org/careers",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.undp.org/careers"
+  },
+  {
+   "name": "UN Talent",
+   "url": "https://untalent.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://untalent.org/"
+  },
+  {
+   "name": "Impactpool",
+   "url": "https://www.impactpool.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.impactpool.org/"
+  },
+  {
+   "name": "AfDB careers",
+   "url": "https://www.afdb.org/en/about-us/careers",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.afdb.org/en/about-us/careers"
+  },
+  {
+   "name": "IDB careers",
+   "url": "https://www.iadb.org/en/careers",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.iadb.org/en/careers"
+  },
+  {
+   "name": "Omidyar Network",
+   "url": "https://omidyar.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://omidyar.com/"
+  },
+  {
+   "name": "Mozilla Foundation",
+   "url": "https://www.mozillafoundation.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.mozillafoundation.org/"
+  },
+  {
+   "name": "GSMA Innovation Fund",
+   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/"
+  }
+ ],
+ "all": [
+  {
+   "name": "UN DESA (E-Government Survey)",
+   "url": "https://publicadministration.desa.un.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://publicadministration.desa.un.org/"
+  },
+  {
+   "name": "UNDP Digital",
+   "url": "https://www.undp.org/digital",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.undp.org/digital"
+  },
+  {
+   "name": "ITU",
+   "url": "https://www.itu.int/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.itu.int/"
+  },
+  {
+   "name": "UNICEF",
+   "url": "https://www.unicef.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.unicef.org/"
+  },
+  {
+   "name": "WHO (digital health)",
+   "url": "https://www.who.int/health-topics/digital-health",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.who.int/health-topics/digital-health"
+  },
+  {
+   "name": "FAO (digital agriculture)",
+   "url": "https://www.fao.org/digital-agriculture/en/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.fao.org/e-agriculture/"
+  },
+  {
+   "name": "UNESCO (education technology and AI ethics)",
+   "url": "https://www.unesco.org/en/digital-education",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.unesco.org/en/digital-education"
+  },
+  {
+   "name": "UNCTAD (digital economy and e-commerce)",
+   "url": "https://unctad.org/topic/ecommerce-and-digital-economy",
+   "status": "ok",
+   "code": 200,
+   "final": "https://unctad.org/topic/ecommerce-and-digital-economy"
+  },
+  {
+   "name": "UNEP",
+   "url": "https://www.unep.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.unep.org/en"
+  },
+  {
+   "name": "UNHCR (digital identity and inclusion)",
+   "url": "https://www.unhcr.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.unhcr.org/"
+  },
+  {
+   "name": "ILO (social protection)",
+   "url": "https://www.ilo.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.ilo.org/"
+  },
+  {
+   "name": "WIPO",
+   "url": "https://www.wipo.int/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.wipo.int/"
+  },
+  {
+   "name": "World Bank Digital Development",
+   "url": "https://www.worldbank.org/en/topic/digitaldevelopment",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.worldbank.org/ext/en/topic/digital-and-ai"
+  },
+  {
+   "name": "World Bank ID4D",
+   "url": "https://id4d.worldbank.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://id4d.worldbank.org/"
+  },
+  {
+   "name": "IMF",
+   "url": "https://www.imf.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.imf.org/"
+  },
+  {
+   "name": "Bank for International Settlements",
+   "url": "https://www.bis.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.bis.org/"
+  },
+  {
+   "name": "OECD",
+   "url": "https://www.oecd.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.oecd.org/"
+  },
+  {
+   "name": "UN ESCAP",
+   "url": "https://www.unescap.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.unescap.org/"
+  },
+  {
+   "name": "Asian Development Bank",
+   "url": "https://www.adb.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.adb.org/"
+  },
+  {
+   "name": "ASEAN",
+   "url": "https://asean.org/",
+   "status": "broken",
+   "code": 307,
+   "final": "https://asean.org/"
+  },
+  {
+   "name": "UN Economic Commission for Africa",
+   "url": "https://www.uneca.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.uneca.org/"
+  },
+  {
+   "name": "African Union",
+   "url": "https://au.int/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://au.int/en"
+  },
+  {
+   "name": "Smart Africa",
+   "url": "https://smartafrica.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://smartafrica.org/"
+  },
+  {
+   "name": "African Development Bank",
+   "url": "https://www.afdb.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.afdb.org/"
+  },
+  {
+   "name": "Africa CDC",
+   "url": "https://africacdc.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://africacdc.org/"
+  },
+  {
+   "name": "UN ECLAC",
+   "url": "https://www.cepal.org/en",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.cepal.org/en"
+  },
+  {
+   "name": "Inter-American Development Bank",
+   "url": "https://www.iadb.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.iadb.org/"
+  },
+  {
+   "name": "CISA (US Cybersecurity and Infrastructure Security Agency)",
+   "url": "https://www.cisa.gov/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.cisa.gov/"
+  },
+  {
+   "name": "UN ESCWA",
+   "url": "https://www.unescwa.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.unescwa.org/"
+  },
+  {
+   "name": "European Commission digital strategy",
+   "url": "https://digital-strategy.ec.europa.eu/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://digital-strategy.ec.europa.eu/en"
+  },
+  {
+   "name": "EUR-Lex (EU law)",
+   "url": "https://eur-lex.europa.eu/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://eur-lex.europa.eu/"
+  },
+  {
+   "name": "Council of Europe",
+   "url": "https://www.coe.int/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.coe.int/"
+  },
+  {
+   "name": "ENISA (EU Agency for Cybersecurity)",
+   "url": "https://www.enisa.europa.eu/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.enisa.europa.eu/"
+  },
+  {
+   "name": "National Cyber Security Centre (UK)",
+   "url": "https://www.ncsc.gov.uk/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.ncsc.gov.uk/"
+  },
+  {
+   "name": "ICT Division, Bangladesh",
+   "url": "https://ictd.gov.bd/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://ictd.gov.bd/"
+  },
+  {
+   "name": "a2i (Aspire to Innovate), Bangladesh",
+   "url": "https://a2i.gov.bd/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://a2i.gov.bd/"
+  },
+  {
+   "name": "BTRC, Bangladesh",
+   "url": "https://btrc.gov.bd/",
+   "status": "broken",
+   "code": 0,
+   "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+  },
+  {
+   "name": "Bangladesh Bank",
+   "url": "https://www.bb.org.bd/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.bb.org.bd/"
+  },
+  {
+   "name": "Press Information Bureau, India",
+   "url": "https://pib.gov.in/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+  },
+  {
+   "name": "Monetary Authority of Singapore",
+   "url": "https://www.mas.gov.sg/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.mas.gov.sg/"
+  },
+  {
+   "name": "Digital Agency, Japan",
+   "url": "https://www.digital.go.jp/en",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.digital.go.jp/en"
+  },
+  {
+   "name": "Co-Develop",
+   "url": "https://www.codevelop.fund/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.codevelop.fund/"
+  },
+  {
+   "name": "Digital Public Goods Alliance",
+   "url": "https://digitalpublicgoods.net/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.digitalpublicgoods.net/"
+  },
+  {
+   "name": "Centre for Digital Public Infrastructure (CDPI)",
+   "url": "https://cdpi.dev/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://cdpi.dev/"
+  },
+  {
+   "name": "Center for Global Development",
+   "url": "https://www.cgdev.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.cgdev.org/"
+  },
+  {
+   "name": "Open Government Partnership",
+   "url": "https://www.opengovpartnership.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.opengovpartnership.org/"
+  },
+  {
+   "name": "Access Now",
+   "url": "https://www.accessnow.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.accessnow.org/"
+  },
+  {
+   "name": "Internet Society",
+   "url": "https://www.internetsociety.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.internetsociety.org/"
+  },
+  {
+   "name": "Ada Lovelace Institute",
+   "url": "https://www.adalovelaceinstitute.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.adalovelaceinstitute.org/"
+  },
+  {
+   "name": "Stanford HAI (AI Index)",
+   "url": "https://hai.stanford.edu/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://hai.stanford.edu/"
+  },
+  {
+   "name": "Partnership on AI",
+   "url": "https://partnershiponai.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://partnershiponai.org/"
+  },
+  {
+   "name": "Global Forum on Cyber Expertise",
+   "url": "https://thegfce.org/",
+   "status": "broken",
+   "code": 0,
+   "error": "ECONNREFUSED"
+  },
+  {
+   "name": "CyberPeace Institute",
+   "url": "https://cyberpeaceinstitute.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://protect.ngo/"
+  },
+  {
+   "name": "FIRST (incident response teams)",
+   "url": "https://www.first.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.first.org/"
+  },
+  {
+   "name": "Digital Square (PATH)",
+   "url": "https://digitalsquare.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.globalgoodsguidebook.org/"
+  },
+  {
+   "name": "Transform Health",
+   "url": "https://transformhealthcoalition.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://transformhealthcoalition.org/"
+  },
+  {
+   "name": "CGIAR",
+   "url": "https://www.cgiar.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.cgiar.org/"
+  },
+  {
+   "name": "StEP Initiative (e-waste)",
+   "url": "https://www.step-initiative.org/",
+   "status": "broken",
+   "code": 0,
+   "error": "UND_ERR_SOCKET"
+  },
+  {
+   "name": "GSMA (incl. mobile money)",
+   "url": "https://www.gsma.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.gsma.com/"
+  },
+  {
+   "name": "CGAP",
+   "url": "https://www.cgap.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.cgap.org/"
+  },
+  {
+   "name": "Alliance for Financial Inclusion",
+   "url": "https://www.afi-global.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://afi-global.org/"
+  },
+  {
+   "name": "Better Than Cash Alliance",
+   "url": "https://www.betterthancash.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.betterthancash.org/"
+  },
+  {
+   "name": "Observer Research Foundation",
+   "url": "https://www.orfonline.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.orfonline.org/"
+  },
+  {
+   "name": "LIRNEasia",
+   "url": "https://lirneasia.net/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://lirneasia.net/"
+  },
+  {
+   "name": "CIPESA",
+   "url": "https://cipesa.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://cipesa.org/"
+  },
+  {
+   "name": "Research ICT Africa",
+   "url": "https://researchictafrica.net/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://researchictafrica.net/"
+  },
+  {
+   "name": "ID4Africa",
+   "url": "https://id4africa.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://id4africa.com/"
+  },
+  {
+   "name": "Derechos Digitales",
+   "url": "https://www.derechosdigitales.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.derechosdigitales.org/"
+  },
+  {
+   "name": "Reuters",
+   "url": "https://www.reuters.com/",
+   "status": "blocked",
+   "code": 401,
+   "final": "https://www.reuters.com/"
+  },
+  {
+   "name": "Associated Press",
+   "url": "https://apnews.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://apnews.com/"
+  },
+  {
+   "name": "AFP",
+   "url": "https://www.afp.com/en",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.afp.com/en"
+  },
+  {
+   "name": "BBC News",
+   "url": "https://www.bbc.com/news",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.bbc.com/news"
+  },
+  {
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.theguardian.com/us"
+  },
+  {
+   "name": "Financial Times",
+   "url": "https://www.ft.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.ft.com/"
+  },
+  {
+   "name": "The Economist",
+   "url": "https://www.economist.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.economist.com/"
+  },
+  {
+   "name": "Bloomberg",
+   "url": "https://www.bloomberg.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.bloomberg.com/"
+  },
+  {
+   "name": "Rest of World",
+   "url": "https://restofworld.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://restofworld.org/"
+  },
+  {
+   "name": "Devex",
+   "url": "https://www.devex.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.devex.com/"
+  },
+  {
+   "name": "Biometric Update",
+   "url": "https://www.biometricupdate.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.biometricupdate.com/"
+  },
+  {
+   "name": "ID Tech Wire",
+   "url": "https://idtechwire.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://idtechwire.com/"
+  },
+  {
+   "name": "The Record (cybersecurity)",
+   "url": "https://therecord.media/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://therecord.media/"
+  },
+  {
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.securityweek.com/"
+  },
+  {
+   "name": "The Paypers (payments)",
+   "url": "https://thepaypers.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://thepaypers.com/"
+  },
+  {
+   "name": "GovInsider",
+   "url": "https://govinsider.asia/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://govinsider.asia/intl-en"
+  },
+  {
+   "name": "OpenGov Asia",
+   "url": "https://opengovasia.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://opengovasia.com/"
+  },
+  {
+   "name": "Global Government Forum",
+   "url": "https://www.globalgovernmentforum.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.globalgovernmentforum.com/"
+  },
+  {
+   "name": "Apolitical",
+   "url": "https://apolitical.co/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://apolitical.co/en"
+  },
+  {
+   "name": "Elets eGov",
+   "url": "https://egov.eletsonline.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://egov.eletsonline.com/"
+  },
+  {
+   "name": "The Daily Star",
+   "url": "https://www.thedailystar.net/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.thedailystar.net/"
+  },
+  {
+   "name": "The Business Standard",
+   "url": "https://www.tbsnews.net/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.tbsnews.net/"
+  },
+  {
+   "name": "Prothom Alo (English)",
+   "url": "https://en.prothomalo.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://en.prothomalo.com/"
+  },
+  {
+   "name": "The Financial Express",
+   "url": "https://thefinancialexpress.com.bd/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://thefinancialexpress.com.bd/"
+  },
+  {
+   "name": "The Hindu",
+   "url": "https://www.thehindu.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.thehindu.com/"
+  },
+  {
+   "name": "Business Standard",
+   "url": "https://www.business-standard.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.business-standard.com/"
+  },
+  {
+   "name": "MediaNama",
+   "url": "https://www.medianama.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.medianama.com/"
+  },
+  {
+   "name": "Dawn",
+   "url": "https://www.dawn.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.dawn.com/"
+  },
+  {
+   "name": "Business Recorder",
+   "url": "https://www.brecorder.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.brecorder.com/"
+  },
+  {
+   "name": "The Kathmandu Post",
+   "url": "https://kathmandupost.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://kathmandupost.com/"
+  },
+  {
+   "name": "Daily Mirror",
+   "url": "https://www.dailymirror.lk/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.dailymirror.lk/"
+  },
+  {
+   "name": "EconomyNext",
+   "url": "https://economynext.com/",
+   "status": "broken",
+   "code": 520,
+   "final": "https://economynext.com/"
+  },
+  {
+   "name": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://asia.nikkei.com/"
+  },
+  {
+   "name": "South China Morning Post",
+   "url": "https://www.scmp.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.scmp.com/"
+  },
+  {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.thestar.com.my/"
+  },
+  {
+   "name": "Antara News",
+   "url": "https://en.antaranews.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://en.antaranews.com/"
+  },
+  {
+   "name": "Nation",
+   "url": "https://nation.africa/kenya",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://nation.africa/kenya"
+  },
+  {
+   "name": "TechCabal",
+   "url": "https://techcabal.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://techcabal.com/"
+  },
+  {
+   "name": "Techpoint Africa",
+   "url": "https://techpoint.africa/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://techpoint.africa/"
+  },
+  {
+   "name": "Tech Africa News",
+   "url": "https://techafricanews.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://techafricanews.com/"
+  },
+  {
+   "name": "Ecofin Agency",
+   "url": "https://www.ecofinagency.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.ecofinagency.com/"
+  },
+  {
+   "name": "AllAfrica",
+   "url": "https://allafrica.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://allafrica.com/"
+  },
+  {
+   "name": "Daily Monitor",
+   "url": "https://www.monitor.co.ug/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.monitor.co.ug/"
+  },
+  {
+   "name": "Nile Post",
+   "url": "https://nilepost.co.ug/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://nilepost.co.ug/"
+  },
+  {
+   "name": "Premium Times",
+   "url": "https://www.premiumtimesng.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.premiumtimesng.com/"
+  },
+  {
+   "name": "MyJoyOnline",
+   "url": "https://www.myjoyonline.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.myjoyonline.com/"
+  },
+  {
+   "name": "Daily Maverick",
+   "url": "https://www.dailymaverick.co.za/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.dailymaverick.co.za/"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.aljazeera.com/"
+  },
+  {
+   "name": "The National",
+   "url": "https://www.thenationalnews.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.thenationalnews.com/"
+  },
+  {
+   "name": "Arab News",
+   "url": "https://www.arabnews.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.arabnews.com/"
+  },
+  {
+   "name": "El País (English)",
+   "url": "https://english.elpais.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://english.elpais.com/"
+  },
+  {
+   "name": "Americas Quarterly",
+   "url": "https://www.americasquarterly.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.americasquarterly.org/"
+  },
+  {
+   "name": "BNamericas",
+   "url": "https://www.bnamericas.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.bnamericas.com/"
+  },
+  {
+   "name": "Euractiv",
+   "url": "https://www.euractiv.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.rapporteur.com/"
+  },
+  {
+   "name": "Politico Europe",
+   "url": "https://www.politico.eu/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.politico.eu/"
+  },
+  {
+   "name": "Computer Weekly",
+   "url": "https://www.computerweekly.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.computerweekly.com/"
+  },
+  {
+   "name": "UN E-Government Knowledgebase (EGDI)",
+   "url": "https://publicadministration.desa.un.org/egovkb",
+   "status": "broken",
+   "code": 0,
+   "error": "HPE_INVALID_HEADER_TOKEN"
+  },
+  {
+   "name": "World Bank GovTech Maturity Index",
+   "url": "https://www.worldbank.org/en/programs/govtech/gtmi",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.worldbank.org/en/programs/govtech/gtmi"
+  },
+  {
+   "name": "World Bank Global Findex",
+   "url": "https://www.worldbank.org/en/publication/globalfindex",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.worldbank.org/en/publication/globalfindex"
+  },
+  {
+   "name": "ITU Global Cybersecurity Index",
+   "url": "https://www.itu.int/en/ITU-D/Cybersecurity/Pages/global-cybersecurity-index.aspx",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.itu.int/en/ITU-D/Cybersecurity/Pages/global-cybersecurity-index.aspx"
+  },
+  {
+   "name": "ITU DataHub (ICT statistics)",
+   "url": "https://datahub.itu.int/",
+   "status": "ok",
+   "code": 202,
+   "final": "https://datahub.itu.int/"
+  },
+  {
+   "name": "UNCTAD Cyberlaw Tracker",
+   "url": "https://unctad.org/page/cyberlaw-tracker",
+   "status": "broken",
+   "code": 404,
+   "final": "https://unctad.org/page/cyberlaw-tracker"
+  },
+  {
+   "name": "OECD.AI Policy Observatory",
+   "url": "https://oecd.ai/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://oecd.ai/en/"
+  },
+  {
+   "name": "UNESCO Global AI Ethics and Governance Observatory",
+   "url": "https://www.unesco.org/ethics-ai/en",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.unesco.org/ethics-ai/en"
+  },
+  {
+   "name": "GSMA Mobile Connectivity Index",
+   "url": "https://www.mobileconnectivityindex.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.mobileconnectivityindex.com/index.html"
+  },
+  {
+   "name": "Digital Public Goods Registry",
+   "url": "https://www.digitalpublicgoods.net/registry",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.digitalpublicgoods.net/registry"
+  },
+  {
+   "name": "IMF Financial Access Survey",
+   "url": "https://data.imf.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://data.imf.org/"
+  },
+  {
+   "name": "Global Data Barometer",
+   "url": "https://globaldatabarometer.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://globaldatabarometer.org/"
+  },
+  {
+   "name": "UN Careers",
+   "url": "https://careers.un.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://careers.un.org/"
+  },
+  {
+   "name": "UNDP careers and consultant notices",
+   "url": "https://www.undp.org/careers",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.undp.org/careers"
+  },
+  {
+   "name": "ITU jobs",
+   "url": "https://jobs.itu.int/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://jobs.itu.int/"
+  },
+  {
+   "name": "UN Talent",
+   "url": "https://untalent.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://untalent.org/"
+  },
+  {
+   "name": "ReliefWeb Jobs",
+   "url": "https://reliefweb.int/jobs",
+   "status": "ok",
+   "code": 200,
+   "final": "https://reliefweb.int/jobs"
+  },
+  {
+   "name": "Impactpool",
+   "url": "https://www.impactpool.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.impactpool.org/"
+  },
+  {
+   "name": "World Bank careers and consultant notices",
+   "url": "https://www.worldbank.org/en/about/careers",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.worldbank.org/ext/en/careers"
+  },
+  {
+   "name": "ADB careers and consultant notices",
+   "url": "https://www.adb.org/work-with-us/careers",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.adb.org/work-with-us/careers"
+  },
+  {
+   "name": "AfDB careers",
+   "url": "https://www.afdb.org/en/about-us/careers",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.afdb.org/en/about-us/careers"
+  },
+  {
+   "name": "IDB careers",
+   "url": "https://www.iadb.org/en/careers",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.iadb.org/en/careers"
+  },
+  {
+   "name": "EU Careers (EPSO)",
+   "url": "https://eu-careers.europa.eu/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://eu-careers.europa.eu/select-language?destination=/node/1"
+  },
+  {
+   "name": "GIZ jobs",
+   "url": "https://jobs.giz.de/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://jobs.giz.de/index.php?ac=search_result"
+  },
+  {
+   "name": "BDJobs",
+   "url": "https://www.bdjobs.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://bdjobs.com/h/"
+  },
+  {
+   "name": "PNG JobSeek",
+   "url": "https://www.pngjobseek.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.pngjobseek.com/"
+  },
+  {
+   "name": "Gates Foundation",
+   "url": "https://www.gatesfoundation.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.gatesfoundation.org/"
+  },
+  {
+   "name": "Rockefeller Foundation",
+   "url": "https://www.rockefellerfoundation.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.rockefellerfoundation.org/"
+  },
+  {
+   "name": "Wellcome",
+   "url": "https://wellcome.org/grant-funding",
+   "status": "ok",
+   "code": 200,
+   "final": "https://wellcome.org/research-funding"
+  },
+  {
+   "name": "Omidyar Network",
+   "url": "https://omidyar.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://omidyar.com/"
+  },
+  {
+   "name": "Mozilla Foundation",
+   "url": "https://www.mozillafoundation.org/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.mozillafoundation.org/"
+  },
+  {
+   "name": "Google.org",
+   "url": "https://www.google.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.google.org/"
+  },
+  {
+   "name": "UNICEF Venture Fund",
+   "url": "https://www.unicefventurefund.org/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.unicefventurefund.org/"
+  },
+  {
+   "name": "GSMA Innovation Fund",
+   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/"
+  },
+  {
+   "name": "IDRC (Canada)",
+   "url": "https://idrc-crdi.ca/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://idrc-crdi.ca/en"
+  },
+  {
+   "name": "EU Funding & Tenders portal (calls for proposals only)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/"
+  }
+ ]
+}
