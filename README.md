@@ -19,6 +19,7 @@ Earlier names: the site was Digivern, then CGTK, before GovTec (December 2026 co
 | `events.js` | Events calendar (EVENTS) and open grants and funding calls (FUNDING) |
 | `tools/collect-leads.mjs` and `.github/workflows/collect-leads.yml` | Daily lead collection from Gemini and ChatGPT (see below) |
 | `images.js`, `img/`, `tools/process-images.mjs`, `.github/workflows/process-images.yml` | Images for news items (see below) |
+| `tools/check-sources.mjs` and `.github/workflows/check-sources.yml` | Monthly link check of the "Our sources" list (`SOURCES` in `data.js`: name, url, group, region, country, sectors). Writes `tools/sources-report.json` and sets `SOURCES_CHECKED`. The page shows how many news items cite each source; "Propose a source" posts to the Netlify contact form with the subject "GovTec source proposal". |
 | `analysis.js` | In-depth analysis: key numbers, charts, timeline, impact assessment, global and in-country comparison, numbered sources |
 | `_headers` | Security headers |
 | `wrangler.toml` | Cloudflare Pages settings and the statistics database binding |

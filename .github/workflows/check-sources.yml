@@ -1,0 +1,39 @@
+# Checks every link on the "Our sources" page (SOURCES in data.js) on the 1st of each month, and whenever the checker changes.
+# Writes tools/sources-report.json and sets SOURCES_CHECKED in data.js. The daily update reads the report at the monthly source review.
+name: Check source links
+
+on:
+  schedule:
+    - cron: '0 1 1 * *'
+  push:
+    branches: [main]
+    paths: ['tools/check-sources.mjs', '.github/workflows/check-sources.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: check-sources
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check links
+        run: node tools/check-sources.mjs .
+      - name: Commit report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/sources-report.json data.js
+          git diff --cached --quiet && exit 0
+          git commit -m "Source link check $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 10; done
+          exit 1

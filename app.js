@@ -1,11 +1,11 @@
 (function(){
 const $ = s => document.querySelector(s);
-const {EGDI_SOURCE, UPDATED, THEMES, T, SECTORS, SECTOR_DESC, SECTOR_GROUPS, REGIONS, NEWS, TRUST, REPORTS, PROFILES, COUNTRIES, LAWS, LAWCATS, GLOSSARY, SOURCES, SAMPLE_QS, ANSWERS, NEWSORDER, BRIEF} = window.DV;
+const {EGDI_SOURCE, UPDATED, THEMES, T, SECTORS, SECTOR_DESC, SECTOR_GROUPS, REGIONS, NEWS, TRUST, REPORTS, PROFILES, COUNTRIES, LAWS, LAWCATS, GLOSSARY, SOURCES, SAMPLE_QS, ANSWERS, NEWSORDER, BRIEF, SOURCE_GROUPS, SOURCES_CHECKED} = window.DV;
 const WRITEUPS = window.DV.WRITEUPS || [];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 /* ---------- state ---------- */
-const st = {theme:'all', newsTheme:'all', sector:'all', sub:'all', region:'all', official:false, confirmed:false, q:'', lawCat:'all', lawQ:'', cRegion:'all', cQ:'', cSort:'name', cOnly:false, tTheme:'all', glossQ:'', askI:0, askFree:''};
+const st = {theme:'all', newsTheme:'all', sector:'all', sub:'all', region:'all', official:false, confirmed:false, q:'', lawCat:'all', lawQ:'', cRegion:'all', cQ:'', cSort:'name', cOnly:false, tTheme:'all', glossQ:'', askI:0, askFree:'', srcRegion:'all', srcSector:'all'};
 try { const saved = JSON.parse(localStorage.getItem('digivern-filters')||'{}'); Object.assign(st, saved); } catch(e) {}
 function persist(){ try{ localStorage.setItem('digivern-filters', JSON.stringify({region:st.region, official:st.official, confirmed:st.confirmed})); }catch(e){} }
 
@@ -587,10 +587,48 @@ V.about = () => pagehead('How GovTec works','How GovTec works','Every item is dr
     </div>
   </div></section>`;
 
-V.sources = () => pagehead('Our sources','Our sources','GovTec only collects from approved sources. The list is reviewed every month, and anyone can propose a new source.',`<a class="btn" href="#contact">Propose a source</a>`) + `
-  <section class="band"><div class="wrap grid g3">
-    ${Object.entries(SOURCES).map(([k,v])=>`<div class="card"><h3>${k}</h3><ul style="margin:0;padding-left:18px" class="stack">${v.map(s=>`<li style="margin:0">${esc(s)}</li>`).join('')}</ul></div>`).join('')}
-  </div><div class="wrap"><p class="muted" style="margin-top:16px">GovTec respects each site's terms and robots.txt, writes short summaries in its own words, links to the original and never republishes full text.</p></div></section>`;
+/* Our sources: grouped, linked list with region and sector filters. "Cited in N items" counts news items whose links
+   point to the source's website. The proposal form posts to the Netlify "contact" form with its own email subject. */
+const hostOf = u => { try { return new URL(u).hostname.replace(/^www\./,''); } catch(e) { return ''; } };
+let srcCites = null;
+function citeCount(url){
+  if (!srcCites) { srcCites = {}; NEWS.forEach(n => (n.links||[]).forEach(l => { const h = hostOf(l[2]); if (h) srcCites[h] = (srcCites[h]||0) + 1; })); }
+  const h = hostOf(url); if (!h) return 0;
+  return Object.entries(srcCites).reduce((a,[k,v]) => a + (k === h || k.endsWith('.'+h) ? v : 0), 0);
+}
+V.sources = () => {
+  const match = x => (st.srcRegion === 'all' || x.region === st.srcRegion || (st.srcRegion !== 'Global' && x.region === 'Global')) &&
+                     (st.srcSector === 'all' || !x.sectors.length || x.sectors.includes(st.srcSector));
+  const shown = SOURCES.filter(match);
+  const item = x => {
+    const n = x.url ? citeCount(x.url) : 0;
+    const meta = [x.country || x.region, x.sectors.length ? x.sectors.join(', ') : '', x.note || '', n ? `cited in ${n} news item${n>1?'s':''}` : ''].filter(Boolean).map(esc).join(' · ');
+    return `<li style="margin:0">${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>` : `<b>${esc(x.name)}</b>`}<br><span class="muted" style="font-size:.88rem">${meta}</span></li>`;
+  };
+  return pagehead('Our sources','Our sources',`GovTec checks these ${SOURCES.length} sources first. Every news item links to its original source, which can also be a national outlet or official site not listed here. The list is reviewed every month, and anyone can propose a new source.`,`<a class="btn" href="#propose-source" data-act="srcpropose">Propose a source</a>`) + `
+  <section class="band"><div class="wrap stack" style="gap:14px">
+    <div class="row" role="toolbar" aria-label="Filter by region"><button class="chip" data-act="srcregion" data-v="all" aria-pressed="${st.srcRegion==='all'}">All regions</button>${REGIONS.map(r=>`<button class="chip" data-act="srcregion" data-v="${r}" aria-pressed="${st.srcRegion===r}">${r}</button>`).join('')}</div>
+    <div class="row" role="toolbar" aria-label="Filter by sector"><button class="chip" data-act="srcsector" data-v="all" aria-pressed="${st.srcSector==='all'}">All sectors</button>${SECTORS.map(x=>`<button class="chip" data-act="srcsector" data-v="${esc(x)}" aria-pressed="${st.srcSector===x}">${esc(x)}</button>`).join('')}</div>
+    <p class="muted" style="margin:0">Showing ${shown.length} of ${SOURCES.length} sources${st.srcRegion!=='all'&&st.srcRegion!=='Global'?' (global sources included)':''}. Links last checked ${esc(SOURCES_CHECKED)}; they are checked automatically every month.</p>
+    <div class="grid g3">${Object.entries(SOURCE_GROUPS).map(([g,label]) => { const v = shown.filter(x => x.group === g); return v.length ? `<div class="card"><h3>${esc(label)} <span class="muted" style="font-weight:400">${v.length}</span></h3><ul style="margin:0;padding-left:18px" class="stack">${v.map(item).join('')}</ul></div>` : ''; }).join('')}</div>
+    <p class="muted">GovTec respects each site's terms and robots.txt, writes short summaries in its own words, links to the original and never republishes full text. Job and opportunity listings come only from free sites, and GovTec never lists tenders.</p>
+  </div></section>
+  <section class="band" id="propose-source"><div class="wrap layout-side">
+    <div class="main stack" style="gap:16px"><form class="card js-source" name="contact" style="padding:26px;gap:16px" novalidate>
+      <h2 style="margin:0">Propose a source</h2>
+      <input type="hidden" name="form-name" value="contact"><input type="hidden" name="subject" value="GovTec source proposal (%{submissionId})"><input type="hidden" name="topic" value="Propose a source"><input type="hidden" name="message"><p hidden><label>Leave empty <input name="bot-field"></label></p>
+      <div class="field"><label for="p-name">Source name</label><input id="p-name" type="text" required></div>
+      <div class="field"><label for="p-url">Website</label><input id="p-url" type="url" required placeholder="https://"></div>
+      <div class="field"><label for="p-cover">Country, region or sector it covers</label><input id="p-cover" type="text"></div>
+      <div class="field"><label for="p-why">Why GovTec should use it</label><textarea id="p-why" placeholder="For example: official data, original reporting, or a free job portal."></textarea></div>
+      <div class="field"><label for="p-email">Your email</label><input id="p-email" name="email" type="email" required autocomplete="email"></div>
+      <p id="p-err" class="footnote" style="color:var(--warn)" hidden>Please give the source name, a valid website address and your email.</p>
+      <button class="btn" id="p-send" type="submit" style="align-self:flex-start">Send proposal</button>
+    </form>
+    <div id="p-done" class="card" hidden style="background:var(--accent-soft);border-color:transparent"><h3>Proposal sent</h3><p>Thank you. The editors review proposals at the monthly source review.</p></div></div>
+    <aside class="card"><h3>What we look for</h3><p class="muted">Original reporting or official information, a clear owner and contact details, regular updates, and free access for readers. Job portals must not charge applicants.</p></aside>
+  </div></section>`;
+};
 
 V['ai-policy'] = () => pagehead('AI use policy','AI use policy','How GovTec uses AI, and the limits it works within.') + `
   <section class="band"><div class="wrap stack prose" style="gap:14px">
@@ -1114,6 +1152,9 @@ document.addEventListener('click', e => {
   else if (a === 'reset') { Object.assign(st,{newsTheme:'all',sector:'all',sub:'all',region:'all',official:false,confirmed:false,q:''}); persist(); render(); }
   else if (a === 'lawcat') { st.lawCat = v; render(); }
   else if (a === 'cregion') { st.cRegion = v; render(); }
+  else if (a === 'srcregion') { st.srcRegion = v; render(); }
+  else if (a === 'srcsector') { st.srcSector = v; render(); }
+  else if (a === 'srcpropose') { e.preventDefault(); const t = $('#propose-source'); if (t) { t.scrollIntoView({behavior:'smooth'}); setTimeout(() => $('#p-name') && $('#p-name').focus(), 400); } }
   else if (a === 'conly') { st.cOnly = !st.cOnly; render(); }
   else if (a === 'askq') { st.askI = +v; st.askFree = ''; render(); }
   else if (a === 'src' || a === 'jump') { e.preventDefault(); const el = document.getElementById(a==='src' ? 'src-'+v : v); if (el) { el.scrollIntoView({behavior:'smooth',block:'center'}); if (a==='src') { el.classList.add('flash'); setTimeout(()=>el.classList.remove('flash'),1600); } } }
@@ -1180,6 +1221,13 @@ document.addEventListener('submit', e => {
     const ok = $('#k-msg').value.trim() && $('#k-email').value && $('#k-email').checkValidity();
     $('#k-err').textContent = 'Please give a valid email and a message.'; $('#k-err').hidden = !!ok; if (!ok) return;
     netlifySend(f, $('#k-send'), $('#k-done'), $('#k-err'), 'We could not send your message. Please check your connection and try again, or email hello@synapseconsulting.services.');
+  }
+  else if (f.classList.contains('js-source')) {
+    const u = $('#p-url'), em = $('#p-email');
+    const ok = $('#p-name').value.trim() && u.value && u.checkValidity() && em.value && em.checkValidity();
+    $('#p-err').textContent = 'Please give the source name, a valid website address and your email.'; $('#p-err').hidden = !!ok; if (!ok) return;
+    f.querySelector('[name=message]').value = ['Source: ' + $('#p-name').value.trim(), 'Website: ' + u.value.trim(), 'Covers: ' + ($('#p-cover').value.trim() || '-'), 'Why: ' + ($('#p-why').value.trim() || '-')].join('\n');
+    netlifySend(f, $('#p-send'), $('#p-done'), $('#p-err'), 'We could not send your proposal. Please check your connection and try again, or email hello@synapseconsulting.services.');
   }
   else if (f.classList.contains('js-ready')) {
     let s = 0; for (let i=0;i<5;i++){ const r = f.querySelector(`input[name=rq${i}]:checked`); s += r ? +r.value : 0; }
