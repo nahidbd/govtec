@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 4 Dec 2026. 204 news items, 6 in-depth analyses, 36 full country profiles and pages for all 193 UN member states, 79 upcoming events and 91 open grants, fellowships and jobs.
+Updated 5 Dec 2026. 211 news items, 7 in-depth analyses, 37 full country profiles and pages for all 193 UN member states, 76 upcoming events and 90 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -19,6 +19,7 @@ Updated 4 Dec 2026. 204 news items, 6 in-depth analyses, 36 full country profile
 - [RSS feed](https://govtec.org/feed.xml)
 
 ## Latest analysis
+- [One gateway, 32 million records: what Kenya’s disputed eCitizen leak means for one-stop government portals](https://govtec.org/analysis/a7/) (5 Dec 2026): A hacker group says it took 740 GB from eCitizen, the portal through which Kenyans reach some 24,000 government services, and files said to cover 32 million people have begun circulating. The operator denies any data…
 - [Twenty-seven wallets, one deadline: who will be ready for Europe’s digital identity wallet on 24 December?](https://govtec.org/analysis/a6/) (28 Nov 2026): Every EU member state must offer its people a free European Digital Identity Wallet by 24 December 2026. This week Italy opened its IT-Wallet to all, Czechia handed its wallet to a private concessionaire with a 2027…
 - [Twenty-five crore accounts, one in three adults left out: what Bangladesh’s national financial inclusion survey says](https://govtec.org/analysis/a5/) (21 Nov 2026): Bangladesh’s National Financial Inclusion Survey 2025, presented in Dhaka on 18 November, puts formal financial inclusion at 64.5% of adults — short of the 100% the government aimed for by June 2026. Mobile money…
 - [When the front door goes dark: what Poland’s ePUAP attack says about securing shared e-government platforms](https://govtec.org/analysis/a4/) (16 Nov 2026): On 10 November Poland detected a cyberattack on ePUAP, the platform behind official e-mailboxes and Trusted Profile signatures, and took it offline as a precaution. Four days later it was still down, and the minister…
@@ -27,6 +28,13 @@ Updated 4 Dec 2026. 204 news items, 6 in-depth analyses, 36 full country profile
 - [A health card for 200 million people: what Bangladesh can learn from India, the UK and Singapore](https://govtec.org/analysis/a2/) (2 Nov 2026): Bangladesh has promised every citizen an e-health card by 2028, linked to a national health database, and has doubled its health budget. Other countries show that the card is the easy part. Linking records, getting…
 
 ## Latest news
+- [Kenya’s High Court orders the telecom regulator to cut mobile call termination rates to KES 0.06 a minute](https://govtec.org/news/n205/) (3–4 Dec 2026)
+- [Nairobi Securities Exchange signs a memorandum with Circle to explore USDC stablecoin settlement for Kenya’s capital markets](https://govtec.org/news/n206/) (3–4 Dec 2026)
+- [Nepalis expected to pay Indian merchants by QR code within weeks after a fee dispute is settled](https://govtec.org/news/n207/) (1–3 Dec 2026)
+- [Malaysia is phasing MyDigital ID into banks’ e-KYC checks but will not make it mandatory yet, says the Finance Ministry](https://govtec.org/news/n208/) (4 Dec 2026)
+- [Brazil’s data protection authority opens a sanctions case against Paraná over facial recognition for school attendance](https://govtec.org/news/n209/) (3–4 Dec 2026)
+- [Gauteng’s health department has electronic patient records at 23 hospitals and more than 6 million patient profiles](https://govtec.org/news/n210/) (2–3 Dec 2026)
+- [Senegal’s electronic patient record passes 834,000 registered patients](https://govtec.org/news/n211/) (1–4 Dec 2026)
 - [Bangladesh’s telecom regulator readies an auction of 8.4 MHz of E-GSM spectrum this month despite an operator rift](https://govtec.org/news/n199/) (4 Dec 2026)
 - [Nigeria’s central bank sets rules and annual fees of up to N20 million for remittance aggregators, sub-agents and money transfer operators](https://govtec.org/news/n200/) (2–3 Dec 2026)
 - [Sweden opens applications for SverigeID, a state-issued e-ID at the highest assurance level, starting with the police portal](https://govtec.org/news/n204/) (1–3 Dec 2026)
@@ -45,10 +53,3 @@ Updated 4 Dec 2026. 204 news items, 6 in-depth analyses, 36 full country profile
 - [Czechia takes its Citizen Portal and eDoklady digital ID app offline after a cyberattack, then restores them two days later](https://govtec.org/news/n189/) (29 Nov–1 Dec 2026)
 - [Hackers break into Kazakhstan’s BilimClass school e-diary days after an outage and change subject names in pupils’ planners](https://govtec.org/news/n188/) (27–30 Nov 2026)
 - [Hackers begin leaking Kenyan eCitizen records said to cover 32 million people, including fingerprints and health IDs](https://govtec.org/news/n187/) (15–30 Nov 2026)
-- [China–ASEAN free trade area upgrade takes effect, adding rules on single windows, e-invoicing, e-payments and AI cooperation](https://govtec.org/news/n186/) (1 Dec 2026)
-- [Bank of Ghana temporarily cuts mobile money and bank transaction limits after cyberattacks on financial firms](https://govtec.org/news/n185/) (29–30 Nov 2026)
-- [UK confirms a deliberate cyberattack on its benefits and pensions department, and the prime minister says AI tools were likely used](https://govtec.org/news/n184/) (28–30 Nov 2026)
-- [Brazil’s central bank plans a real-time fraud score for every Pix payment and rules against threatening messages in 2027](https://govtec.org/news/n183/) (26–30 Nov 2026)
-- [Greece plans to launch its GReID national electronic identity in the GOV.GR Wallet in early 2027, usable across EU borders](https://govtec.org/news/n181/) (27 Nov 2026)
-- [Taiwan hands over St Kitts and Nevis’s digital identity system; chip-based ID cards come next](https://govtec.org/news/n182/) (25–27 Nov 2026)
-- [ASEAN+3 sets up a working group to link payment systems across borders and align rules on digital assets](https://govtec.org/news/n180/) (26 Nov 2026)
