@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 5 Dec 2026. 211 news items, 7 in-depth analyses, 37 full country profiles and pages for all 193 UN member states, 76 upcoming events and 90 open grants, fellowships and jobs.
+Updated 6 Dec 2026. 220 news items, 7 in-depth analyses, 38 full country profiles and pages for all 193 UN member states, 77 upcoming events and 92 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -28,6 +28,15 @@ Updated 5 Dec 2026. 211 news items, 7 in-depth analyses, 37 full country profile
 - [A health card for 200 million people: what Bangladesh can learn from India, the UK and Singapore](https://govtec.org/analysis/a2/) (2 Nov 2026): Bangladesh has promised every citizen an e-health card by 2028, linked to a national health database, and has doubled its health budget. Other countries show that the card is the easy part. Linking records, getting…
 
 ## Latest news
+- [Airtel Money Kenya ends free transfers between its own wallets, giving up its main price edge over M-PESA](https://govtec.org/news/n215/) (26 Nov–4 Dec 2026)
+- [Kenya’s MPs pass a bill letting trade inspectors make online platforms identify and remove misleading sellers](https://govtec.org/news/n216/) (26 Nov–4 Dec 2026)
+- [Spain’s Bizum and Bulgaria’s Blink link up so users can send instant payments between the two countries](https://govtec.org/news/n214/) (3 Dec 2026)
+- [India’s central bank issues final model risk rules for lenders, with controls on agentic AI and a right to reach a human](https://govtec.org/news/n213/) (3–4 Dec 2026)
+- [Lawyer asks Bangladesh’s High Court to restore mobile money accounts frozen across Gopalganj district since 25 November](https://govtec.org/news/n212/) (25 Nov–4 Dec 2026)
+- [Senegal’s ministry-backed phone tutor in Wolof and French showcased as Africa looks to voice AI for offline schools](https://govtec.org/news/n220/) (2–4 Dec 2026)
+- [FAO brings satellite crop monitoring and e-vouchers to DR Congo’s Kwamouth, where insecurity keeps field staff out](https://govtec.org/news/n219/) (1–4 Dec 2026)
+- [Greece investigates cyberattacks on its Foreign and Justice ministries; cyber agency chief points to a Chinese group](https://govtec.org/news/n217/) (1–2 Dec 2026)
+- [Malaysia has trained 6,691 civil servants to use AI in daily work, the digital minister tells Parliament](https://govtec.org/news/n218/) (30 Nov–1 Dec 2026)
 - [Kenya’s High Court orders the telecom regulator to cut mobile call termination rates to KES 0.06 a minute](https://govtec.org/news/n205/) (3–4 Dec 2026)
 - [Nairobi Securities Exchange signs a memorandum with Circle to explore USDC stablecoin settlement for Kenya’s capital markets](https://govtec.org/news/n206/) (3–4 Dec 2026)
 - [Nepalis expected to pay Indian merchants by QR code within weeks after a fee dispute is settled](https://govtec.org/news/n207/) (1–3 Dec 2026)
@@ -44,12 +53,3 @@ Updated 5 Dec 2026. 211 news items, 7 in-depth analyses, 37 full country profile
 - [Kenya and European partners launch second phase of the Digital Transformation Center, focused on AI, digital jobs and DPI](https://govtec.org/news/n196/) (2 Dec 2026)
 - [Kenya’s bank-owned Pesalink opens its API to fintechs so apps can pay bank accounts without M-PESA](https://govtec.org/news/n195/) (2 Dec 2026)
 - [EU ban on AI ‘nudification’ apps and AI-made child abuse material starts to apply](https://govtec.org/news/n194/) (2 Dec 2026)
-- [ECB’s first digital euro progress report sets a pilot with 36 payment firms for late 2027 but names no launch date](https://govtec.org/news/n193/) (2 Dec 2026)
-- [Ukraine launches ‘ePonds’ digital map of 38,000 water-body plots to attract aquaculture investors](https://govtec.org/news/n198/) (1 Dec 2026)
-- [Bangladesh Bank launches BARTA platform for local letters of credit and bars banks from charging for it](https://govtec.org/news/n197/) (30 Nov–1 Dec 2026)
-- [Indonesia fast-tracks a law to make the national ID number the single key to at least 22 public services](https://govtec.org/news/n192/) (28 Nov–2 Dec 2026)
-- [India’s UPI handles 24.72 billion payments worth ₹31.13 lakh crore in November, a record 824 million a day](https://govtec.org/news/n191/) (1 Dec 2026)
-- [US cyber agency CISA warns that AI ‘agentic offensive frameworks’ have been used in numerous attacks on government agencies](https://govtec.org/news/n190/) (30 Nov–1 Dec 2026)
-- [Czechia takes its Citizen Portal and eDoklady digital ID app offline after a cyberattack, then restores them two days later](https://govtec.org/news/n189/) (29 Nov–1 Dec 2026)
-- [Hackers break into Kazakhstan’s BilimClass school e-diary days after an outage and change subject names in pupils’ planners](https://govtec.org/news/n188/) (27–30 Nov 2026)
-- [Hackers begin leaking Kenyan eCitizen records said to cover 32 million people, including fingerprints and health IDs](https://govtec.org/news/n187/) (15–30 Nov 2026)
