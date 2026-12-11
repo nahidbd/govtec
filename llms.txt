@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 10 Dec 2026. 256 news items, 7 in-depth analyses, 42 full country profiles and pages for all 193 UN member states, 81 upcoming events and 85 open grants, fellowships and jobs.
+Updated 11 Dec 2026. 266 news items, 7 in-depth analyses, 43 full country profiles and pages for all 193 UN member states, 77 upcoming events and 77 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -28,6 +28,16 @@ Updated 10 Dec 2026. 256 news items, 7 in-depth analyses, 42 full country profil
 - [A health card for 200 million people: what Bangladesh can learn from India, the UK and Singapore](https://govtec.org/analysis/a2/) (2 Nov 2026): Bangladesh has promised every citizen an e-health card by 2028, linked to a national health database, and has doubled its health budget. Other countries show that the card is the easy part. Linking records, getting…
 
 ## Latest news
+- [Bangladesh’s government cyber team issues a ‘critical’ alert after intruders break into servers at several state institutions](https://govtec.org/news/n257/) (9–10 Dec 2026)
+- [Sri Lanka signs Infosys to build its MOSIP-based digital ID for 17.5 million people, funded mostly by an Indian grant](https://govtec.org/news/n258/) (9–10 Dec 2026)
+- [EU negotiators agree to create a digital euro with free basic use and capped merchant fees, and to protect the right to pay in cash](https://govtec.org/news/n259/) (10 Dec 2026)
+- [Uttar Pradesh districts start a month-long door-to-door drive to give every resident an ABHA digital health ID](https://govtec.org/news/n260/) (9–11 Dec 2026)
+- [All 30 Ethiopian banks now verify customers with the Fayda digital ID, as the ID agency introduces tokens to shield the national number](https://govtec.org/news/n261/) (7 Dec 2026)
+- [South Korea will extend the right to move personal data between services to all private-sector industries from 20 February 2027](https://govtec.org/news/n262/) (7–10 Dec 2026)
+- [South Africa’s tax agency starts live face checks for eFiling users whose profiles may have been compromised](https://govtec.org/news/n263/) (7–8 Dec 2026)
+- [Nigeria launches an online portal for trustees to register trusts and their real owners with the financial intelligence unit](https://govtec.org/news/n264/) (7 Dec 2026)
+- [UAE issues a federal law letting ministries use AI to take decisions, with risk checks, disclosure to people affected and appeal rights](https://govtec.org/news/n265/) (8 Dec 2026)
+- [Czech Interior Ministry takes systems offline in a second cyberattack in under two weeks, cutting access to the Citizen Portal and digital ID app](https://govtec.org/news/n266/) (10–11 Dec 2026)
 - [Kenya’s counties plan to take connected ‘digital surgery’ to all 47 counties, as the health ministry pitches digital health to UK partners](https://govtec.org/news/n247/) (8–9 Dec 2026)
 - [IGAD ministers endorse a regional cyber threat-sharing centre and spectrum plan, as Kenya reviews its EU-backed cyber resilience project](https://govtec.org/news/n248/) (3–8 Dec 2026)
 - [Rwanda’s eKash instant payment switch passes 8.88 million users, and the central bank plans request-to-pay and one QR code for all](https://govtec.org/news/n249/) (2–6 Dec 2026)
@@ -43,13 +53,3 @@ Updated 10 Dec 2026. 256 news items, 7 in-depth analyses, 42 full country profil
 - [India issues 11.64 crore AgriStack farmer IDs five months ahead of target and ties them to crop insurance, credit and procurement](https://govtec.org/news/n243/) (5 Dec 2026)
 - [West African banking supervisor gives banks and payment firms 18 months to meet new IT security rules, with 10-hour incident reporting](https://govtec.org/news/n244/) (1–5 Dec 2026)
 - [Rwanda’s central bank orders MTN’s mobile money unit to drop a Rwf20 SMS fee on transfers over the national eKash switch](https://govtec.org/news/n245/) (6–7 Dec 2026)
-- [Abu Dhabi starts a programme to help government bodies move their encryption to post-quantum standards](https://govtec.org/news/n246/) (3–4 Dec 2026)
-- [Safaricom and GoPay launch M-PESA QR fare payments for Kenya’s matatus, with fare and fuel records for owners and Saccos](https://govtec.org/news/n231/) (7–8 Dec 2026)
-- [Bangladesh’s telecom regulator moves to halve the number of SIM cards one national ID can register, from ten to five](https://govtec.org/news/n232/) (7 Dec 2026)
-- [Nepal’s joint cyber scam centre freezes millions as fraudsters pose as bank staff on video calls to watch victims log in](https://govtec.org/news/n233/) (6 Dec 2026)
-- [Greece investigates a cyberattack on the systems behind its digital government services and plans wider two-factor checks](https://govtec.org/news/n234/) (4–7 Dec 2026)
-- [Trinidad and Tobago plans MyTT, a single gateway to more than 800 government services, with a first release in 2027](https://govtec.org/news/n235/) (2–7 Dec 2026)
-- [Vietnam will require every online seller, livestream seller and affiliate marketer to verify their identity electronically under a 2027–2030 anti-counterfeiting plan](https://govtec.org/news/n236/) (3–7 Dec 2026)
-- [Malaysia’s new cybercrimes law will make sharing or trading MyDigital ID log-ins for crime an offence punishable by prison](https://govtec.org/news/n237/) (4–7 Dec 2026)
-- [Poland’s National Institute of Public Health cuts links to partner institutions’ systems after a cyber incident](https://govtec.org/news/n238/) (4 Dec 2026)
-- [EU amends its Digital Europe funding plan for 2025–2027 to back cybersecurity, age verification, sovereign AI and the digital identity ecosystem](https://govtec.org/news/n239/) (4 Dec 2026)
