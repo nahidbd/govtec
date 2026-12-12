@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 11 Dec 2026. 266 news items, 7 in-depth analyses, 43 full country profiles and pages for all 193 UN member states, 77 upcoming events and 77 open grants, fellowships and jobs.
+Updated 12 Dec 2026. 272 news items, 8 in-depth analyses, 43 full country profiles and pages for all 193 UN member states, 66 upcoming events and 75 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -19,6 +19,7 @@ Updated 11 Dec 2026. 266 news items, 7 in-depth analyses, 43 full country profil
 - [RSS feed](https://govtec.org/feed.xml)
 
 ## Latest analysis
+- [Public money goes digital: what Europe’s digital euro deal means, and what the world’s other experiments teach](https://govtec.org/analysis/a8/) (12 Dec 2026): After three and a half years of negotiation, the EU agreed on 10 December to create a digital euro: free for people, usable offline, capped at a few thousand euros per wallet and backed by a guarantee that shops must…
 - [One gateway, 32 million records: what Kenya’s disputed eCitizen leak means for one-stop government portals](https://govtec.org/analysis/a7/) (5 Dec 2026): A hacker group says it took 740 GB from eCitizen, the portal through which Kenyans reach some 24,000 government services, and files said to cover 32 million people have begun circulating. The operator denies any data…
 - [Twenty-seven wallets, one deadline: who will be ready for Europe’s digital identity wallet on 24 December?](https://govtec.org/analysis/a6/) (28 Nov 2026): Every EU member state must offer its people a free European Digital Identity Wallet by 24 December 2026. This week Italy opened its IT-Wallet to all, Czechia handed its wallet to a private concessionaire with a 2027…
 - [Twenty-five crore accounts, one in three adults left out: what Bangladesh’s national financial inclusion survey says](https://govtec.org/analysis/a5/) (21 Nov 2026): Bangladesh’s National Financial Inclusion Survey 2025, presented in Dhaka on 18 November, puts formal financial inclusion at 64.5% of adults — short of the 100% the government aimed for by June 2026. Mobile money…
@@ -28,6 +29,12 @@ Updated 11 Dec 2026. 266 news items, 7 in-depth analyses, 43 full country profil
 - [A health card for 200 million people: what Bangladesh can learn from India, the UK and Singapore](https://govtec.org/analysis/a2/) (2 Nov 2026): Bangladesh has promised every citizen an e-health card by 2028, linked to a national health database, and has doubled its health budget. Other countries show that the card is the easy part. Linking records, getting…
 
 ## Latest news
+- [Kenya’s Pesalink urges banks to open their payment systems as free small transfers spread to 32 institutions](https://govtec.org/news/n267/) (2 Dec 2026)
+- [Kenya says 520 community digital hubs are running and 2.3 million people have had digital skills training, against a 20 million target for 2027](https://govtec.org/news/n268/) (8 Dec 2026)
+- [Estonia asks the European Commission whether the EU digital identity wallet should still rely on pre-quantum P-256 cryptography](https://govtec.org/news/n269/) (8–9 Dec 2026)
+- [Australia’s online safety regulator fines TikTok A$364,000 for not handing over documents on its under-16 account ban](https://govtec.org/news/n270/) (9 Dec 2026)
+- [New Zealand officials warn that a US demand for real-time access to fingerprint and criminal records would break privacy law](https://govtec.org/news/n271/) (8–9 Dec 2026)
+- [Alberta’s Court of Appeal rules Clearview AI broke privacy law by scraping Albertans’ faces without consent](https://govtec.org/news/n272/) (4–9 Dec 2026)
 - [Bangladesh’s government cyber team issues a ‘critical’ alert after intruders break into servers at several state institutions](https://govtec.org/news/n257/) (9–10 Dec 2026)
 - [Sri Lanka signs Infosys to build its MOSIP-based digital ID for 17.5 million people, funded mostly by an Indian grant](https://govtec.org/news/n258/) (9–10 Dec 2026)
 - [EU negotiators agree to create a digital euro with free basic use and capped merchant fees, and to protect the right to pay in cash](https://govtec.org/news/n259/) (10 Dec 2026)
@@ -47,9 +54,3 @@ Updated 11 Dec 2026. 266 news items, 7 in-depth analyses, 43 full country profil
 - [DR Congo picks Ghana’s Margins ID Group to build and run its national biometric ID card system under a 15-year partnership](https://govtec.org/news/n253/) (7–9 Dec 2026)
 - [Audit finds 48% of Rwanda’s primary schools have no computers at all, leaving nearly 1.47 million pupils without digital tools](https://govtec.org/news/n254/) (4–9 Dec 2026)
 - [Burkina Faso and the World Bank restructure a slow $150 million digital project, doubling its rural broadband target to 1,000 communities](https://govtec.org/news/n255/) (30 Nov–8 Dec 2026)
-- [Hackers take data on 5 million customers and 335,000 staff from government-owned Australia Post, including salary details](https://govtec.org/news/n256/) (8 Dec 2026)
-- [Bangladesh approves a Tk 9,193 crore project to give every citizen one digital ID and a wallet, joining NID, birth and passport records](https://govtec.org/news/n241/) (8–9 Dec 2026)
-- [India launches Swasthya Sangam, one online register for more than 40 lakh allied and healthcare professionals with QR-coded certificates](https://govtec.org/news/n242/) (7–8 Dec 2026)
-- [India issues 11.64 crore AgriStack farmer IDs five months ahead of target and ties them to crop insurance, credit and procurement](https://govtec.org/news/n243/) (5 Dec 2026)
-- [West African banking supervisor gives banks and payment firms 18 months to meet new IT security rules, with 10-hour incident reporting](https://govtec.org/news/n244/) (1–5 Dec 2026)
-- [Rwanda’s central bank orders MTN’s mobile money unit to drop a Rwf20 SMS fee on transfers over the national eKash switch](https://govtec.org/news/n245/) (6–7 Dec 2026)
