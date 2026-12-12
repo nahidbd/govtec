@@ -19,6 +19,223 @@
 */
 const ANALYSES = [
 {
+  id:"a8",
+  theme:"dpi",
+  sector:"Fintech & payments",
+  region:"Europe",
+  country:"",
+  date:"12 Dec 2026",
+  readMins:17,
+  kicker:"Digital payments · The euro area in global context",
+  title:"Public money goes digital: what Europe’s digital euro deal means, and what the world’s other experiments teach",
+  standfirst:"After three and a half years of negotiation, the EU agreed on 10 December to create a digital euro: free for people, usable offline, capped at a few thousand euros per wallet and backed by a guarantee that shops must still take cash. Why Europe wants public digital money when cash is fading and two US card networks carry much of its card spending, what the deal contains, how China, India, Nigeria, the Bahamas, the United States and Britain have fared, and whether the euro can catch up with Pix and UPI.",
+  infographic:{"title":"The digital euro deal at a glance","sub":"A public means of payment for 21 countries, agreed in law but still at least two to three years from people’s phones.","blocks":[
+    {"type":"stats","title":"The deal in four numbers","items":[
+      {"icon":"coin","v":"€0","l":"cost to people of opening a wallet, holding, sending and receiving digital euro","c":1},
+      {"icon":"card","v":"€10","l":"payments up to this amount carry no merchant or inter-bank fee","c":1},
+      {"icon":"shield","v":"~€3,000","l":"likely holding limit per person, according to ECB President Christine Lagarde (not yet fixed)","c":4},
+      {"icon":"clock","v":"24 months","l":"minimum preparation after the ECB decides to issue","c":1}
+    ]},
+    {"type":"flow","title":"From idea to wallet","steps":[
+      {"date":"Oct 2021","status":"done","icon":"chart","label":"ECB opens investigation phase","c":[20]},
+      {"date":"28 Jun 2023","status":"done","icon":"law","label":"Commission proposes the single currency package","c":[19]},
+      {"date":"19 Dec 2025","status":"done","icon":"law","label":"Council agrees its position","c":[8]},
+      {"date":"9 Jul 2026","status":"done","icon":"law","label":"Parliament adopts its position, 416 to 169","c":[3]},
+      {"date":"10 Dec 2026","status":"done","icon":"check","label":"Political agreement in trilogue","c":[1]},
+      {"date":"H2 2027","status":"planned","icon":"phone","label":"12-month pilot with 36 payment providers","c":[15]},
+      {"date":"2029 at earliest","status":"unclear","icon":"coin","label":"Possible first issuance","c":[4]}
+    ]},
+    {"type":"iconArray","title":"Cash is still used for half of shop payments","pct":52,"icon":"coin","big":"52%","label":"of point-of-sale payments in the euro area were made in cash in 2024, down from 79% in 2016","c":17,"legend":["cash","other means"]},
+    {"type":"compare","title":"Public instant payment systems already at scale","items":[
+      {"label":"India’s UPI, average per day, Nov 2026","v":824,"text":"824 m payments","icon":"transfer"},
+      {"label":"Brazil’s Pix, record day, 4 Dec 2026","v":330.5,"text":"330.5 m payments","icon":"qr"},
+      {"label":"Digital euro, today","v":0,"text":"pilot from H2 2027","icon":"coin","hl":true}
+    ],"c":[40,38,15],"note":"Pix and UPI are instant payment systems run or overseen by central banks, not central bank digital currencies; they show what public payment rails can reach."}
+  ]},
+  keynums:[
+    {"v":"10 Dec 2026","l":"Council and Parliament reach political agreement on the digital euro and on cash as legal tender","c":1},
+    {"v":"~€3,000","l":"holding limit per person mentioned by Christine Lagarde; the exact figure is still to be set","c":4},
+    {"v":"52%","l":"share of shop payments made in cash in the euro area in 2024, down from 79% in 2016","c":17},
+    {"v":"13","l":"euro area countries that relied only on international card schemes for card payments (ECB, 2025)","c":18},
+    {"v":"€1.3 bn","l":"ECB estimate of development costs up to first issuance, plus about €320 m a year to run it","c":14},
+    {"v":"146","l":"countries and currency unions exploring a central bank digital currency; only 3 have fully launched one","c":31}
+  ],
+  body:[
+    {"h":"The short version","p":[
+      "In the early hours of 10 December 2026, negotiators for the European Parliament and the Council of the EU reached a political agreement on the single currency package: a regulation creating a digital euro, a regulation on how it is offered in EU countries outside the euro area, and a regulation that strengthens the legal tender status of euro notes and coins [1][2][6]. The Irish finance minister, Simon Harris, whose country holds the Council presidency, called the deal ‘truly historic’ [3].",
+      "The digital euro will be a form of central bank money that anyone in the euro area can hold in a wallet offered by a bank, a post office, an e-money firm or a regulated crypto-asset provider [1][3]. Opening a wallet, holding money and making and receiving payments will be free; payments between people carry no fee; payments of up to €10 carry no merchant charge; and other merchant fees are capped across the euro area [1]. It will work online and offline, the ECB will not be able to identify users, and offline payments are meant to offer privacy close to cash [1][5]. Most businesses will have to accept it, while shops may no longer refuse cash or put up ‘no cash’ signs [1].",
+      "The deal is not a launch. The texts still need formal approval by both institutions; only then will the European Central Bank decide whether to issue, followed by at least 24 months of preparation [1]. A 12-month pilot with ECB and central bank staff starts in the second half of 2027 [15], and the earliest date for people to pay with digital euro is 2029 — a target the ECB’s latest progress report no longer repeats [3][4]."
+    ]},
+    {"h":"Background and history: why a central bank wants to be in your phone","p":[
+      "Today euro area residents can hold public money in only one form: banknotes and coins. Everything on a card or in an app is a claim on a private bank. The Eurosystem began looking at whether to add a digital form of public money in October 2020, opened a formal two-year investigation phase in October 2021 and moved to a preparation phase in November 2023 [20]. The European Commission put forward its legislative proposal on 28 June 2023 [19].",
+      "Two arguments drove the project. The first is the decline of cash: the share of shop payments made in cash fell from 79% in 2016 to 52% in 2024 [17]. If cash fades, people lose the only means of payment that is public, free to use and accepted everywhere. The second is dependence. An ECB report in February 2025 found that 13 euro area countries relied only on international card schemes for card payments, and that international schemes handled about 61% of euro area card payments in 2022 [18]. Visa and Mastercard processed 47% of the value of euro area card payments in 2025, according to GlobalData figures reported by Fortune [23]. The ECB warned that this ‘raise[s] questions about the EU’s strategic autonomy in payments’ [18].",
+      "The legislation moved slowly. Euro area finance ministers agreed in Copenhagen in September 2025 on how a holding limit would be set: the ECB proposes, member states decide [27][28]. The Council adopted its position on 19 December 2025 under the Danish presidency [8][9]. In Parliament the rapporteur, Fernando Navarrete Rojas of the centre-right EPP, at first wanted the digital euro to be offline-only unless private firms failed to provide a European solution, and had called the project ‘a solution in search of a problem’ [26][9]. He dropped the offline-only position in March 2026, unblocking talks [10]. The economic affairs committee voted 43 to 14 on 23 June and the full Parliament 416 to 169, with 22 abstentions, on 9 July 2026; trilogues began on 13 July [3][12]."
+    ]},
+    {"h":"What the data show: cash falling, cards foreign, phones rising","p":[
+      "The ECB’s 2024 study of consumer payments shows the trend clearly. By number, cash fell from 79% of point-of-sale payments in 2016 to 72% in 2019, 59% in 2022 and 52% in 2024; by value it fell from 42% to 39% between 2022 and 2024 [17]. Cards rose to 39% of payments by number, and mobile and other payments almost doubled to 6% [17]. Yet 62% of consumers still said it was important to have the option to pay in cash [17].",
+      "The averages hide wide differences. In 2024 cash made up 22% of shop payments by number in the Netherlands and 27% in Finland, but 64% in Slovenia and 67% in Malta [17]. This matters for the deal: northern countries already pay mostly by card or app, often through a foreign scheme, while southern and central countries still depend on cash and want it protected. The package answers both with one text, which helps explain how it passed.",
+      "The private European alternatives are growing but fragmented. Wero, the account-to-account wallet run by the European Payments Initiative, reports 57 million users and 4,600 merchants, with Dutch, Luxembourg and Austrian users still to migrate [29]. Spain’s Bizum, Italy’s Bancomat, Portugal’s MB WAY and others are linking their national schemes so users can pay across borders; Bulgaria’s Blink joined Bizum this month [30]. None of them yet covers all 21 euro area countries, and the ECB’s progress report says 14 countries rely entirely on international card schemes or mobile solutions for in-store payments [16]."
+    ]},
+    {"h":"What other countries did","p":[
+      "Most of the world is still exploring. The Atlantic Council counts 146 countries and currency unions, representing over 98% of global GDP, looking at a central bank digital currency; 41 pilots are under way, but only three countries — the Bahamas, Jamaica and Nigeria — have fully launched one [31]. Early launches struggled. Three years after its October 2020 start, the Bahamas’ Sand Dollar amounted to less than 0.5% of cash in circulation, although about 120,000 of the islands’ 400,000 residents had opened a wallet [35]. Nigeria’s eNaira, launched in 2021, is counted as launched but has had little everyday use [31].",
+      "China runs the largest retail project. By the end of November 2025 the e-CNY had processed more than 3.4 billion transactions worth about 16.7 trillion renminbi; a new management and measurement framework took effect on 1 January 2026 as Beijing moved to make the digital yuan more like a deposit [32]. India shows how hard adoption can be next to a free, popular alternative. The RBI says its digital rupee pilots have passed 150 million transactions worth more than Rs 34,000 crore [33], but retail e-rupee in circulation fell 24% in 2025/26, to Rs 771.66 crore [34] — tiny beside UPI, which handled 24.72 billion payments worth ₹31.13 lakh crore in November 2026 alone [40][41].",
+      "The two other big currency areas have gone the other way or waited. In the United States, a January 2025 executive order bars federal agencies from promoting or issuing a central bank digital currency, the House passed an anti-CBDC bill in July 2025 [36], and the Fed is now barred from creating one through 2030 [4]. The Bank of England has been in a design phase and said it would announce in 2026 whether to proceed with a digital pound [37]. The lesson most often drawn is that people adopt public payment rails when they are free, fast and everywhere — Brazil’s Pix set a record of 330.5 million payments in a day on 4 December 2026 [38] — and that a digital currency must offer something those rails do not."
+    ]},
+    {"h":"Where Europe stands now","p":[
+      "The agreement settles most of the political fights. Holding limits will be set by the ECB within a ceiling fixed by the Council, which can be reviewed every two years; the limit for companies can be zero, and money above the limit flows automatically to a linked bank account [1][2][3]. Christine Lagarde told a Financial Times event on 9 December that the limit would be around €3,000 [4]. The ECB’s own stress test of a €3,000 limit found that only 9 of 2,025 banks, with 0.1% of banking assets, would risk running their liquidity buffers below the required level [22].",
+      "Merchants get a fee cap set as a euro-area average, a ‘no-worse-off’ test against international debit cards, free micropayments up to €10 and free offline payments for at least the first two years; the cap moves to a cost-based model only once that is shown not to be significantly higher [1]. Shops will have 18 months from first issuance to accept the digital euro at the till [3]. Self-employed people and micro-enterprises that accept only cash are exempt [1]. People without a bank account, with disabilities or with limited digital skills can get access through designated providers [1].",
+      "The technical work is further ahead than the law. The ECB has selected 36 payment providers from more than 50 applicants for the pilot, chosen two connectivity providers, signed agreements with three European standard setters for tap-to-pay, shop systems and alias payments, and published a revised rulebook after more than 4,000 comments [15][16][21]. Its pilot will start with staff at the ECB and 19 national central banks paying with a ‘beta digital euro’ that is not legal tender [15]. Leadership is also changing: Pablo Hernández de Cos is due to succeed Lagarde early in 2027 and told MEPs the project is ‘a critical project for Europe’ [4]."
+    ]},
+    {"h":"Outlook: three scenarios","p":[
+      "On track. Parliament and Council formally adopt the texts in the first half of 2027, the ECB decides to issue soon after, the pilot runs from the second half of 2027 and the digital euro reaches phones in 2029 or 2030 [3][15]. Banks build it into their own apps, merchants get a cheaper and European way to take card-like payments, and the holding limit of about €3,000 keeps deposits stable [4][22].",
+      "Slow start. Formal adoption or the issuance decision slips, the 2029 date goes, as Bloomberg suggests it might [4], and the digital euro arrives into a market where Wero and linked national schemes already cover most countries [29][30]. Use stays low, as with the e-rupee and the Sand Dollar [34][35], and the project mainly serves as a backstop for offline payments and outages.",
+      "Infrastructure play. The digital euro becomes less a wallet balance and more a shared European rail: the standards the ECB has signed up for are reused by private schemes [21], merchants route payments over it because fees are capped [1], and cross-border payments stop paying international scheme fees, as the ECB has argued [22]. This is closest to how Pix and UPI succeeded [38][40]."
+    ]},
+    {"h":"GovTec’s assessment","p":[
+      "The deal is a real achievement of law-making: it protects cash, which most people still use and value [17], and it gives Europe a public digital payment option with strong privacy and accessibility rules that consumer groups pressed for [1][12][13]. It also shows that a central bank digital currency is now as much about who owns payment infrastructure as about money itself [18][23].",
+      "But the evidence from other countries is sobering. Where a free, instant and widely accepted system already exists, a central bank digital currency struggles to find users [34][40]. Europe’s best chance lies in making the digital euro work as public infrastructure that banks, Wero and national schemes plug into — free for people, cheap for merchants, open in its standards — rather than as one more app competing for attention. For countries in South Asia and Africa watching Europe, the lesson is that a public instant payment switch, like Rwanda’s eKash or India’s UPI [42][40], may deliver most of the benefits sooner and at lower cost."
+    ]}
+  ],
+  policy:{"intro":"The single currency package sets the rules; the ECB still decides whether and when to issue.","rows":[
+    ["Regulation establishing the digital euro (2023/0212(COD))","Proposed 2023; agreed 10 Dec 2026","Legal tender status, free basic services, holding limits, merchant fee caps, online and offline use, privacy rules [1]","Political agreement; formal adoption pending [1]"],
+    ["Regulation on digital euro services by payment providers in non-euro EU countries (2023/0211(COD))","Proposed 2023; agreed 10 Dec 2026","How banks in non-euro member states may offer the digital euro [1]","Political agreement [1]"],
+    ["Regulation on the legal tender of euro banknotes and coins (2023/0208(COD))","Proposed 2023; agreed 10 Dec 2026","Bans refusing cash and ‘no cash’ signs, with exceptions; member states must assess access to cash [1]","Political agreement [1]"],
+    ["Council implementing decision on the holding-limit ceiling","After adoption","Sets the maximum the ECB may allow per person; reviewable every two years [2][3]","To come"],
+    ["ECB digital euro rulebook","v0.91 published July 2026","Common rules for payment providers using the digital euro [16]","Being finalised"],
+    ["ECB issuance decision","After adoption","Decision whether and when to issue, which the Council notes rests with the ECB; at least 24 months of preparation afterwards [1][7]","Not taken"]
+  ]},
+  implementation:{"intro":"The ECB’s technical work is ahead of the law; the 2029 target is under strain.","rows":[
+    ["Investigation and preparation phases","Oct 2021 – Oct 2025","done","Completed over about four years [20]"],
+    ["Council and Parliament positions","Dec 2025; Jul 2026","done","Council 19 Dec 2025; Parliament plenary 9 Jul 2026 [8][3]"],
+    ["Political agreement","10 Dec 2026","done","Reached in trilogue [1][2]"],
+    ["Pilot payment providers selected","Jul 2026","done","36 providers from more than 50 applicants [16][19]"],
+    ["Pilot with Eurosystem staff","H2 2027, 12 months","on track","Announced in the 2 Dec 2026 progress report [15]"],
+    ["Formal adoption of the regulations","2027","not started","Votes in Parliament and Council still needed [1]"],
+    ["First issuance","2029 at earliest","unclear","ECB’s latest progress report no longer repeats the 2029 target [3][4]"]
+  ]},
+  economics:{"figures":[
+    {"v":"€1.3 bn","l":"ECB estimate of development costs up to first issuance","c":14},
+    {"v":"€320 m a year","l":"ECB estimate of running costs from 2029, to be covered by seigniorage","c":14},
+    {"v":"€4–6 bn","l":"cost banks could bear over four years, as reported by Fortune","c":23},
+    {"v":"47%","l":"share of euro area card payment value processed by Visa and Mastercard in 2025 (GlobalData)","c":23},
+    {"v":"0.1%","l":"of banking assets held by the 9 banks out of 2,025 that would come under liquidity strain with a €3,000 limit (ECB stress test)","c":22}
+  ],"p":[
+    "For the ECB, the digital euro is a modest investment: about €1.3 billion to build and about €320 million a year to run, which it expects to cover from seigniorage [14]. Banks face larger costs to connect their apps and systems, put at €4–6 billion over four years in figures reported by Fortune [23]; Italy’s banking association backs the project but has asked for the costs to be spread over time [25].",
+    "The economic case rests on fees and resilience. Merchants pay card scheme fees on most electronic payments; the deal caps digital euro fees at a euro-area average, makes payments up to €10 free and promises that merchants will be no worse off than with international debit cards [1]. The ECB has argued that the digital euro would remove international card scheme fees on cross-border euro payments [22]. The main macro-economic risk — people moving deposits out of banks — is what the holding limit is for; the ECB’s stress test suggests a €3,000 limit would strain very few banks [22]."
+  ]},
+  charts:[
+    {"type":"bar","title":"Cash’s share of shop payments has fallen by a third since 2016","sub":"Share of point-of-sale payments made in cash in the euro area, by number, %","fmt":"int","rows":[["2016",79,""],["2019",72,""],["2022",59,""],["2024",52,"hl"]],"c":[17]},
+    {"type":"bar","title":"Cash use differs widely across the euro area","sub":"Share of point-of-sale payments made in cash, by number, 2024, %","fmt":"int","rows":[["Netherlands",22,""],["Finland",27,""],["Euro area",52,"hl"],["Slovenia",64,""],["Malta",67,""]],"c":[17]},
+    {"type":"group","title":"Cash still matters more by number than by value","sub":"Share of point-of-sale payments in the euro area, %","fmt":"int","series":["Cash","Cards"],"rows":[["2022, by number",[59,34]],["2024, by number",[52,39]],["2022, by value",[42,46]],["2024, by value",[39,45]]],"c":[17]},
+    {"type":"bar","title":"India’s retail digital rupee shrank in 2025/26","sub":"Retail e-rupee in circulation at end-March, Rs crore","fmt":"dec","rows":[["Mar 2025",1016.46,""],["Mar 2026",771.66,"hl"]],"c":[34]}
+  ],
+  timeline:{"title":"The digital euro, from idea to agreement","items":[
+    ["Oct 2020","Eurosystem starts preliminary work and a public consultation",20],
+    ["Oct 2021","Two-year investigation phase begins",20],
+    ["28 Jun 2023","Commission proposes the single currency package",19],
+    ["Nov 2023","Preparation phase begins",20],
+    ["19 Sep 2025","Euro area finance ministers agree how the holding limit will be set",28],
+    ["30 Oct 2025","ECB moves to the next phase and puts costs at €1.3 bn",14],
+    ["19 Dec 2025","Council adopts its position",8],
+    ["Mar 2026","Parliament rapporteur drops offline-only stance",10],
+    ["24 Apr 2026","ECB signs agreements with three European standard setters",21],
+    ["9 Jul 2026","Parliament adopts its position, 416 to 169",3],
+    ["13 Jul 2026","First trilogue",11],
+    ["Jul 2026","36 payment providers chosen for the pilot",19],
+    ["2 Dec 2026","ECB progress report sets out the 2027 pilot",15],
+    ["10 Dec 2026","Political agreement on the digital euro and cash",1]
+  ]},
+  impact:[
+    {"who":"People in the euro area","dir":"+","size":"Medium","text":"Free basic use, offline payments with cash-like privacy and a right to keep paying in cash [1][5]; holding limited to about €3,000 [4]."},
+    {"who":"Merchants","dir":"+","size":"Medium","text":"Capped fees, free payments up to €10 and free offline payments for two years [1]; must accept it within 18 months unless exempt [3]."},
+    {"who":"Banks and payment providers","dir":"±","size":"High","text":"Distribute the wallet and keep the customer, but bear set-up costs [23][25]; limit protects deposits [22]."},
+    {"who":"International card schemes","dir":"−","size":"Medium","text":"A public alternative for in-store and online payments in countries that rely on them [18][23]."},
+    {"who":"People without bank accounts or digital skills","dir":"+","size":"Low","text":"Can get access through designated providers on request [1]."},
+    {"who":"Countries outside the euro area","dir":"±","size":"Low","text":"Separate rules for providers in non-euro member states [1]; a reference point for other central banks [31]."}
+  ],
+  voices:[
+    {"who":"Simon Harris, Irish Deputy Prime Minister and Minister for Finance (Council presidency)","group":"Government","stance":"support","view":"Called the agreement ‘truly historic’.","c":3},
+    {"who":"Fernando Navarrete Rojas MEP (EPP), Parliament rapporteur","group":"Government","stance":"support","view":"‘Cash and the digital euro go hand in hand, giving Europeans more freedom to choose how they pay’; earlier he had called the project ‘a solution in search of a problem’.","c":1},
+    {"who":"Markus Ferber MEP, EPP economic affairs spokesman","group":"Government","stance":"support","view":"‘The digital euro is not a surveillance instrument’; the ECB will not see what users pay for.","c":5},
+    {"who":"Christine Lagarde, ECB President","group":"Government","stance":"support","view":"Said the holding limit would be around €3,000 and that the digital euro would counter payment structures dominated by American channels.","c":3},
+    {"who":"Piero Cipollone, ECB Executive Board member","group":"Government","stance":"support","view":"‘The timely conclusion of the legislative process would give us and all stakeholders the legal certainty needed to complete preparations.’","c":15},
+    {"who":"Agustín Reyna, Director General, BEUC (European consumer organisation)","group":"Civil society","stance":"support","view":"Free and secure basic services are ‘key to consumer take-up’; urged national governments to be equally ambitious.","c":12},
+    {"who":"Martina Weimert, CEO, European Payments Initiative (Wero)","group":"Industry","stance":"mixed","view":"‘We are highly dependent on international [payment] solutions’ and ‘we need action urgently’; warned the digital euro will take years.","c":24},
+    {"who":"Marco Elio Rottigni, General Manager, Italian Banking Association","group":"Industry","stance":"mixed","view":"Backs the plan as ‘digital sovereignty’ but wants banks’ costs spread over time.","c":25},
+    {"who":"Apostolos Thomadakis, Centre for European Policy Studies","group":"Expert","stance":"concern","view":"‘It’s difficult to understand the need for a digital euro.’","c":23},
+    {"who":"Radi El Haj, CEO, RS2 (pilot participant)","group":"Industry","stance":"mixed","view":"‘It won’t be easy to replace any of the existing payment methods overnight.’","c":23}
+  ],
+  world:{"title":"How other central banks have fared with digital money","cols":["Country","Project","Status","What happened"],"rows":[
+    ["China","e-CNY","Large-scale pilot","3.4 bn transactions worth about 16.7 trn renminbi by Nov 2025; new framework from Jan 2026 [32]"],
+    ["India","Digital rupee (e₹)","Pilot","150 m+ transactions worth Rs 34,000 crore+, but retail circulation fell 24% in 2025/26 [33][34]"],
+    ["Nigeria","eNaira","Launched 2021","One of three full launches; little everyday use [31]"],
+    ["Bahamas","Sand Dollar","Launched Oct 2020","Under 0.5% of cash in circulation after three years [35]"],
+    ["United States","Digital dollar","Barred","Executive order Jan 2025; House anti-CBDC bill Jul 2025; Fed barred through 2030 [36][4]"],
+    ["United Kingdom","Digital pound","Design phase","Bank of England said it would decide in 2026 whether to proceed [37]"],
+    ["Brazil","Pix (instant payments, not a CBDC)","Live","Record 330.5 m payments in one day, 4 Dec 2026 [38][39]"]
+  ]},
+  home:{"title":"Inside Europe: private and public payment options","cols":["Scheme","Who runs it","Reach","Status"],"rows":[
+    ["Wero","European Payments Initiative (banks)","57 m users; 4,600 merchants [29]","Live in Belgium, France, Germany; more countries migrating [29]"],
+    ["Bizum, Bancomat, MB WAY and partners","National bank-owned schemes","Linked across borders; Blink (Bulgaria) added Dec 2026 [30]","Interoperability hub being built with EPI [30]"],
+    ["International card schemes","Visa, Mastercard","47% of card payment value in 2025 [23]","Only option for card payments in 13 countries (2025) [18]"],
+    ["Digital euro","Eurosystem, distributed by payment providers","All euro area residents [1]","Agreed; pilot H2 2027 [1][15]"],
+    ["Cash","Eurosystem","52% of shop payments by number (2024) [17]","Legal tender strengthened by the deal [1]"]
+  ]},
+  watch:[
+    "Formal votes on the three regulations in Parliament and Council [1].",
+    "The Council decision on the holding-limit ceiling, and whether it is close to €3,000 [2][4].",
+    "Whether the ECB confirms or moves the 2029 issuance date under its new President [4].",
+    "The start of the staff pilot in the second half of 2027 and which merchants join [15].",
+    "How Wero and the linked national schemes position themselves alongside the digital euro [29][30].",
+    "The Bank of England’s decision on a digital pound [37]."
+  ],
+  sources:[
+    ["Digital euro deal: innovation to secure sovereignty, privacy and stability","European Parliament (press release), 10 Dec 2026","https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability"],
+    ["Single currency package: Council and Parliament secure agreement on digital euro and cash safeguards","Council of the EU, 10 Dec 2026","https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"],
+    ["Digital euro moves closer: deal reached, test in 2027","ITdaily, 10 Dec 2026","https://itdaily.com/blogs/innovation/digital-euro-agreement-pilot-2027/"],
+    ["European Lawmakers Reach Key Breakthrough on the Digital Euro","Bloomberg via Yahoo Finance, 10 Dec 2026","https://finance.yahoo.com/markets/currencies/articles/european-lawmakers-reach-key-breakthrough-061835832.html"],
+    ["Fully protect cash and privacy, enable the digital euro","EPP Group in the European Parliament, 10 Dec 2026","https://www.eppgroup.eu/newsroom/fully-protect-cash-and-privacy-enable-the-digital-euro"],
+    ["Parliament and Council agree on digital euro rules to boost sovereignty, privacy and stability","EUalive, 10 Dec 2026","https://eualive.net/parliament-and-council-agree-on-digital-euro-rules-to-boost-sovereignty-privacy-and-stability/"],
+    ["Digital euro (policy page)","Council of the EU","https://www.consilium.europa.eu/en/policies/digital-euro"],
+    ["Council of the EU agrees position on the digital euro","Lewis Silkin, 29 Dec 2025","https://www.lewissilkin.com/insights/2025/12/29/council-of-the-eu-agrees-position-on-the-digital-euro-102lz5q?page=98"],
+    ["European Union reaches landmark agreement on digital euro framework","CPI (PYMNTS), 21 Dec 2025","https://www.pymnts.com/cpi-posts/european-union-reaches-landmark-agreement-on-digital-euro-framework/"],
+    ["EU Parliament unblocks key political hurdle in digital euro negotiations","Euronews, 27 Mar 2026","https://www.euronews.com/2026/03/27/eu-parliament-unblocks-key-political-hurdle-in-digital-euro-negotiations"],
+    ["Europe’s digital euro heads to last stage of negotiations: what Council and Parliament positions mean","Freshfields, 15 Jul 2026","https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/europes-digital-euro-heads-to-last-stage-of-negotiations-what-council-and-parl-102nbx6"],
+    ["Digital euro: European Parliament votes to give consumers more protections","BEUC, 23 Jun 2026","https://www.beuc.eu/press-releases/digital-euro-european-parliament-votes-give-consumers-more-protections"],
+    ["Digital Euro: Next steps","BEUC, 26 Aug 2026","https://www.beuc.eu/tools/digital-euro-next-steps"],
+    ["Eurosystem moving to next phase of digital euro project","European Central Bank, 30 Oct 2025","https://ecb.europa.eu/press/pr/date/2025/html/ecb.pr251030~8c5b5beef0.en.html"],
+    ["ECB publishes new digital euro progress report","European Central Bank (via Banco de España), 2 Dec 2026","https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/ComunicadosBCE/NotasInformativasBCE/26/presbce2026-160en.pdf"],
+    ["Digital euro progress report – From vision to readiness","European Central Bank, 2 Dec 2026","https://www.ecb.europa.eu/euro/digital_euro/progress/html/ecb.depro261202.pt.html"],
+    ["Study on the payment attitudes of consumers in the euro area (SPACE) 2024","European Central Bank, 19 Dec 2024","https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.space2024~19d46f0f17.en.html"],
+    ["Most EU countries rely on international card schemes for card payments, ECB report shows","European Central Bank, 28 Feb 2025","https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr250228_1~7f0697af45.en.html"],
+    ["Digital euro: state of play","Deutsche Bundesbank, 2026","https://www.bundesbank.de/en/tasks/payment-systems/digital-euro/state-of-play-974442"],
+    ["Digital euro: project timeline","Banco de España","https://www.bde.es/wbe/en/areas-actuacion/sistemas-pago/euro-digital/calendario-proyecto/"],
+    ["ECB signs agreements with European standard setters to facilitate digital euro payments","European Central Bank, 24 Apr 2026","https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260424~202f9d832b.en.html"],
+    ["Digital euro: where we stand and what lies ahead (Piero Cipollone, EBF Executive Committee)","European Central Bank, 6 Mar 2026","https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp260306~d0237cda20.en.pdf"],
+    ["Visa and Mastercard handle nearly half of Europe’s card payments. The digital euro aims to change that","Fortune, 1 Oct 2026","https://fortune.com/2026/10/01/europe-digital-euro-challenge-us-visa-mastercard-payments-dominance/"],
+    ["European alternatives to Visa and Mastercard ‘urgently’ needed, says banking chief","The Irish Times, 9 Feb 2026","https://www.irishtimes.com/business/2026/02/09/european-alternatives-to-visa-and-mastercard-urgently-needed-says-banking-chief/"],
+    ["Italy’s banks support ECB’s digital euro plan, but want to spread out costs over time","The Block (Reuters), 8 Nov 2025","https://www.theblock.co/post/378105/italys-banks-support-ecbs-digital-euro-plan-but-want-to-spread-out-costs-over-time-reuters"],
+    ["EU to find common ground on digital euro, but skeptics remain vocal","Unlock Blockchain, 22 Sep 2025","https://www.unlock-bc.com/en/eu-to-find-common-ground-on-digital-euro-but-skeptics-remain-vocal"],
+    ["Digital euro, so the European Union finds compromise","Il Sole 24 Ore, 19 Sep 2025","https://en.ilsole24ore.com/art/digital-euro-so-the-european-union-finds-compromise-AHoGSgjC"],
+    ["Europe agrees on digital euro framework","Politis, 19 Sep 2025","https://en.politis.com.cy/economy/957861/europe-agrees-on-digital-euro-framework"],
+    ["Key figures","European Payments Initiative, 2026","https://epicompany.eu/key-figures/"],
+    ["Bizum enables cross-border transfers with Bulgaria’s Blink","The Paypers, 3 Dec 2026","https://thepaypers.com/payments/news/bizum-enables-cross-border-transfers-with-bulgarias-blink"],
+    ["Central Bank Digital Currency Tracker","Atlantic Council, 2026","https://www.atlanticcouncil.org/cbdctracker/"],
+    ["What to watch as China prepares its digital yuan for prime time","Atlantic Council, 15 Jan 2026","https://www.atlanticcouncil.org/blogs/econographics/what-to-watch-as-china-prepares-its-digital-yuan-for-prime-time/"],
+    ["CBDC volume tops 150 million, value exceeds Rs 34,000 crore","Business Standard, 8 Apr 2026","https://www.business-standard.com/finance/news/cbdc-volume-tops-150-million-value-exceeds-rs-34000-crore-126040801229_1.html"],
+    ["Retail central bank digital currency in circulation falls by 24% in FY26","The Economic Times via inkl, 2026","https://www.inkl.com/news/retail-central-bank-digital-currency-in-circulation-falls-by-24-in-fy26"],
+    ["Bahamas Sand Dollar attracted 0.5% of cash in circulation 3 years on","CoinGeek, 11 Mar 2024","https://coingeek.com/bahamas-sand-dollar-attracted-0-5-of-cash-in-circulation-3-years-on-official/"],
+    ["Whip Emmer’s CBDC ban legislation sent to Senate","Office of Rep. Tom Emmer, 29 Apr 2026","https://emmer.house.gov/media-center/press-releases/whip-emmer-s-cbdc-ban-legislation-sent-to-senate"],
+    ["Digital pound news","Bank of England, 2026","https://www.bankofengland.co.uk/the-digital-pound/digital-pound-news"],
+    ["Pix bateu recorde diário, com 330,5 milhões de transações registradas na sexta-feira, dia 4","Jornal do Comércio, 7 Dec 2026","https://www.jornaldocomercio.com/economia/2026/12/1273075-pix-bateu-recorde-diario-com-3305-milhoes-de-transacoes-registradas-na-sexta-feira-dia-4.html"],
+    ["Pix bate recorde com 330,5 milhões de transações em um único dia","IstoÉ, 7 Dec 2026","https://istoe.com.br/pix-recorde-330-milhoes-transacoes-dezembro-2026"],
+    ["UPI in November: about 9,500 payments every second, and a record 824 million a day","Business Today, 1 Dec 2026","https://www.businesstoday.in/latest/trends/photo/upi-in-november-about-9500-payments-every-second-and-a-record-824-million-a-day-570538-2026-12-01"],
+    ["UPI transactions fall 2.9% MoM to 24.72 bn in November","Inc42, 1 Dec 2026","https://inc42.com/buzz/upi-transactions-fall-2-9-mom-to-24-72-bn-in-november/"],
+    ["eKash users reach 8.88 million after transfer fees capped at Rwf20","The New Times, 2 Dec 2026","https://www.newtimes.co.rw/article/40914/news/economy/ekash-users-reach-888-million-after-transfer-fees-capped-at-rwf20/amp"]
+  ],
+  related:['n259','n214','n250','n249','n245','n221']
+},
+{
   id:"a7",
   theme:"cyb",
   sector:"Government",
