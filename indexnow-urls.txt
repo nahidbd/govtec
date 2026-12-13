@@ -1,4 +1,13 @@
 https://govtec.org/
+https://govtec.org/news/n273/
+https://govtec.org/news/n274/
+https://govtec.org/news/n275/
+https://govtec.org/news/n276/
+https://govtec.org/news/n277/
+https://govtec.org/news/n278/
+https://govtec.org/news/n279/
+https://govtec.org/news/n280/
+https://govtec.org/news/n281/
 https://govtec.org/news/n267/
 https://govtec.org/news/n268/
 https://govtec.org/news/n269/
@@ -292,6 +301,7 @@ https://govtec.org/countries/denmark/
 https://govtec.org/countries/egypt/
 https://govtec.org/countries/estonia/
 https://govtec.org/countries/ethiopia/
+https://govtec.org/countries/france/
 https://govtec.org/countries/germany/
 https://govtec.org/countries/ghana/
 https://govtec.org/countries/india/
@@ -327,9 +337,7 @@ https://govtec.org/countries/viet-nam/
 https://govtec.org/focus/2026-12/
 https://govtec.org/focus/2026-11/
 https://govtec.org/focus/
-https://govtec.org/events/e50/
 https://govtec.org/events/e59/
-https://govtec.org/events/e99/
 https://govtec.org/events/e4/
 https://govtec.org/events/e31/
 https://govtec.org/events/e51/
@@ -378,6 +386,7 @@ https://govtec.org/events/e7/
 https://govtec.org/events/e44/
 https://govtec.org/events/e115/
 https://govtec.org/events/e121/
+https://govtec.org/events/e126/
 https://govtec.org/events/e35/
 https://govtec.org/events/e96/
 https://govtec.org/events/e124/
@@ -386,6 +395,7 @@ https://govtec.org/events/e60/
 https://govtec.org/events/e97/
 https://govtec.org/events/e116/
 https://govtec.org/events/e98/
+https://govtec.org/events/e125/
 https://govtec.org/events/e8/
 https://govtec.org/events/e10/
 https://govtec.org/events/e56/
@@ -438,6 +448,7 @@ https://govtec.org/funding/f100/
 https://govtec.org/funding/f106/
 https://govtec.org/funding/f109/
 https://govtec.org/funding/f125/
+https://govtec.org/funding/f158/
 https://govtec.org/funding/f67/
 https://govtec.org/funding/f29/
 https://govtec.org/funding/f143/
@@ -461,6 +472,7 @@ https://govtec.org/funding/f108/
 https://govtec.org/funding/f79/
 https://govtec.org/funding/f134/
 https://govtec.org/funding/f133/
+https://govtec.org/funding/f159/
 https://govtec.org/funding/f137/
 https://govtec.org/funding/f156/
 https://govtec.org/funding/f126/
@@ -518,7 +530,6 @@ https://govtec.org/countries/eritrea/
 https://govtec.org/countries/eswatini/
 https://govtec.org/countries/fiji/
 https://govtec.org/countries/finland/
-https://govtec.org/countries/france/
 https://govtec.org/countries/gabon/
 https://govtec.org/countries/gambia/
 https://govtec.org/countries/georgia/
@@ -628,6 +639,15 @@ https://govtec.org/regions/europe/
 https://govtec.org/regions/middle-east/
 https://govtec.org/regions/global/
 https://govtec.org/regions/
+https://govtec.org/fr/news/n273/
+https://govtec.org/fr/news/n274/
+https://govtec.org/fr/news/n275/
+https://govtec.org/fr/news/n276/
+https://govtec.org/fr/news/n277/
+https://govtec.org/fr/news/n278/
+https://govtec.org/fr/news/n279/
+https://govtec.org/fr/news/n280/
+https://govtec.org/fr/news/n281/
 https://govtec.org/fr/news/n267/
 https://govtec.org/fr/news/n268/
 https://govtec.org/fr/news/n269/
@@ -774,6 +794,8 @@ https://govtec.org/fr/news/n133/
 https://govtec.org/fr/news/n123/
 https://govtec.org/fr/news/n124/
 https://govtec.org/fr/news/n125/
+https://govtec.org/fr/news/n144/
+https://govtec.org/fr/news/n145/
 https://govtec.org/fr/regions/africa/
 https://govtec.org/fr/regions/americas/
 https://govtec.org/fr/regions/asia-pacific/
@@ -781,6 +803,15 @@ https://govtec.org/fr/regions/europe/
 https://govtec.org/fr/regions/middle-east/
 https://govtec.org/fr/regions/global/
 https://govtec.org/fr/
+https://govtec.org/es/news/n273/
+https://govtec.org/es/news/n274/
+https://govtec.org/es/news/n275/
+https://govtec.org/es/news/n276/
+https://govtec.org/es/news/n277/
+https://govtec.org/es/news/n278/
+https://govtec.org/es/news/n279/
+https://govtec.org/es/news/n280/
+https://govtec.org/es/news/n281/
 https://govtec.org/es/news/n267/
 https://govtec.org/es/news/n268/
 https://govtec.org/es/news/n269/
@@ -927,6 +958,8 @@ https://govtec.org/es/news/n133/
 https://govtec.org/es/news/n123/
 https://govtec.org/es/news/n124/
 https://govtec.org/es/news/n125/
+https://govtec.org/es/news/n144/
+https://govtec.org/es/news/n145/
 https://govtec.org/es/regions/africa/
 https://govtec.org/es/regions/americas/
 https://govtec.org/es/regions/asia-pacific/
@@ -934,6 +967,15 @@ https://govtec.org/es/regions/europe/
 https://govtec.org/es/regions/middle-east/
 https://govtec.org/es/regions/global/
 https://govtec.org/es/
+https://govtec.org/ar/news/n273/
+https://govtec.org/ar/news/n274/
+https://govtec.org/ar/news/n275/
+https://govtec.org/ar/news/n276/
+https://govtec.org/ar/news/n277/
+https://govtec.org/ar/news/n278/
+https://govtec.org/ar/news/n279/
+https://govtec.org/ar/news/n280/
+https://govtec.org/ar/news/n281/
 https://govtec.org/ar/news/n267/
 https://govtec.org/ar/news/n268/
 https://govtec.org/ar/news/n269/
@@ -1080,6 +1122,8 @@ https://govtec.org/ar/news/n133/
 https://govtec.org/ar/news/n123/
 https://govtec.org/ar/news/n124/
 https://govtec.org/ar/news/n125/
+https://govtec.org/ar/news/n144/
+https://govtec.org/ar/news/n145/
 https://govtec.org/ar/regions/africa/
 https://govtec.org/ar/regions/americas/
 https://govtec.org/ar/regions/asia-pacific/

@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 12 Dec 2026. 272 news items, 8 in-depth analyses, 43 full country profiles and pages for all 193 UN member states, 66 upcoming events and 75 open grants, fellowships and jobs.
+Updated 13 Dec 2026. 281 news items, 8 in-depth analyses, 44 full country profiles and pages for all 193 UN member states, 66 upcoming events and 77 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -29,6 +29,15 @@ Updated 12 Dec 2026. 272 news items, 8 in-depth analyses, 43 full country profil
 - [A health card for 200 million people: what Bangladesh can learn from India, the UK and Singapore](https://govtec.org/analysis/a2/) (2 Nov 2026): Bangladesh has promised every citizen an e-health card by 2028, linked to a national health database, and has doubled its health budget. Other countries show that the card is the easy part. Linking records, getting…
 
 ## Latest news
+- [Bangladesh’s online savings certificate system goes dark for a week as officials cite hacking fears](https://govtec.org/news/n273/) (6–11 Dec 2026)
+- [Bangladesh’s a2i opens a design challenge to make government websites easier to use](https://govtec.org/news/n274/) (9–10 Dec 2026)
+- [Barbados’ BiMPay instant payment system passes 5 million transactions in its first six months](https://govtec.org/news/n275/) (9–10 Dec 2026)
+- [Pakistan to move overseas ID card, passport and visa services to the Pak ID app from 1 January](https://govtec.org/news/n276/) (12 Dec 2026)
+- [Indonesia launches Perlinsos Digital to check social aid eligibility with ID numbers, face checks and linked state data](https://govtec.org/news/n277/) (10 Dec 2026)
+- [EU agrees European Business Wallets for firms to prove identity, sign documents and deal with authorities online](https://govtec.org/news/n278/) (11 Dec 2026)
+- [US deposit insurer finalises stablecoin rules for banks: full reserves, two-day redemption, no pass-through cover](https://govtec.org/news/n279/) (10–11 Dec 2026)
+- [Researcher says now-fixed flaws in passport and visa systems of six countries exposed millions of applications](https://govtec.org/news/n280/) (10 Dec 2026)
+- [Dubai Health Authority builds ‘Patient 360’ to bring each patient’s medical, insurance and vaccination data into one record](https://govtec.org/news/n281/) (8–11 Dec 2026)
 - [Kenya’s Pesalink urges banks to open their payment systems as free small transfers spread to 32 institutions](https://govtec.org/news/n267/) (2 Dec 2026)
 - [Kenya says 520 community digital hubs are running and 2.3 million people have had digital skills training, against a 20 million target for 2027](https://govtec.org/news/n268/) (8 Dec 2026)
 - [Estonia asks the European Commission whether the EU digital identity wallet should still rely on pre-quantum P-256 cryptography](https://govtec.org/news/n269/) (8–9 Dec 2026)
@@ -45,12 +54,3 @@ Updated 12 Dec 2026. 272 news items, 8 in-depth analyses, 43 full country profil
 - [Nigeria launches an online portal for trustees to register trusts and their real owners with the financial intelligence unit](https://govtec.org/news/n264/) (7 Dec 2026)
 - [UAE issues a federal law letting ministries use AI to take decisions, with risk checks, disclosure to people affected and appeal rights](https://govtec.org/news/n265/) (8 Dec 2026)
 - [Czech Interior Ministry takes systems offline in a second cyberattack in under two weeks, cutting access to the Citizen Portal and digital ID app](https://govtec.org/news/n266/) (10–11 Dec 2026)
-- [Kenya’s counties plan to take connected ‘digital surgery’ to all 47 counties, as the health ministry pitches digital health to UK partners](https://govtec.org/news/n247/) (8–9 Dec 2026)
-- [IGAD ministers endorse a regional cyber threat-sharing centre and spectrum plan, as Kenya reviews its EU-backed cyber resilience project](https://govtec.org/news/n248/) (3–8 Dec 2026)
-- [Rwanda’s eKash instant payment switch passes 8.88 million users, and the central bank plans request-to-pay and one QR code for all](https://govtec.org/news/n249/) (2–6 Dec 2026)
-- [Brazil’s Pix sets a new daily record of 330.5 million payments, and the central bank calls it public digital infrastructure](https://govtec.org/news/n250/) (4–7 Dec 2026)
-- [EU governments back a digital social security pass that would carry health insurance cards and posted-worker forms in the EU digital identity wallet](https://govtec.org/news/n251/) (7 Dec 2026)
-- [EU names Amazon Web Services and Microsoft Azure as the first cloud ‘gatekeepers’ under its Digital Markets Act, with six months to comply](https://govtec.org/news/n252/) (8 Dec 2026)
-- [DR Congo picks Ghana’s Margins ID Group to build and run its national biometric ID card system under a 15-year partnership](https://govtec.org/news/n253/) (7–9 Dec 2026)
-- [Audit finds 48% of Rwanda’s primary schools have no computers at all, leaving nearly 1.47 million pupils without digital tools](https://govtec.org/news/n254/) (4–9 Dec 2026)
-- [Burkina Faso and the World Bank restructure a slow $150 million digital project, doubling its rural broadband target to 1,000 communities](https://govtec.org/news/n255/) (30 Nov–8 Dec 2026)
