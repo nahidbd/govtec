@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 14 Dec 2026. 291 news items, 8 in-depth analyses, 45 full country profiles and pages for all 193 UN member states, 66 upcoming events and 79 open grants, fellowships and jobs.
+Updated 15 Dec 2026. 298 news items, 8 in-depth analyses, 46 full country profiles and pages for all 193 UN member states, 69 upcoming events and 82 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -29,6 +29,13 @@ Updated 14 Dec 2026. 291 news items, 8 in-depth analyses, 45 full country profil
 - [A health card for 200 million people: what Bangladesh can learn from India, the UK and Singapore](https://govtec.org/analysis/a2/) (2 Nov 2026): Bangladesh has promised every citizen an e-health card by 2028, linked to a national health database, and has doubled its health budget. Other countries show that the card is the easy part. Linking records, getting…
 
 ## Latest news
+- [France’s MPs and senators agree the final text of its NIS2 cyber law, bringing about 15,000 organisations under ANSSI oversight](https://govtec.org/news/n292/) (10–14 Dec 2026)
+- [China launches a ‘Digital Currency Identity’ inside the digital yuan app to verify users without handing data to each platform](https://govtec.org/news/n293/) (14 Dec 2026)
+- [Greece records 20,000 intrusion attempts on its digital government systems in 15 minutes and takes TAXISnet offline for security upgrades](https://govtec.org/news/n294/) (9–12 Dec 2026)
+- [Zambia’s Public Protector gets an electronic case system and a toll-free line for complaints about poor public service](https://govtec.org/news/n295/) (14 Dec 2026)
+- [World Bank tells governments to reuse national ID systems across health, schools and welfare but not to use one ID number in every database](https://govtec.org/news/n296/) (4–9 Dec 2026)
+- [Switzerland makes its e-ID trust infrastructure a 2027 priority and will start issuing e-IDs only once deepfake defences are in place](https://govtec.org/news/n297/) (7 Dec 2026)
+- [Nairobi hosts the first Internet Governance Forum since the UN made the forum permanent](https://govtec.org/news/n298/) (14–18 Dec 2026)
 - [Bangladesh’s savings certificate system stays offline past its planned restart date as testing continues](https://govtec.org/news/n282/) (13–14 Dec 2026)
 - [Bangladesh plans to link its digital signature infrastructure and KYC systems with the Finance Ministry and tax authority](https://govtec.org/news/n286/) (13 Dec 2026)
 - [Sri Lanka raises digital government funding to LKR 9.49 billion and plans a first digital ID for state staff and 16-year-olds in January](https://govtec.org/news/n284/) (10–12 Dec 2026)
@@ -47,10 +54,3 @@ Updated 14 Dec 2026. 291 news items, 8 in-depth analyses, 45 full country profil
 - [EU agrees European Business Wallets for firms to prove identity, sign documents and deal with authorities online](https://govtec.org/news/n278/) (11 Dec 2026)
 - [US deposit insurer finalises stablecoin rules for banks: full reserves, two-day redemption, no pass-through cover](https://govtec.org/news/n279/) (10–11 Dec 2026)
 - [Researcher says now-fixed flaws in passport and visa systems of six countries exposed millions of applications](https://govtec.org/news/n280/) (10 Dec 2026)
-- [Dubai Health Authority builds ‘Patient 360’ to bring each patient’s medical, insurance and vaccination data into one record](https://govtec.org/news/n281/) (8–11 Dec 2026)
-- [Kenya’s Pesalink urges banks to open their payment systems as free small transfers spread to 32 institutions](https://govtec.org/news/n267/) (2 Dec 2026)
-- [Kenya says 520 community digital hubs are running and 2.3 million people have had digital skills training, against a 20 million target for 2027](https://govtec.org/news/n268/) (8 Dec 2026)
-- [Estonia asks the European Commission whether the EU digital identity wallet should still rely on pre-quantum P-256 cryptography](https://govtec.org/news/n269/) (8–9 Dec 2026)
-- [Australia’s online safety regulator fines TikTok A$364,000 for not handing over documents on its under-16 account ban](https://govtec.org/news/n270/) (9 Dec 2026)
-- [New Zealand officials warn that a US demand for real-time access to fingerprint and criminal records would break privacy law](https://govtec.org/news/n271/) (8–9 Dec 2026)
-- [Alberta’s Court of Appeal rules Clearview AI broke privacy law by scraping Albertans’ faces without consent](https://govtec.org/news/n272/) (4–9 Dec 2026)
