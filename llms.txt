@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 16 Dec 2026. 304 news items, 8 in-depth analyses, 47 full country profiles and pages for all 193 UN member states, 70 upcoming events and 75 open grants, fellowships and jobs.
+Updated 17 Dec 2026. 311 news items, 8 in-depth analyses, 48 full country profiles and pages for all 193 UN member states, 69 upcoming events and 75 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -29,6 +29,13 @@ Updated 16 Dec 2026. 304 news items, 8 in-depth analyses, 47 full country profil
 - [A health card for 200 million people: what Bangladesh can learn from India, the UK and Singapore](https://govtec.org/analysis/a2/) (2 Nov 2026): Bangladesh has promised every citizen an e-health card by 2028, linked to a national health database, and has doubled its health budget. Other countries show that the card is the easy part. Linking records, getting…
 
 ## Latest news
+- [South Korea opens ‘AI for All’, free AI assistants on domestic models that can book trains and obtain public certificates](https://govtec.org/news/n305/) (14–15 Dec 2026)
+- [Nigeria confirms a 2025 cyberattack on its immigration systems after a researcher shows access to millions of passport and visa records](https://govtec.org/news/n306/) (10–11 Dec 2026)
+- [Albania launches IPSA, a 24/7 instant payment system in lek and euro built with the Bank of Italy](https://govtec.org/news/n307/) (3–11 Dec 2026)
+- [Brazil’s data protection authority sets the rules for online age checks, with enforcement from 18 March 2027](https://govtec.org/news/n308/) (9–10 Dec 2026)
+- [Canada says up to 125,000 Global Affairs files were breached, including through its export permit portal](https://govtec.org/news/n309/) (28 Nov–2 Dec 2026)
+- [Sudan’s central bank signs a contract for a national instant payment system aimed at more than 10 million users](https://govtec.org/news/n310/) (23 Nov 2026)
+- [Nigeria unveils a national EdTech strategy, an AI chatbot for the education ministry and a plan for one education data system](https://govtec.org/news/n311/) (17 Nov 2026)
 - [Maldives parliament passes a Digital Identity Bill with tighter biometric safeguards, alongside a law for its ‘Maldives 2.0’ digital transformation](https://govtec.org/news/n299/) (14–15 Dec 2026)
 - [Sri Lanka moves its interim digital ID launch to January 2027, starting with civil servants and 16-year-olds](https://govtec.org/news/n300/) (10 Dec 2026)
 - [Czech prime minister says the Interior Ministry cyberattack came close to paralysing state systems, but the attackers are still unknown](https://govtec.org/news/n301/) (15 Dec 2026)
@@ -47,10 +54,3 @@ Updated 16 Dec 2026. 304 news items, 8 in-depth analyses, 47 full country profil
 - [Sri Lanka raises digital government funding to LKR 9.49 billion and plans a first digital ID for state staff and 16-year-olds in January](https://govtec.org/news/n284/) (10–12 Dec 2026)
 - [Pakistan’s central bank tells senators more than 11,000 accounts, mostly digital wallets, were used for offshore online betting](https://govtec.org/news/n283/) (10–11 Dec 2026)
 - [Nigeria’s central bank moves 57 ministries and agencies onto its online Service Suite for requests and approvals](https://govtec.org/news/n285/) (8–11 Dec 2026)
-- [Cyberattacks in at least 17 US states disrupt payroll and unemployment benefits as federal IT grants for state systems are cut back](https://govtec.org/news/n291/) (11 Dec 2026)
-- [EU consults on the software rules that electronic health record systems must meet under the European Health Data Space](https://govtec.org/news/n287/) (10 Dec 2026)
-- [Albania says police used facial recognition to identify 52 people suspected of violence at anti-government protests](https://govtec.org/news/n289/) (10 Dec 2026)
-- [Ofcom sets out which age checks will count when under-16s are barred from social media accounts in the UK from May 2027](https://govtec.org/news/n290/) (10 Dec 2026)
-- [Brazil’s ITI uses locally run AI to check that national ID cards meet the standard, cutting inspection time from over 30 minutes to under five](https://govtec.org/news/n288/) (8–10 Dec 2026)
-- [Bangladesh’s online savings certificate system goes dark for a week as officials cite hacking fears](https://govtec.org/news/n273/) (6–11 Dec 2026)
-- [Bangladesh’s a2i opens a design challenge to make government websites easier to use](https://govtec.org/news/n274/) (9–10 Dec 2026)
