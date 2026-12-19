@@ -19,6 +19,226 @@
 */
 const ANALYSES = [
 {
+ "id": "a9",
+ "theme": "dpi",
+ "sector": "Health",
+ "region": "Asia-Pacific",
+ "country": "nepal",
+ "date": "19 Dec 2026",
+ "readMins": 16,
+ "kicker": "Digital identity · Nepal in global context",
+ "title": "No number, no treatment? What Nepal’s health insurance rule says about making national ID the key to public services",
+ "standfirst": "Since 16 December, people insured under Nepal’s public health programme must give a national ID number, and those who come back a second time without it get emergency care only. Two days later came reports of the full text of a Supreme Court ruling that banks may not insist on the same ID until a data protection law exists. From India’s ration shops to Uganda’s clinics and Kenya’s new health authority, what happens when an ID becomes the gate to a service, who is left outside, and how to design the gate so that it opens.",
+ "infographic": {
+  "title": "ID as the key to care, at a glance",
+  "sub": "One number can stop double enrolment. It can also stop a patient at the hospital desk.",
+  "blocks": [ { "type": "stats", "title": "Nepal’s rule and the global gap", "items": [ { "icon": "health", "v": "16+", "l": "age from which insured Nepalis must give a national ID number, from 16 December 2026", "c": 1 }, { "icon": "people", "v": "9.87 m", "l": "people enrolled in Nepal’s health insurance since 2016; about 5.97 million are active", "c": 9 }, { "icon": "globe", "v": "800 m", "l": "people worldwide without official proof of identity; more than half are children", "c": 13 }, { "icon": "alert", "v": "1.5–2 m", "l": "people in Jharkhand, India, who lost food rations at some point after biometric checks and record matching", "c": 16 } ] }, { "type": "flow", "title": "At a Nepali hospital desk", "steps": [ { "icon": "id", "label": "Patient aged 16 or over shows insurance card and national ID", "note": "Digital card, plastic card or photocopy", "c": [ 1 ] }, { "icon": "check", "label": "Number already in the system: treated", "c": [ 1 ] }, { "icon": "clock", "label": "First visit without it: treated, number requested", "c": [ 3 ] }, { "icon": "alert", "label": "Second visit without it: emergency care only", "c": [ 1 ] } ] }, { "type": "iconArray", "title": "Enrolled is not the same as covered", "pct": 60, "icon": "health", "big": "60%", "label": "of the 9.87 million people ever enrolled in Nepal’s health insurance were active members in April 2026", "c": 9, "legend": [ "active", "not renewed" ] }, { "type": "compare", "title": "What a shared identifier can do well: papers needed for social assistance in Türkiye", "items": [ { "label": "Before", "v": 17, "text": "17 documents", "icon": "server" }, { "label": "After linking 22 institutions", "v": 1, "text": "1 document", "icon": "link", "hl": true } ], "c": [ 11 ], "note": "Figures cited in the World Bank’s December 2026 guidance note, as reported by Biometric Update." }
+  ]
+ },
+ "keynums": [
+  { "v": "16 Dec 2026", "l": "national ID number becomes compulsory for insured patients aged 16 and over in Nepal", "c": 1
+  },
+  { "v": "9 Oct 2026", "l": "Supreme Court verdict barring banks from insisting on the ID before a data protection act; full text reported on 18 December", "c": 6
+  },
+  { "v": "5.97 m", "l": "active members of Nepal’s health insurance, out of 9.87 million enrolled", "c": 9
+  },
+  { "v": "800 m", "l": "people without official proof of identity worldwide, down from just over 1 billion in 2017", "c": 13
+  },
+  { "v": "88%", "l": "of cancelled ration cards in a Jharkhand study belonged to real households", "c": 17
+  },
+  { "v": "5", "l": "principles in the World Bank’s new guidance on ID in health, social policy and education", "c": 11
+  }
+ ],
+ "body": [
+  { "h": "The short version", "p": [ "On 16 December 2026 Nepal’s Health Insurance Board began requiring a national identity number from every insured person aged 16 or over who enrols, renews or asks for treatment [1][4]. The rule has a cushion: on a first visit without the number, the hospital is told to treat the patient and ask for it. On a second visit, anyone whose number has still not been entered receives emergency services only [1][3]. People aged 90 and over and those with complete physical disabilities are exempt [3].", "Two days later, The Kathmandu Post reported that the full text of a Supreme Court verdict had recently been made public. It forbids the central bank from making the same ID compulsory for banking until Parliament passes a data protection act, and tells banks to accept citizenship certificates and driving licences in the meantime [6]. The ruling is about banks and says nothing on health insurance in the reports GovTec read. But the contrast is hard to miss: an ID that the court says cannot be the only key to a bank account is now the only lasting key to routine insured care.", "Nepal is not alone. Indonesia wants its ID number to unlock at least 22 services [28], Kenya has tied health cover to ID and fingerprints [25][26], and the World Bank published guidance on exactly this question on 4 December [11]. The evidence from earlier adopters points the same way: linking services to one ID can remove duplicates and paperwork, but the people cut off are mostly real and entitled, unless the design protects them [11][16][17]." ]
+  },
+  { "h": "Background and history: from a card to a condition", "p": [ "National ID systems were long a proof of who you are. Over the past fifteen years they have become a condition for what you can get. India’s Aadhaar set the pattern: built as an optional number, it was linked to rations, cooking gas and pensions. In September 2018 India’s Supreme Court upheld its use for welfare but struck down its use by private firms, for bank accounts and for mobile phones, and said no one should be denied benefits because authentication failed [18].", "Uganda’s Registration of Persons Act of 2015 requires institutions that provide public services to ask for a national ID number or card [21]. Three organisations went to the High Court in April 2022, arguing that this shut older people out of the Senior Citizens’ Grant and women out of health centres [21][23]. Ghana chose to merge rather than add: its insurance authority said in 2022 that the Ghana Card would replace the separate health insurance card, with members linking the two by phone [19].", "Nepal’s own path has been uneven. The National Identity Card and Civil Registration Act of 2020 treats the card as a primary basis for services [6]. In May 2024 the government decided to require it for social security allowances and pensions, starting in 28 districts; the Supreme Court halted that with an interim order on 23 August 2024, then on 19 January 2025 a full bench dismissed the petition and told the government to carry on [8]. Banks, SIM cards and now health insurance followed [8][1]." ]
+  },
+  { "h": "What the data show: fewer people without ID, but the last ones are hardest to reach", "p": [ "The global trend is good. The World Bank’s count of people without official proof of identity fell from just over 1 billion in 2017 to 850 million in 2021 and about 800 million in the latest round [13]. That is roughly one person in ten, and more than half are children whose births were never registered [13][15]. More than 400 million of them live in Sub-Saharan Africa; South Asia, including India, Bangladesh and Nepal, led recent gains [14].", "But progress has slowed: the fall was about 150 million in the first four years and 50 million in the next period, on GovTec’s calculation from these rounded figures [13]. Those still without an ID are not a random group. In low-income countries women are 5.1 percentage points less likely than men to have one, and people with little schooling, outside work or in rural areas are less likely too [12]. Where coverage is lowest, in Sub-Saharan African countries below 70%, people name distance (45%), missing documents (42%) and cost (40%) as reasons [12]. These are often the same people who most need public health care and cash support.", "Nepal shows how many steps lie between enrolment and use. By early 2025 about 16.54 million people had applied for a national ID and 6.05 million cards had been printed, but only 1.95 million had reached their owners [8]. By late May 2026 about 20 million were enrolled and about 4 million held a printed card [37]. This is why the rule accepts a digital card or a photocopy, and why the number, not the plastic, is what counts [1]." ]
+  },
+  { "h": "What other countries found", "p": [ "The best evidence comes from Jharkhand in India, where economists Karthik Muralidharan, Paul Niehaus and Sandip Sukhtankar studied a randomised roll-out of Aadhaar fingerprint checks in ration shops, covering a sample of 15.1 million people [16]. Fingerprint checks alone did not measurably reduce leakage or average benefits, but raised beneficiaries’ costs by 17% and cut off people whose cards were not linked: nearly 300,000 lost access [16]. A later step, using the new transaction records to reduce grain supplies to shops, did cut leakage but also cut what people received. In all, 1.5 to 2 million people lost rations at some point [16]. About 88% of the cards cancelled in the state belonged to real households, not ghosts [17].", "Kenya shows the administrative version of the problem. Ouma Oluga, Principal Secretary for Medical Services, said the Social Health Authority receives about 6,000 calls a day, over 2,000 of them from people whose ID and SIM card details do not match, and that many people remain unregistered because they have no national ID card [25]. In July 2026 the authority extended fingerprint checks to children aged 7 to 17, but with a fallback: where a fingerprint cannot be taken, facilities use the parent’s ID number and a one-time code [26].", "Others show what helps. Türkiye linked 22 institutions through a common identifier and reportedly cut the papers needed for social assistance from 17 to one, and waiting times from months to days [11]. Ghana’s insurer paid GH¢245 million to the ID authority so that about 3 million children could get cards [20]. Benin ties free ID issuance to enrolment for cash transfers [11]. The common thread is that the state brings the ID to the person before demanding it." ]
+  },
+  { "h": "Where Nepal stands now", "p": [ "The Board’s reasons are practical: confirm identity, end double enrolment, update customer records and manage claims better [4][5]. They matter because the scheme is in financial trouble. Of 9.87 million people enrolled since 2016, about 5.97 million are active; premiums of Rs 3,500 a family cover only about a quarter of costs; and in April 2026 the shortfall for the coming fiscal year was projected at Rs 25.26 billion [9]. Some hospitals had suspended services, and in July the Board said it had paid Rs 23.44 billion to clear claims up to mid-December 2025 [10]. A clean list of members is worth having when daily claims have risen fivefold in four years, from 9,963 to 50,100 [9].", "The Board has also built in protections that earlier programmes lacked: a grace visit, several forms of proof, exemptions and guaranteed emergency care [1][3]. The reports GovTec read do not say what happens to a patient with a chronic illness who has no ID number by the second visit, whether a refusal can be appealed, or whether the Board will publish how many people are turned away. Reports also differ on the exemption age: two outlets give 90, one gives 80 [2][3][35].", "The legal ground is less settled than the rule suggests. In October the Supreme Court rejected the government’s 2025 security standards as a substitute for legislation, saying ‘law’ means an act passed by Parliament, and said banks’ checks should return only ‘yes’ or ‘no’ [7]. Health insurance involves far more sensitive information than a bank account. Until a data protection act exists, the health programme rests on a Gazette notice and Board directives [3]." ]
+  },
+  { "h": "Outlook: three scenarios", "p": [ "The gate opens. Hospitals help patients find their number on the spot, most members are linked within a few months, and few people are refused. Duplicate entries fall, claims are checked faster, and Parliament passes a data protection act along the lines the court described [1][7]. The linked register then makes digital health records, which the Board has begun to accept for claims, safer to build [4].", "The quiet drop-off. The rule is applied strictly, but the people it stops do not complain; they simply do not come back. Active membership, already about 60% of those enrolled [9], slips further among older people, migrants’ families and women without papers. The savings look like success until someone checks who disappeared, as researchers did in Jharkhand [16][17].", "Back to court. A patient or an organisation challenges the rule, using the reasoning applied to banks: that an ID cannot be the only accepted proof until a data protection act is in force [6][7]. The Board would then have to accept other documents, as banks now must. Nepal’s courts have moved both ways on this ID since 2024, so the result is hard to predict [8]." ]
+  },
+  { "h": "GovTec’s assessment", "p": [ "Using one ID across services is sensible, and Nepal’s rule is more careful than many that came before it. The weak point is the second visit. It turns a records problem, which the state can fix, into a treatment problem, which the patient has to bear. The World Bank’s guidance is clear that people should not lose services they are entitled to only because they lack a digital ID when another recognised ID exists, and that treatment should not depend on it [11].", "Four changes would keep the benefits and remove most of the risk. Accept a citizenship certificate or birth registration when the number is missing, as banks must now do [6]. Put the burden of finding the number on the hospital desk and the Board, not the patient. Give the health system its own linked identifier instead of storing the national number in every record, as the World Bank advises [11]. And publish, every month, how many people were asked, linked, exempted and refused. The last is the cheapest and the most important: Jharkhand’s losses came to light because researchers counted them [16].", "For Bangladesh, which has just approved a Tk 9,193 crore plan for a single digital ID partly to prevent duplication in social protection [34][36], and for Sri Lanka, Indonesia and others on the same road, the lesson is about order. Reach people first, pass the data protection law, keep a second door open, and only then make the number compulsory." ]
+  }
+ ],
+ "policy": {
+  "intro": "Nepal’s rule sits between an ID law that favours the card and court rulings that limit it.",
+  "rows": [ [ "National Identity Card and Civil Registration Act", "2020", "Treats the card as a primary basis for service delivery; the court says it cannot be the only accepted ID [6]", "In force" ], [ "Supreme Court interim order on social security allowances", "23 Aug 2024", "Told the government not to make the ID compulsory for allowances [8]", "Superseded" ], [ "Supreme Court full bench decision", "19 Jan 2025", "Dismissed the petition against compulsory use for government services [8]", "In force" ], [ "Health Insurance Board decision", "Announced Oct 2026", "ID number compulsory for enrolment, renewal and treatment from age 16 [4][5]", "In force since 16 Dec 2026 [1]" ], [ "Supreme Court verdict on banking", "9 Oct 2026; full text reported 18 Dec", "Banks must accept other documents until a data protection act is passed [6][7]", "In force" ], [ "Data protection act covering biometric data", "Ordered Oct 2026", "Purpose, limits, rights, independent oversight, penalties and compensation [6][7]", "Not yet passed" ], [ "World Bank guidance note on ID in health, social policy and education", "4 Dec 2026", "Five principles, including no denial of eligible services only for lack of a digital ID [11]", "Advice, not binding" ]
+  ]
+ },
+ "implementation": {
+  "intro": "The rule started on time; the pieces that make it safe are at different stages.",
+  "rows": [ [ "Public notice of the rule", "Early Oct 2026", "done", "Reported on 4 October, ten weeks before the start [4]" ], [ "Instructions to hospitals", "Mid-Dec 2026", "done", "Letter from the Board’s spokesperson, reported 11 December [3]" ], [ "Compulsory number at the hospital desk", "16 Dec 2026", "done", "In force, with one grace visit [1]" ], [ "Linking existing members’ numbers", "One-time update", "unclear", "No figure published on how many are already linked [2]" ], [ "Cards in people’s hands", "No published date", "delayed", "About 4 million printed cards held against about 20 million enrolled, late May 2026 [37]" ], [ "Data protection act", "No date", "not started", "Ordered by the Supreme Court; no bill reported in the sources read [6][7]" ]
+  ]
+ },
+ "economics": {
+  "figures": [ { "v": "Rs 25.26 bn", "l": "projected shortfall of Nepal’s health insurance for the coming fiscal year (Apr 2026)", "c": 9 }, { "v": "Rs 23.44 bn", "l": "paid to hospitals in the 2025/26 fiscal year, clearing claims up to mid-December 2025", "c": 10 }, { "v": "25%", "l": "share of programme costs covered by the Rs 3,500 family premium", "c": 9 }, { "v": "+17%", "l": "rise in beneficiaries’ costs of collecting rations after fingerprint checks in Jharkhand", "c": 16 }, { "v": "GH¢245 m", "l": "paid by Ghana’s health insurer for children’s ID cards", "c": 20 }
+  ],
+  "p": [ "Nepal’s insurance gap comes mainly from low premiums, rising use and slow payment, not from a proven volume of fraud. No source GovTec read gives a figure for duplicate members or false claims, so the savings from the ID rule cannot yet be estimated. Set against a shortfall of Rs 25.26 billion [9], even a good clean-up of the register would close only part of it.", "The Jharkhand study is a warning about how savings are counted. When record matching began, the value of grain sent out fell by 19% in areas without fingerprint checks and by 37% in areas with them. In the first, 22% of that fall was food that beneficiaries no longer received; in the second, 34% [16]. The researchers’ simulation found that a ‘clean-slate’ start could have cut leakage without reducing what people received [16]. Design, not technology, decided who paid."
+  ]
+ },
+ "charts": [
+  { "type": "bar", "title": "Fewer people lack an ID, but progress has slowed", "sub": "People without official proof of identity worldwide, millions (2017 is ‘just over 1 billion’)", "fmt": "int", "rows": [ [ "2017", 1000, "" ], [ "2021", 850, "" ], [ "Latest round", 800, "hl" ] ], "c": [ 13, 14 ]
+  },
+  { "type": "bar", "title": "Distance, documents and cost keep people without an ID", "sub": "Reasons given in Sub-Saharan African countries with ID coverage below 70%, %", "fmt": "int", "rows": [ [ "Registration point too far", 45, "hl" ], [ "Missing documents", 42, "" ], [ "Too expensive", 40, "" ] ], "c": [ 12 ]
+  },
+  { "type": "group", "title": "In Jharkhand, part of the ‘savings’ was food people no longer got", "sub": "Make-up of the fall in value of rations after record matching, %", "fmt": "int", "series": [ "Less leakage", "Less received by people" ], "rows": [ [ "Without fingerprint checks", [ 78, 22 ] ], [ "With fingerprint checks", [ 66, 34 ] ] ], "c": [ 16 ]
+  },
+  { "type": "bar", "title": "From application to card: where Nepal’s ID got stuck", "sub": "National ID, early 2025, millions", "fmt": "dec", "rows": [ [ "Applied", 16.54, "" ], [ "Cards printed", 6.05, "" ], [ "Sent to districts", 5.53, "" ], [ "Received by owners", 1.95, "hl" ] ], "c": [ 8 ]
+  }
+ ],
+ "timeline": {
+  "title": "ID as a condition for services, in Nepal and beyond",
+  "items": [ [ "2015", "Uganda’s law tells public services to ask for a national ID", 21 ], [ "2016", "Nepal’s health insurance starts with 32,000 members", 9 ], [ "26 Sep 2018", "India’s Supreme Court limits Aadhaar to welfare and tax", 18 ], [ "2020", "Nepal passes its national ID and civil registration act", 6 ], [ "Apr 2022", "Three groups challenge Uganda’s ID rule in the High Court", 23 ], [ "Aug 2022", "Ghana’s insurer says the Ghana Card will replace its own card", 19 ], [ "23 Aug 2024", "Nepal’s Supreme Court halts compulsory ID for allowances", 8 ], [ "19 Jan 2025", "Full bench dismisses the petition; ID roll-out continues", 8 ], [ "7 Jul 2026", "Kenya extends health insurance fingerprint checks to children", 26 ], [ "9 Oct 2026", "Nepal’s Supreme Court bars compulsory ID for banking", 6 ], [ "4 Dec 2026", "World Bank publishes guidance on ID in health, social policy and education", 11 ], [ "16 Dec 2026", "Nepal’s health insurance rule takes effect", 1 ]
+  ]
+ },
+ "impact": [
+  { "who": "Insured patients with an ID number", "dir": "+", "size": "Low", "text": "A one-time update, then little change; cleaner records may speed up claims [2][4]."
+  },
+  { "who": "Insured patients without a number", "dir": "−", "size": "High", "text": "After one grace visit, emergency care only [1][3]."
+  },
+  { "who": "Older people and people with disabilities", "dir": "±", "size": "Medium", "text": "Exempt from 90, or with complete physical disability; younger elderly people and those with partial disabilities are not [3]."
+  },
+  { "who": "Hospitals", "dir": "±", "size": "Medium", "text": "Must check and enter numbers while already waiting on payments [3][10]."
+  },
+  { "who": "Health Insurance Board", "dir": "+", "size": "Medium", "text": "Fewer double enrolments and better claims control [4]; greater legal exposure without a data protection act [7]."
+  },
+  { "who": "Other governments linking ID to services", "dir": "±", "size": "Medium", "text": "An early test of the World Bank’s new principles [11]."
+  }
+ ],
+ "voices": [
+  { "who": "Dr Pawan Kumar Sah, spokesperson, Health Insurance Board, Nepal", "group": "Government", "stance": "support", "view": "Told hospitals to enter the number from 16 December, but not to block a patient’s first visit.", "c": 3
+  },
+  { "who": "Justices Sapana Pradhan Malla and Meghraj Pokharel, Supreme Court of Nepal", "group": "Government", "stance": "concern", "view": "‘Law’ means an act enacted by Parliament, ‘not a directive, circular, or standard’ (on banks and the national ID).", "c": 7
+  },
+  { "who": "World Bank guidance note", "group": "Development partner", "stance": "mixed", "view": "Share ID systems across sectors, but do not deny eligible services only because someone lacks a digital ID.", "c": 11
+  },
+  { "who": "Karthik Muralidharan, Paul Niehaus and Sandip Sukhtankar, economists", "group": "Expert", "stance": "concern", "view": "Fingerprint checks alone brought no measurable gain on average and hurt the households whose cards were not linked.", "c": 16
+  },
+  { "who": "Dr Ouma Oluga, Principal Secretary for Medical Services, Kenya", "group": "Government", "stance": "mixed", "view": "When ID and SIM details do not match, ‘the system automatically rejects their applications’.", "c": 25
+  },
+  { "who": "Aden Duale, Health Cabinet Secretary, Kenya", "group": "Government", "stance": "support", "view": "Says biometrics give each child a secure link to a health record and end duplicate registrations.", "c": 27
+  },
+  { "who": "Katelyn Cioffi, Center for Human Rights and Global Justice, NYU", "group": "Expert", "stance": "concern", "view": "Ugandans ‘must now prove their identity through this flawed system’ before getting health care or social security.", "c": 21
+  },
+  { "who": "Bridget Andere, Africa policy analyst, Access Now", "group": "Civil society", "stance": "concern", "view": "Courts must put human rights ‘at the core of any new digital identity system’.", "c": 24
+  },
+  { "who": "Dr Bernard Okoe Boye, then head of Ghana’s National Health Insurance Authority", "group": "Government", "stance": "support", "view": "Promoted the Ghana Card as ‘one nation, one card for healthcare service’.", "c": 19
+  }
+ ],
+ "world": {
+  "title": "How other countries tie ID to services",
+  "cols": [ "Country", "What is linked", "Fallback", "What happened"
+  ],
+  "rows": [ [ "India", "Aadhaar for food rations and other welfare", "Supreme Court: no denial for failed authentication [18]", "In Jharkhand 1.5–2 million people lost rations at some point [16]" ], [ "Uganda", "National ID for health care and old-age grant", "Being sought in court [21]", "Case filed 2022; GovTec found no final judgment in the sources read [22][23]" ], [ "Ghana", "Ghana Card replaces the health insurance card", "Cards for about 3 million children paid for by the insurer [20]", "17.9 million active members in 2024 [20]" ], [ "Kenya", "National ID, SIM and fingerprints for health cover", "ID number plus one-time code if fingerprints fail [26]", "Over 2,000 calls a day about ID–SIM mismatches [25]" ], [ "Indonesia", "ID number for at least 22 services, planned", "Sector numbers would stay [28]", "Law under revision in Dec 2026 [28]" ], [ "Türkiye", "Common identifier across 22 institutions", "—", "Papers for social assistance cut from 17 to 1 [11]" ], [ "United States (Florida)", "Private ID.me checks for food aid, cash and Medicaid", "Kiosks and in-person help [33]", "Announced to start on 17 December 2026 [32]" ]
+  ]
+ },
+ "home": {
+  "title": "Inside Nepal and its neighbours: where the number is needed",
+  "cols": [ "Service", "Rule", "Alternative accepted", "Status"
+  ],
+  "rows": [ [ "Health insurance (Nepal)", "ID number from age 16 [1]", "One visit without it; emergency care always [3]", "In force since 16 Dec 2026" ], [ "Bank accounts (Nepal)", "Compulsory ID struck down [6]", "Citizenship certificate, driving licence [6]", "Until a data protection act is passed" ], [ "New SIM cards (Nepal)", "National ID required [8]", "Not stated", "Reported Feb 2025" ], [ "Health ID campaign (Uttar Pradesh, India)", "Aadhaar and mobile number to create an ABHA health ID [29]", "Health workers visit homes [29]", "10 Dec 2026 – 10 Jan 2027" ], [ "Farm benefits (Maharashtra, India)", "Farmer ID required since 15 April 2025 [31]", "Special rules for exceptional cases since Nov 2026 [31]", "1.44 crore IDs issued" ], [ "Farm schemes (Tamil Nadu, India)", "Aadhaar-checked ID for tenant farmers [30]", "Revenue officials verify if the landowner is silent [30]", "Approved Dec 2026" ], [ "Single digital ID (Bangladesh)", "Joins national ID, birth and passport records [34]", "To be decided", "Project approved 8 Dec 2026" ]
+  ]
+ },
+ "watch": [
+  "Whether the Health Insurance Board publishes how many patients are refused at the second visit [1].",
+  "Any court challenge that applies the banking ruling to health insurance [6].",
+  "A data protection bill reaching Nepal’s Parliament, and whether it creates an independent regulator [7].",
+  "Active membership figures after the next renewal round, against 5.97 million in April 2026 [9].",
+  "How quickly printed cards and digital IDs reach the people who are enrolled but do not have one [37].",
+  "Whether Bangladesh and Indonesia write an alternative route into their own ID rules [28][34]."
+ ],
+ "sources": [
+  [ "National Identity Card Number Now Mandatory for Health Insurance Services", "Ratopati, 16 Dec 2026", "https://english.ratopati.com/story/91036/national-id-card-required-to-avail-health-insurance-services-from-today"
+  ],
+  [ "From today, a national identity card is mandatory to avail health insurance services", "Insurance Khabar, 16 Dec 2026", "https://english.insurancekhabar.com/from-today-a-national-identity-card-is-mandatory-to-avail-health-insurance-services-2/"
+  ],
+  [ "Health Insurance Board Mandates NIN for Service from Poush 1", "Ratopati, 11 Dec 2026", "https://english.ratopati.com/story/90486/national-id-number-mandatory-for-health-insurance-services-from-december-1"
+  ],
+  [ "National ID Card Mandatory for Health Insurance from Poush 1", "Ratopati, 4 Oct 2026", "https://english.ratopati.com/story/82234/national-id-card-mandatory-for-health-insurance-from-december-1-with-4-point-decision"
+  ],
+  [ "Nepal to require national ID for health insurance services from December", "Biometric Update, 16 Oct 2026", "https://www.biometricupdate.com/202610/nepal-to-require-national-id-for-health-insurance-services-from-december"
+  ],
+  [ "Supreme Court rules national ID cannot be mandatory for banking services until data protection law is enacted", "The Kathmandu Post, 18 Dec 2026", "https://kathmandupost.com/national/2026/12/18/supreme-court-rules-national-id-cannot-be-mandatory-for-banking-services-until-data-protection-law-is-enacted"
+  ],
+  [ "Nepal Supreme Court Orders Data Protection Law for National ID Biometric Records", "ID Tech, 27 Oct 2026", "https://idtechwire.com/nepal-supreme-court-orders-data-protection-law-for-national-id-biometric-records/"
+  ],
+  [ "Supreme Court clears way for National ID card implementation, but people continue to face hassles", "The Kathmandu Post, 2 Feb 2025", "https://kathmandupost.com/national/2025/02/02/supreme-court-clears-way-for-national-id-card-implementation-but-people-continue-to-face-hassles"
+  ],
+  [ "Health insurance scheme faces Rs 25.26bn deficit despite rapid growth", "The Himalayan Times, 10 Apr 2026", "https://thehimalayantimes.com/health/nepals-health-insurance-scheme-enrolls-98-million-but-only-59-million-active-rs-25-billion-funding-gap-looms"
+  ],
+  [ "Nepal Health Insurance Board Pays Rs 23.44 Billion to Hospitals; Services Set to Resume", "ShareSansar, 3 Jul 2026", "https://www.sharesansar.com/index.php/newsdetail/nepal-health-insurance-board-pays-rs-2344-billion-to-hospitals-services-set-to-resume-2026-07-03"
+  ],
+  [ "World Bank urges governments to share digital ID infrastructure across public services", "Biometric Update, 9 Dec 2026", "https://www.biometricupdate.com/202612/world-bank-urges-governments-to-share-digital-id-infrastructure-across-public-services"
+  ],
+  [ "ID4D Global Dataset", "World Bank, Identification for Development", "https://id4d.worldbank.org/global-dataset"
+  ],
+  [ "Global progress in identification: 3 findings from the latest data", "World Bank Blogs, 30 Oct 2025", "https://blogs.worldbank.org/en/digital-development/global-progress-in-identification--3-findings-from-the-latest-da"
+  ],
+  [ "2.8B still excluded from digital ID as new gender gaps emerge: World Bank", "Biometric Update, 3 Sep 2026", "https://www.biometricupdate.com/202609/2-8b-still-excluded-from-digital-id-as-new-gender-gaps-emerge-world-bank"
+  ],
+  [ "New World Bank data shows 800M people worldwide still lack legal identity", "Biometric Update, 5 Nov 2025", "https://www.biometricupdate.com/202511/new-world-bank-data-shows-800m-people-worldwide-still-lack-legal-identity"
+  ],
+  [ "Identity Verification Standards in Welfare Programs: Experimental Evidence from India", "Muralidharan, Niehaus and Sukhtankar, NBER Working Paper 26744, revised Sep 2021", "https://www.nber.org/papers/w26744.pdf"
+  ],
+  [ "New Study Backs Reports That Aadhaar-PDS Link in Jharkhand Led to Exclusions", "The Wire, 21 Feb 2020", "https://thewire.in/rights/aadhaar-pds-ration-cards-jharkhand-jpal"
+  ],
+  [ "SC upholds Aadhaar but with modifications", "Business Standard (IANS), 26 Sep 2018", "https://www.business-standard.com/article/news-ians/sc-upholds-aadhaar-but-with-modifications-third-lead-118092600432_1.html"
+  ],
+  [ "Ghana Card will soon be the required ID for accessing healthcare – NHIA CEO", "MyJoyOnline, 25 Aug 2022", "https://www.myjoyonline.com/ghana-card-will-soon-be-the-required-id-for-accessing-healthcare-nhia-ceo/"
+  ],
+  [ "3 million children above 5 to receive Ghana Cards – NHIA", "MyJoyOnline, 2 Jul 2024", "https://www.myjoyonline.com/3-million-children-above-5-to-receive-ghana-cards-nhia/"
+  ],
+  [ "Human rights gateway or gatekeeper: Digital IDs on trial in Uganda", "OpenGlobalRights, 24 Jul 2023", "https://www.openglobalrights.org/human-rights-gateway-gatekeeper-digital-ids-uganda/"
+  ],
+  [ "Ruling, Miscellaneous Application No. 650 of 2022", "High Court of Uganda (via Access Now), 24 Mar 2023", "https://www.accessnow.org/court-decision-digital-id-uganda"
+  ],
+  [ "ISER & Others v Attorney General of Uganda & Another", "Privacy International", "https://privacyinternational.org/legal-action/iser-others-v-attorney-general-uganda-another"
+  ],
+  [ "Privacy first: Ugandan court hears civil society’s human rights warnings on digital identity system", "Access Now, 27 Mar 2023", "https://www.accessnow.org/press-release/uganda-digital-identity-system-human-rights-warnings/"
+  ],
+  [ "Thousands locked out of SHA over ID, sim card mismatches", "Nation (Kenya)", "https://beta.nation.co.ke/kenya/health/thousands-locked-out-of-sha-over-id-sim-card-mismatches-5183928"
+  ],
+  [ "SHA introduces fingerprint checks for children aged 7–17", "The Star (Kenya), 7 Jul 2026", "https://www.the-star.co.ke/news/2026-07-07-sha-introduces-fingerprint-checks-for-children-aged-7-17"
+  ],
+  [ "Kenya expands digital ID program to minors through health sector rollout", "Biometric Update, 15 Jun 2026", "https://www.biometricupdate.com/202606/kenya-expands-digital-id-program-to-minors-through-health-sector-rollout"
+  ],
+  [ "Gov’t prioritize using national identity number for 22 public services", "ANTARA News, 28 Nov 2026", "https://en.antaranews.com/news/446043/govt-prioritize-using-national-identity-number-for-22-public-services"
+  ],
+  [ "Ghaziabad: digital health accounts for 44 lakh people, door-to-door ABHA IDs from 10 December (in Hindi)", "ETV Bharat, 9 Dec 2026", "https://www.etvbharat.com/hi/state/ghaziabad-to-create-digital-health-accounts-for-44-lakh-residents-door-to-door-abha-id-registration-to-begin-december-10-dls26120902147"
+  ],
+  [ "TN govt opens digital registry for tenant farmers", "DT Next, 12 Dec 2026", "https://www.dtnext.in/news/tamilnadu/tn-govt-opens-digital-registry-for-tenant-farmers"
+  ],
+  [ "1.44 crore farmer IDs issued in Maharashtra under AgriStack, second-highest in country", "Daily Excelsior (PTI), 27 Nov 2026", "https://www.dailyexcelsior.com/1-44-crore-farmer-ids-issued-in-maharashtra-under-agristack-second-highest-in-country"
+  ],
+  [ "Florida to require ID.me verification for SNAP, Medicaid and cash assistance", "ID Tech, 27 Nov 2026", "https://idtechwire.com/florida-to-require-id-me-verification-for-snap-medicaid-and-cash-assistance/"
+  ],
+  [ "Verify your identity with ID.me | MyACCESS", "Florida Department of Children and Families", "https://www.myflfamilies.com/verify"
+  ],
+  [ "One ID to bind them all", "The Daily Star, 9 Dec 2026", "https://www.thedailystar.net/news/bangladesh/news/one-id-bind-them-all-4356261"
+  ],
+  [ "Health Insurance National ID Mandatory from Poush 1 for Enrolment and Treatment", "ICT Frame, 13 Dec 2026", "https://ictframe.com/health-insurance-national-id-mandatory/"
+  ],
+  [ "Govt moves to build secure digital ecosystem", "The Daily Star, 14 Dec 2026", "https://www.thedailystar.net/business/economy/news/govt-moves-build-secure-digital-ecosystem-4360051"
+  ],
+  [ "Biometrics collected for national identity cards, only 4 million received cards", "Kantipur, 27 May 2026", "https://ekantipur.com/news/2026/05/27/en/biometrics-worth-213-crore-to-make-national-identity-cards-only-4-million-received-cards-49-38.html"
+  ]
+ ],
+ "related": [
+  "n319",
+  "n320",
+  "n296",
+  "n192",
+  "n260",
+  "n317",
+  "n241"
+ ]
+},
+{
   id:"a8",
   theme:"dpi",
   sector:"Fintech & payments",
