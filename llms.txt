@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 18 Dec 2026. 319 news items, 8 in-depth analyses, 49 full country profiles and pages for all 193 UN member states, 71 upcoming events and 73 open grants, fellowships and jobs.
+Updated 19 Dec 2026. 326 news items, 9 in-depth analyses, 50 full country profiles and pages for all 193 UN member states, 69 upcoming events and 71 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -19,6 +19,7 @@ Updated 18 Dec 2026. 319 news items, 8 in-depth analyses, 49 full country profil
 - [RSS feed](https://govtec.org/feed.xml)
 
 ## Latest analysis
+- [No number, no treatment? What Nepal’s health insurance rule says about making national ID the key to public services](https://govtec.org/analysis/a9/) (19 Dec 2026): Since 16 December, people insured under Nepal’s public health programme must give a national ID number, and those who come back a second time without it get emergency care only. Two days later came reports of the full…
 - [Public money goes digital: what Europe’s digital euro deal means, and what the world’s other experiments teach](https://govtec.org/analysis/a8/) (12 Dec 2026): After three and a half years of negotiation, the EU agreed on 10 December to create a digital euro: free for people, usable offline, capped at a few thousand euros per wallet and backed by a guarantee that shops must…
 - [One gateway, 32 million records: what Kenya’s disputed eCitizen leak means for one-stop government portals](https://govtec.org/analysis/a7/) (5 Dec 2026): A hacker group says it took 740 GB from eCitizen, the portal through which Kenyans reach some 24,000 government services, and files said to cover 32 million people have begun circulating. The operator denies any data…
 - [Twenty-seven wallets, one deadline: who will be ready for Europe’s digital identity wallet on 24 December?](https://govtec.org/analysis/a6/) (28 Nov 2026): Every EU member state must offer its people a free European Digital Identity Wallet by 24 December 2026. This week Italy opened its IT-Wallet to all, Czechia handed its wallet to a private concessionaire with a 2027…
@@ -29,6 +30,13 @@ Updated 18 Dec 2026. 319 news items, 8 in-depth analyses, 49 full country profil
 - [A health card for 200 million people: what Bangladesh can learn from India, the UK and Singapore](https://govtec.org/analysis/a2/) (2 Nov 2026): Bangladesh has promised every citizen an e-health card by 2028, linked to a national health database, and has doubled its health budget. Other countries show that the card is the easy part. Linking records, getting…
 
 ## Latest news
+- [Nepal’s Supreme Court publishes its ruling that banks cannot insist on the national ID until a data protection law is passed](https://govtec.org/news/n320/) (18 Dec 2026)
+- [Senegal prepares a pilot of its MOSIP-based SenIN digital ID and picks the first joined-up public services for 2027](https://govtec.org/news/n321/) (16–17 Dec 2026)
+- [Spain investigates a run of cyberattacks on its tax agency, transplant organisation, airports operator and, reportedly, the Interior Ministry](https://govtec.org/news/n323/) (30 Nov–18 Dec 2026)
+- [Bulgaria will release BG Wallet, its EU digital identity wallet, in January 2027 as the enabling bill clears committee](https://govtec.org/news/n322/) (15–16 Dec 2026)
+- [Azerbaijan and Central Asian central banks plan a shared payments hub, with the first cross-border QR payments in 2027](https://govtec.org/news/n324/) (17 Dec 2026)
+- [UK tests how shops and online services will check digital driving licences ahead of a 2027 launch in the GOV.UK Wallet](https://govtec.org/news/n326/) (9–18 Dec 2026)
+- [New Zealand gets its first accredited digital photo ID, a proof-of-age card that sits in the Govt.nz app](https://govtec.org/news/n325/) (18 Dec 2026)
 - [Brazil’s lower house votes 298 to 154 to fast-track the AI bill, before the rapporteur’s text has been debated](https://govtec.org/news/n314/) (16–17 Dec 2026)
 - [Bangladesh prepares a Tk 790 crore, three-year plan to protect power, finance and telecoms from cyberattacks](https://govtec.org/news/n312/) (17 Dec 2026)
 - [Nepal makes the national ID number compulsory for health insurance patients, with emergency care only after a first visit without it](https://govtec.org/news/n319/) (11–16 Dec 2026)
@@ -47,10 +55,3 @@ Updated 18 Dec 2026. 319 news items, 8 in-depth analyses, 49 full country profil
 - [Maldives parliament passes a Digital Identity Bill with tighter biometric safeguards, alongside a law for its ‘Maldives 2.0’ digital transformation](https://govtec.org/news/n299/) (14–15 Dec 2026)
 - [Sri Lanka moves its interim digital ID launch to January 2027, starting with civil servants and 16-year-olds](https://govtec.org/news/n300/) (10 Dec 2026)
 - [Czech prime minister says the Interior Ministry cyberattack came close to paralysing state systems, but the attackers are still unknown](https://govtec.org/news/n301/) (15 Dec 2026)
-- [Malaysia aims to digitalise all public clinics by 2028 and hospitals by 2030, linking records through MyEHR and a QR-based sharing network](https://govtec.org/news/n302/) (14 Dec 2026)
-- [Canada brings mobile and digital wallet providers under Bank of Canada supervision as a new payment function takes effect](https://govtec.org/news/n303/) (1–10 Dec 2026)
-- [Bangladesh High Court dismisses the writ seeking to restore frozen mobile money accounts in Gopalganj](https://govtec.org/news/n304/) (6–13 Dec 2026)
-- [France’s Parliament finally adopts its NIS2 cyber law, bringing about 15,000 organisations under ANSSI oversight](https://govtec.org/news/n292/) (10–15 Dec 2026)
-- [China launches a ‘Digital Currency Identity’ inside the digital yuan app to verify users without handing data to each platform](https://govtec.org/news/n293/) (14 Dec 2026)
-- [Greece records 20,000 intrusion attempts on its digital government systems in 15 minutes and takes TAXISnet offline for security upgrades](https://govtec.org/news/n294/) (9–12 Dec 2026)
-- [Zambia’s Public Protector gets an electronic case system and a toll-free line for complaints about poor public service](https://govtec.org/news/n295/) (14 Dec 2026)
