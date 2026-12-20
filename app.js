@@ -1202,7 +1202,11 @@ document.addEventListener('submit', e => {
     const themes = [...f.querySelectorAll('input[type=checkbox][id^="s-t"]')].filter(c => c.checked).map(c => c.parentElement.textContent.trim()).join('; ');
     const reg = f.querySelector('#s-reg'), freq = f.querySelector('#s-freq'), btn = f.querySelector('button[type=submit]');
     if (btn) btn.disabled = true;
-    fetch('/api/subscribe', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: em.value, themes, region: reg ? reg.value : '', freq: freq ? freq.value : '', source: 'app:' + (location.hash || '#home').slice(1, 60) }) })
+    // Brevo (welcome + weekly emails) only accepts sign-ups from the reader's browser; /api/subscribe keeps GovTec's own copy.
+    const BREVO = 'https://20eb8872.sibforms.com/serve/MUIFAPB7p044yuGrefJvvgUbBWj7p326poD6y0ksSW5pudkSmSDu1PRPb9xjIdPOeDEjua2wEd2JXP4J3E5dGZCol2sAafpiEqO_h_GbyoLIXQAqW8KKS8ewRr9r7SRJFWcR0KQphOlf0CmPzfRameSQD_zZZDPvvG7P4_NJAloHVoOH5Js0MeSdlKfjel8SKC0b63p5O-Qa0SHpzw==';
+    Promise.race([fetch(BREVO, { method: 'POST', body: new URLSearchParams({ EMAIL: em.value.trim(), email_address_check: '', locale: 'en' }) })
+      .then(r => r.json()).then(j => !!(j && j.success)), new Promise(res => setTimeout(() => res(false), 4000))]).catch(() => false)
+      .then(brevo => fetch('/api/subscribe', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: em.value, themes, region: reg ? reg.value : '', freq: freq ? freq.value : '', source: 'app:' + (location.hash || '#home').slice(1, 60), brevo }) }))
       .then(r => r.ok ? r.json() : { ok: false }).then(d => { if (d.ok) { toast('Thank you: you are on the list for the weekly email.'); f.reset(); } else toast('That address did not work. Please check it and try again.'); })
       .catch(() => toast('We could not reach the server. Please try again, or email hello@synapseconsulting.services.'))
       .finally(() => { if (btn) btn.disabled = false; });
