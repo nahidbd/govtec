@@ -325,6 +325,25 @@ const evUpcoming = EV.filter(e => !e.start || (e.end || e.start) >= todayIso);
 const evPast = EV.filter(e => e.start && (e.end || e.start) < todayIso).reverse();
 const evLine = e => `<li><a href="/events/${e.id}/">${esc(e.title)}</a><br><small>${esc(e.type)} · ${esc(e.dateText || 'Dates to be announced')} · ${esc(e.city)}${e.country && e.country !== e.city ? ', ' + esc(e.country) : ''} · ${esc(e.format)}</small></li>`;
 const isOnline = e => e.format === 'Online' || e.city === 'Online';
+/* Browse pages for searches such as "DPI events 2027" or "tech conferences in Bangladesh": built from the listings,
+   indexable only when they hold at least HUB_MIN items (otherwise noindex, so no thin pages reach search engines). */
+const HUB_MIN = 5;
+const SOUTH_ASIA = ['Afghanistan', 'Bangladesh', 'Bhutan', 'India', 'Maldives', 'Nepal', 'Pakistan', 'Sri Lanka'];
+const yearsOf = list => [...new Set(list.map(e => (e.start || '').slice(0, 4)).filter(Boolean))].sort().join('–');
+const EV_HUBS = [
+  ['2027', 'Digital government, DPI and AI events in 2027', 'conferences, summits, workshops and webinars on digital government, DPI, AI, cybersecurity and fintech taking place in 2027', e => (e.start || '').startsWith('2027')],
+  ['south-asia', 'Digital government, ICT and AI events in South Asia', 'conferences and summits in Bangladesh, India, Nepal, Sri Lanka, Pakistan, Bhutan and the Maldives', e => SOUTH_ASIA.includes(e.country)],
+  ['bangladesh', 'Tech, ICT and digital government conferences in Bangladesh', 'conferences, summits and workshops in Bangladesh on computing, ICT, digital government, AI and fintech', e => e.country === 'Bangladesh'],
+  ['india', 'Digital government, DPI and AI events in India', 'conferences and summits in India on digital public infrastructure, AI, cybersecurity and fintech', e => e.country === 'India'],
+  ['asia-pacific', 'Digital government and DPI events in Asia-Pacific', 'conferences and summits across Asia and the Pacific', e => e.region === 'Asia-Pacific'],
+  ['africa', 'Digital government and DPI events in Africa', 'conferences and summits across Africa', e => e.region === 'Africa'],
+  ['europe', 'Digital government and GovTech events in Europe', 'conferences and summits across Europe', e => e.region === 'Europe'],
+  ['americas', 'Digital government and GovTech events in the Americas', 'conferences and summits across North and Latin America', e => e.region === 'Americas'],
+  ['middle-east', 'Digital government events in the Middle East', 'conferences and summits across the Middle East', e => e.region === 'Middle East'],
+  ['online', 'Online and hybrid events on digital government, DPI and AI', 'webinars, online conferences and hybrid events you can join from anywhere', e => isOnline(e) || e.format === 'Hybrid']
+].map(([slug, h1, what, test]) => ({ slug, h1, what, test, items: evUpcoming.filter(e => e.start && test(e)) }));
+const evHubsLive = EV_HUBS.filter(h => h.items.length >= HUB_MIN);
+const evBrowse = `<p class="sp-note"><b>Browse events:</b> ${evHubsLive.map(h => `<a href="/events/${h.slug}/">${esc(h.h1.replace(/^Digital government(, DPI and AI| and DPI| and GovTech)? events in /, '').replace(/^Tech, ICT and digital government conferences in /, '').replace(/^Online and hybrid events.*/, 'Online and hybrid').replace(/^Digital government, ICT and AI events in /, ''))}</a>`).join(' · ')} · <a href="/events/">all events</a></p>`;
 /* schema.org Offer for an event: price 0 only when the organiser says the event is free; otherwise the registration
    link and the cost text as published (no price is guessed). */
 const evOffer = e => {
@@ -349,7 +368,8 @@ ${past ? '<p class="sp-note">This event has taken place.</p>' : ''}
 <dt>Organiser</dt><dd>${esc(e.organiser)}</dd><dt>Cost</dt><dd>${esc(e.cost || 'Not stated')}</dd>${e.note ? `<dt>Notes</dt><dd>${esc(e.note)}</dd>` : ''}</dl>
 <p><a class="sp-btn" href="${esc(e.url)}" rel="noopener">Official event page</a></p>
 <p><small>Source: <a href="${esc(e.source[2])}" rel="noopener">${esc(e.source[0])}</a>, ${esc(e.source[1])}. Checked ${esc(e.checked || '')}. Always confirm details with the organiser.</small></p>
-<p class="sp-note">More events: <a href="/events/">all upcoming events</a> · <a href="/topics/${e.theme}/">${esc(T[e.theme] || '')}</a></p>
+${(() => { const same = evUpcoming.filter(x => x.id !== e.id && x.start && x.country === e.country && !isOnline(e)); const rel = (same.length >= 2 ? same : evUpcoming.filter(x => x.id !== e.id && x.start && x.region === e.region)).slice(0, 5); return rel.length ? `<h2>More events ${same.length >= 2 ? 'in ' + esc(e.country) : 'nearby in ' + esc(e.region)}</h2><ul class="sp-list">${rel.map(evLine).join('')}</ul>` : ''; })()}
+<p class="sp-note">More events: ${evHubsLive.filter(h => h.test(e)).map(h => `<a href="/events/${h.slug}/">${esc(h.h1)}</a>`).join(' · ')}${evHubsLive.some(h => h.test(e)) ? ' · ' : ''}<a href="/events/">all upcoming events</a> · <a href="/topics/${e.theme}/">${esc(T[e.theme] || '')}</a></p>
 </article>`;
   const ld = e.start ? [{
     '@context': 'https://schema.org', '@type': 'Event', name: e.title, description: clip(desc, 300),
@@ -374,12 +394,27 @@ write('events/index.html', page({
   crumbs: [['Events', '/events/']], app: '/#events',
   jsonld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Upcoming events', itemListElement: evUpcoming.filter(e => e.start).map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + `/events/${e.id}/` })) }],
   body: `<h1>Events</h1><p class="sp-lead">Conferences, summits, forums, workshops, seminars, webinars and trainings on digital government, DPI, AI, cybersecurity, fintech and digital health, in person and online.</p>
+${evBrowse}
 <h2>Upcoming</h2><ul class="sp-list">${evUpcoming.filter(e => e.start).map(evLine).join('')}</ul>
 ${evUpcoming.some(e => !e.start) ? `<h2>Dates to be announced</h2><ul class="sp-list">${evUpcoming.filter(e => !e.start).map(evLine).join('')}</ul>` : ''}
 ${evPast.length ? `<h2>Recently held</h2><ul class="sp-list">${evPast.map(evLine).join('')}</ul>` : ''}
 ${subBox('events')}`
 }));
 sitemap.push(['/events/', todayIso]);
+for (const h of EV_HUBS) {
+  const yrs = yearsOf(h.items), live = h.items.length >= HUB_MIN;
+  write(`events/${h.slug}/index.html`, page({
+    url: `/events/${h.slug}/`, title: `${h.h1}${yrs && !h.h1.includes(yrs) ? ` (${yrs})` : ''}`, type: 'website', noindex: !live,
+    desc: clip(`${h.items.length} upcoming ${h.what}, soonest first, each checked against the organiser’s page. Updated ${D.UPDATED}.`, 160),
+    crumbs: [['Events', '/events/'], [h.h1, `/events/${h.slug}/`]], app: '/#events', modified: todayIso,
+    jsonld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: h.h1, itemListElement: h.items.map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + `/events/${e.id}/` })) }],
+    body: `<h1>${esc(h.h1)}</h1><p class="sp-lead">${h.items.length} upcoming ${esc(h.what)}, soonest first. Each listing is checked against the organiser’s own page; updated ${esc(D.UPDATED)}.</p>
+${h.items.length ? `<ul class="sp-list">${h.items.map(evLine).join('')}</ul>` : '<p>No upcoming events listed yet.</p>'}
+${evBrowse}
+${subBox('events-' + h.slug)}`
+  }));
+  if (live) sitemap.push([`/events/${h.slug}/`, todayIso]);
+}
 
 /* ---------- grants, fellowships and jobs ---------- */
 const FU = (window.DV_FUNDING || []).slice().sort((a, b) => a.close.localeCompare(b.close));
@@ -394,6 +429,17 @@ function countriesIn(txt) { // longest names first, so "Papua New Guinea" is not
   return found;
 }
 const fuLine = f => `<li><a href="/funding/${f.id}/">${esc(f.title)}</a><br><small>${esc(f.kind)} · ${esc(f.funder)} · closes ${esc(f.closeText)}</small></li>`;
+const FU_HUBS = [
+  ['remote', 'Remote and home-based jobs and consultancies in digital government, DPI and AI', 'remote or home-based roles, consultancies and opportunities', f => /home-based|remote/i.test(f.where || '')],
+  ['consultancies', 'Consultancies in digital government, DPI, AI and data', 'consultancies with UN agencies, development banks, governments and NGOs', f => f.kind === 'Consultancy'],
+  ['jobs', 'Jobs and internships in digital government, DPI, AI and data', 'jobs and internships', f => f.kind === 'Job' || f.kind === 'Internship'],
+  ['fellowships', 'Fellowships and training in digital government, AI and technology policy', 'fellowships and training programmes', f => f.kind === 'Fellowship' || f.kind === 'Training'],
+  ['grants', 'Grants, awards and calls for proposals for digital government, DPI and AI', 'grants, awards, accelerators and calls for proposals', f => ['Grant', 'Call for proposals', 'Award or prize', 'Incubator or accelerator'].includes(f.kind)],
+  ['calls-for-papers', 'Calls for papers and speakers on digital government, DPI and AI', 'calls for papers, abstracts and speakers', f => f.kind === 'Call for papers or speakers'],
+  ['south-asia', 'Jobs, grants and fellowships in South Asia: digital government, DPI and AI', 'opportunities in Bangladesh, India, Nepal, Sri Lanka, Pakistan, Bhutan and the Maldives', f => SOUTH_ASIA.some(c => (f.where || '').includes(c))]
+].map(([slug, h1, what, test]) => ({ slug, h1, what, test, items: fuOpen.filter(test) }));
+const fuHubsLive = FU_HUBS.filter(h => h.items.length >= HUB_MIN);
+const fuBrowse = `<p class="sp-note"><b>Browse:</b> <a href="/funding/closing-soon/">Closing soon</a> · ${fuHubsLive.map(h => `<a href="/funding/${h.slug}/">${esc({ remote: 'Remote', consultancies: 'Consultancies', jobs: 'Jobs and internships', fellowships: 'Fellowships', grants: 'Grants and calls', 'calls-for-papers': 'Calls for papers', 'south-asia': 'South Asia' }[h.slug])}</a>`).join(' · ')} · <a href="/funding/">all open opportunities</a></p>`;
 for (const f of FU) {
   const open = Date.parse(f.close) > BUILD_NOW;
   const closeDay = f.close.slice(0, 10);
@@ -408,6 +454,7 @@ for (const f of FU) {
 <p><a class="sp-btn" href="${esc(f.url)}" rel="noopener">Apply on the official page</a></p>
 <p><small>Checked ${esc(f.checked || '')}. GovTec lists opportunities free of charge and never asks for fees; apply only through the organisation’s own page.</small></p>
 <p class="sp-note">More: <a href="/funding/">all open grants, fellowships and jobs</a> · <a href="/topics/${f.theme}/">${esc(T[f.theme] || '')}</a></p>
+${open ? (() => { const rel = fuOpen.filter(x => x.id !== f.id && x.kind === f.kind).slice(0, 5); const hubs = fuHubsLive.filter(h => h.test(f)); return `${rel.length ? `<h2>Similar opportunities</h2><ul class="sp-list">${rel.map(fuLine).join('')}</ul>` : ''}${hubs.length ? `<p class="sp-note">See also: ${hubs.map(h => `<a href="/funding/${h.slug}/">${esc(h.h1)}</a>`).join(' · ')}</p>` : ''}`; })() : ''}
 ${open ? subBox('funding-item') : ''}
 </article>`;
   let ld = [];
@@ -453,6 +500,20 @@ ${subBox('closing-soon')}
 <p class="sp-note">More: <a href="/funding/">all open grants, fellowships and jobs</a> · <a href="/events/">events</a></p>`
 }));
 sitemap.push(['/funding/closing-soon/', todayIso]);
+for (const h of FU_HUBS) {
+  const live = h.items.length >= HUB_MIN;
+  write(`funding/${h.slug}/index.html`, page({
+    url: `/funding/${h.slug}/`, title: h.h1, type: 'website', noindex: !live,
+    desc: clip(`${h.items.length} open ${h.what} in digital government, DPI, AI, data, cybersecurity, fintech and digital health, soonest deadline first. Free; links to official pages.`, 160),
+    crumbs: [['Grants & jobs', '/funding/'], [h.h1, `/funding/${h.slug}/`]], app: '/#funding', modified: todayIso,
+    jsonld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: h.h1, itemListElement: h.items.map((f, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + `/funding/${f.id}/` })) }],
+    body: `<h1>${esc(h.h1)}</h1><p class="sp-lead">${h.items.length} open ${esc(h.what)}, soonest deadline first. Each is checked on the organisation’s own page; GovTec never charges and never lists anything that asks applicants for fees. Updated ${esc(D.UPDATED)}.</p>
+${h.items.length ? `<ul class="sp-list">${h.items.map(fuSoonLine).join('')}</ul>` : '<p>Nothing open right now.</p>'}
+${fuBrowse}
+${subBox('funding-' + h.slug)}`
+  }));
+  if (live) sitemap.push([`/funding/${h.slug}/`, todayIso]);
+}
 write('funding/index.html', page({
   url: '/funding/', title: 'Grants, fellowships, jobs and consultancies in digital government, DPI, AI and fintech', type: 'website',
   desc: `${fuOpen.length} open opportunities: grants, fellowships, scholarships, awards, accelerators, calls for proposals and papers, trainings, jobs, consultancies and internships in digital government, digital public infrastructure, AI, data, cybersecurity, fintech and digital health. Free to use; every item links to the organisation’s own page.`,
@@ -460,6 +521,7 @@ write('funding/index.html', page({
   jsonld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Open opportunities', itemListElement: fuOpen.map((f, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + `/funding/${f.id}/` })) }],
   body: `<h1>Grants, fellowships and jobs</h1><p class="sp-lead">Open opportunities for people and organisations working on digital government, DPI, AI, data, cybersecurity, fintech and digital health, soonest deadline first. GovTec never charges and never lists anything that asks applicants for fees.</p>
 ${fuSoon.length ? `<h2>Closing in the next 14 days</h2><ul class="sp-list">${fuSoon.map(fuSoonLine).join('')}</ul><p class="sp-note"><a href="/funding/closing-soon/">Everything closing in the next 30 days</a></p>` : ''}
+${fuBrowse}
 ${fuNew.length ? `<h2>Added this week</h2><ul class="sp-list">${fuNew.map(fuLine).join('')}</ul>` : ''}
 ${Object.entries(byKind).map(([k, list]) => `<h2>${esc(k)}</h2><ul class="sp-list">${list.map(fuLine).join('')}</ul>`).join('\n')}
 ${subBox('funding')}`
@@ -630,8 +692,8 @@ Updated ${D.UPDATED}. ${newsList.length} news items, ${AN.length} in-depth analy
 - [Countries](${SITE}/countries/): digital government profiles and UN E-Government Development Index 2024 rankings for all 193 UN member states
 - [Regions](${SITE}/regions/): ${REGIONS.map(r => `[${r}](${SITE}/regions/${slug(r)}/)`).join(', ')}
 - [Policy & Law Tracker](${SITE}/policy-tracker/): AI, data protection, cybersecurity and DPI laws worldwide
-- [Events](${SITE}/events/): conferences, workshops and webinars on digital government
-- [Grants, fellowships and jobs](${SITE}/funding/): open opportunities, soonest deadline first; [closing in the next 30 days](${SITE}/funding/closing-soon/)
+- [Events](${SITE}/events/): conferences, workshops and webinars on digital government; by place and year: ${evHubsLive.map(h => `[${h.slug.replace(/-/g, ' ')}](${SITE}/events/${h.slug}/)`).join(', ')}
+- [Grants, fellowships and jobs](${SITE}/funding/): open opportunities, soonest deadline first; [closing in the next 30 days](${SITE}/funding/closing-soon/); by type: ${fuHubsLive.map(h => `[${h.slug.replace(/-/g, ' ')}](${SITE}/funding/${h.slug}/)`).join(', ')}
 - [Glossary](${SITE}/glossary/)
 - Topics: ${D.THEMES.map(t => `[${t.label}](${SITE}/topics/${t.id}/)`).join(', ')}
 - Sectors: ${D.SECTORS.map(x => `[${x}](${SITE}/sectors/${slug(x)}/)`).join(', ')}
