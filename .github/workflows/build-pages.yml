@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths: ['data.js', 'analysis.js', 'focus.js', 'events.js', 'images.js', 'i18n.js', 'app.js', 'lang.js', 'update-check.js', 'theme.css', 'pages.css', 'index.html', '404.html', 'tools/build-seo.mjs']
   workflow_dispatch:
+  schedule:
+    - cron: '17 0 * * *'  # daily 06:17 Dhaka, so deadline lists (Closing soon) stay current
 
 permissions:
   contents: write

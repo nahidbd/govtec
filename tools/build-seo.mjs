@@ -412,12 +412,30 @@ for (const f of FU) {
 }
 const byKind = {};
 for (const f of fuOpen) (byKind[f.kind] = byKind[f.kind] || []).push(f);
+const DAY = 86400e3;
+const daysLeft = f => Math.max(0, Math.ceil((Date.parse(f.close) - BUILD_NOW) / DAY));
+const fuSoon = fuOpen.filter(f => Date.parse(f.close) - BUILD_NOW <= 14 * DAY);
+const fuMonth = fuOpen.filter(f => Date.parse(f.close) - BUILD_NOW <= 30 * DAY);
+const fuNew = fuOpen.filter(f => /^\d{4}-\d{2}-\d{2}$/.test(f.checked || '') && BUILD_NOW - Date.parse(f.checked) <= 7 * DAY).sort((a, b) => b.checked.localeCompare(a.checked));
+const fuSoonLine = f => `<li><a href="/funding/${f.id}/">${esc(f.title)}</a><br><small>${esc(f.kind)} · ${esc(f.funder)} · closes ${esc(f.closeText)} (${daysLeft(f) <= 1 ? 'last day' : daysLeft(f) + ' days left'})</small></li>`;
+write('funding/closing-soon/index.html', page({
+  url: '/funding/closing-soon/', title: 'Grants, fellowships and jobs closing soon in digital government, DPI and AI', type: 'website',
+  desc: `${fuMonth.length} grants, fellowships, calls and jobs in digital government, DPI, AI, data, cybersecurity, fintech and digital health that close in the next 30 days, soonest deadline first. Free; every item links to the organisation’s own page.`,
+  crumbs: [['Grants & jobs', '/funding/'], ['Closing soon', '/funding/closing-soon/']], app: '/#funding',
+  jsonld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Opportunities closing in the next 30 days', itemListElement: fuMonth.map((f, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + `/funding/${f.id}/` })) }],
+  body: `<h1>Closing soon: grants, fellowships and jobs</h1><p class="sp-lead">Opportunities in digital government, DPI, AI, data, cybersecurity, fintech and digital health that close in the next 30 days, soonest deadline first. Updated ${esc(D.UPDATED)}.</p>
+${fuMonth.length ? `<ul class="sp-list">${fuMonth.map(fuSoonLine).join('')}</ul>` : '<p>Nothing closes in the next 30 days.</p>'}
+<p class="sp-note">More: <a href="/funding/">all open grants, fellowships and jobs</a> · <a href="/events/">events</a></p>`
+}));
+sitemap.push(['/funding/closing-soon/', todayIso]);
 write('funding/index.html', page({
   url: '/funding/', title: 'Grants, fellowships, jobs and consultancies in digital government, DPI, AI and fintech', type: 'website',
   desc: `${fuOpen.length} open opportunities: grants, fellowships, scholarships, awards, accelerators, calls for proposals and papers, trainings, jobs, consultancies and internships in digital government, digital public infrastructure, AI, data, cybersecurity, fintech and digital health. Free to use; every item links to the organisation’s own page.`,
   crumbs: [['Grants & jobs', '/funding/']], app: '/#funding',
   jsonld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Open opportunities', itemListElement: fuOpen.map((f, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + `/funding/${f.id}/` })) }],
   body: `<h1>Grants, fellowships and jobs</h1><p class="sp-lead">Open opportunities for people and organisations working on digital government, DPI, AI, data, cybersecurity, fintech and digital health, soonest deadline first. GovTec never charges and never lists anything that asks applicants for fees.</p>
+${fuSoon.length ? `<h2>Closing in the next 14 days</h2><ul class="sp-list">${fuSoon.map(fuSoonLine).join('')}</ul><p class="sp-note"><a href="/funding/closing-soon/">Everything closing in the next 30 days</a></p>` : ''}
+${fuNew.length ? `<h2>Added this week</h2><ul class="sp-list">${fuNew.map(fuLine).join('')}</ul>` : ''}
 ${Object.entries(byKind).map(([k, list]) => `<h2>${esc(k)}</h2><ul class="sp-list">${list.map(fuLine).join('')}</ul>`).join('\n')}`
 }));
 sitemap.push(['/funding/', todayIso]);
@@ -589,7 +607,7 @@ Updated ${D.UPDATED}. ${newsList.length} news items, ${AN.length} in-depth analy
 - [Regions](${SITE}/regions/): ${REGIONS.map(r => `[${r}](${SITE}/regions/${slug(r)}/)`).join(', ')}
 - [Policy & Law Tracker](${SITE}/policy-tracker/): AI, data protection, cybersecurity and DPI laws worldwide
 - [Events](${SITE}/events/): conferences, workshops and webinars on digital government
-- [Grants, fellowships and jobs](${SITE}/funding/)
+- [Grants, fellowships and jobs](${SITE}/funding/): open opportunities, soonest deadline first; [closing in the next 30 days](${SITE}/funding/closing-soon/)
 - [Glossary](${SITE}/glossary/)
 - Topics: ${D.THEMES.map(t => `[${t.label}](${SITE}/topics/${t.id}/)`).join(', ')}
 - Sectors: ${D.SECTORS.map(x => `[${x}](${SITE}/sectors/${slug(x)}/)`).join(', ')}
