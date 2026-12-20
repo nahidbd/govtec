@@ -2,11 +2,27 @@
    Stores only what the visitor typed (email, chosen themes, region, frequency), the page it came from,
    the visitor's country (from Cloudflare, not the IP address) and the time. Never readable from the site:
    the list is exported by the editor from the digivern-stats database (table subscribers).
-   Accepts JSON (from the app) or an ordinary form post (from the plain static pages). */
+   Accepts JSON (from the app) or an ordinary form post (from the plain static pages).
+   When the Pages secret BREVO_API_KEY is set, each sign-up is also added to the Brevo list
+   "GovTec weekly email" (id 3, or BREVO_LIST_ID), which sends the welcome and weekly emails.
+   A Brevo failure never loses a sign-up: D1 stays the master copy. */
 const EMAIL = /^[^\s@<>"',;]{1,64}@[a-z0-9.-]{1,190}\.[a-z]{2,24}$/i;
 const clean = (v, n) => String(v || '').replace(/[\u0000-\u001f<>]/g, '').slice(0, n);
 
-export async function onRequestPost({ request, env }) {
+async function toBrevo(env, email) {
+  if (!env.BREVO_API_KEY) return;
+  const listId = Number(env.BREVO_LIST_ID || 3);
+  try {
+    const r = await fetch('https://api.brevo.com/v3/contacts', {
+      method: 'POST',
+      headers: { 'api-key': env.BREVO_API_KEY, 'content-type': 'application/json', accept: 'application/json' },
+      body: JSON.stringify({ email, listIds: [listId], updateEnabled: true })
+    });
+    await env.DB.prepare('UPDATE subscribers SET brevo = ? WHERE email = ?').bind(r.ok ? Date.now() : -r.status, email).run();
+  } catch (e) { /* retried by the next sync */ }
+}
+
+export async function onRequestPost({ request, env, waitUntil }) {
   const isForm = !(request.headers.get('content-type') || '').includes('application/json');
   const back = (ok) => {
     if (!isForm) return Response.json({ ok }, { status: ok ? 200 : 400, headers: { 'cache-control': 'no-store' } });
@@ -26,6 +42,14 @@ export async function onRequestPost({ request, env }) {
        ON CONFLICT(email) DO UPDATE SET updated = excluded.updated, themes = COALESCE(excluded.themes, themes),
          region = COALESCE(excluded.region, region), freq = COALESCE(excluded.freq, freq), status = 'active'`
     ).bind(email, now, now, clean(b.themes, 400) || null, clean(b.region, 60) || null, clean(b.freq, 60) || null, clean(b.source, 120) || null, country).run();
+    // Also catch up older sign-ups not yet in Brevo (made before the key was set, or after a failed call).
+    const sync = async () => {
+      await toBrevo(env, email);
+      if (!env.BREVO_API_KEY) return;
+      const { results } = await env.DB.prepare("SELECT email FROM subscribers WHERE status = 'active' AND (brevo IS NULL OR brevo < 0) AND email != ? LIMIT 20").bind(email).all();
+      for (const r of results || []) await toBrevo(env, r.email);
+    };
+    if (waitUntil) waitUntil(sync()); else await sync();
     return back(true);
   } catch (e) {
     return back(false);
