@@ -1170,7 +1170,7 @@ document.addEventListener('click', e => {
   else if (a === 'save') toast('Saving opens with reader accounts after the pilot.');
   else if (a === 'plan') toast(v === 'Free' ? 'Everything in Free is open now.' : 'Noted. The waiting list opens after the pilot.');
   else if (a === 'copylink') {
-    try { navigator.clipboard.writeText(shareUrl()).then(()=>toast('Link copied'), ()=>toast('Copy is blocked here. Copy the address bar instead.')); } catch(err) { toast('Copy is blocked here. Copy the address bar instead.'); }
+    try { navigator.clipboard.writeText(shareUrl() + (/^https:\/\/govtec\.org\/[a-z-]+\/[a-z0-9-]*\/?$/.test(shareUrl()) ? '?utm_source=copied-link&utm_medium=share' : '')).then(()=>toast('Link copied'), ()=>toast('Copy is blocked here. Copy the address bar instead.')); } catch(err) { toast('Copy is blocked here. Copy the address bar instead.'); }
   }
 });
 document.addEventListener('change', e => {

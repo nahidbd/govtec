@@ -76,7 +76,8 @@ function page({ url, title, desc, image, type = 'article', jsonld = [], crumbs =
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: [[lang === 'en' ? 'Home' : 'GovTec', home], ...crumbs].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: SITE + u }))
   }, ...jsonld];
-  const share = encodeURIComponent(canon), st = encodeURIComponent(title);
+  // share links carry utm tags so Google Analytics shows which platform each visit came from (canonical URL stays clean)
+  const share = encodeURIComponent(canon), st = encodeURIComponent(title), su = p => encodeURIComponent(`${canon}?utm_source=${p}&utm_medium=share`);
   return `<!doctype html>
 <html lang="${lang}"${U && U.dir ? ` dir="${U.dir}"` : ''}>
 <head>
@@ -127,7 +128,7 @@ ${langBar}
 <p class="sp-crumb"><a href="${home}">${U ? 'GovTec' : 'Home'}</a>${crumbs.map(([n, u], i) => i === crumbs.length - 1 ? ` / <span>${esc(n)}</span>` : ` / <a href="${u}">${esc(n)}</a>`).join('')}</p>
 ${body}
 ${app ? `<p class="sp-app"><a class="sp-btn" href="${app}">Open in the interactive ${NAME} site</a></p>` : ''}
-<p class="sp-share"><b>Share:</b> <a href="https://www.linkedin.com/sharing/share-offsite/?url=${share}" rel="noopener" target="_blank">LinkedIn</a> · <a href="https://x.com/intent/post?url=${share}&amp;text=${st}" rel="noopener" target="_blank">X</a> · <a href="https://www.facebook.com/sharer/sharer.php?u=${share}" rel="noopener" target="_blank">Facebook</a> · <a href="https://wa.me/?text=${st}%20${share}" rel="noopener" target="_blank">WhatsApp</a> · <a href="mailto:?subject=${st}&amp;body=${share}">Email</a></p>
+<p class="sp-share"><b>Share:</b> <a href="https://www.linkedin.com/sharing/share-offsite/?url=${su('linkedin')}" rel="noopener" target="_blank">LinkedIn</a> · <a href="https://x.com/intent/post?url=${su('x')}&amp;text=${st}" rel="noopener" target="_blank">X</a> · <a href="https://www.facebook.com/sharer/sharer.php?u=${su('facebook')}" rel="noopener" target="_blank">Facebook</a> · <a href="https://wa.me/?text=${st}%20${su('whatsapp')}" rel="noopener" target="_blank">WhatsApp</a> · <a href="mailto:?subject=${st}&amp;body=${su('email')}">Email</a></p>
 </main>
 <footer class="sp-foot"><div class="sp-wrap">
 ${U ? `<p>${esc(U.about)} ${esc(U.free)}</p><p>${REGIONS.map(r => `<a href="/${lang}/regions/${slug(r)}/">${esc(U.R[r])}</a>`).join(' · ')}</p>` : `<p><b>${esc(FULL)}</b>: global intelligence on e-governance, digital public infrastructure, AI and cybersecurity, linked to its sources. A knowledge venture of <a href="https://synapseconsulting.services" rel="noopener">Synapse Consulting</a>. In beta: everything is free.</p>`}
