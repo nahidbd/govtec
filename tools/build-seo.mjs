@@ -206,9 +206,9 @@ for (const a of AN) {
   const body = `<article class="sp-article">
 <p class="sp-kicker">${esc(a.kicker || '')}</p>
 <h1>${esc(a.title)}</h1>
-<p class="sp-meta"><time datetime="${d}">${esc(a.date)}</time>${a.updated ? ` · Updated <time datetime="${u}">${esc(a.updated)}</time>` : ''}${a.readMins ? ` · ${a.readMins} min read` : ''} · ${a.sources.length} sources</p>
+<p class="sp-meta">Published <time datetime="${d}">${esc(a.date)}</time>${a.updated ? ` · Updated <time datetime="${u}">${esc(a.updated)}</time>` : ''}${a.readMins ? ` · ${a.readMins} min read` : ''} · ${a.sources.length} sources</p>
 <p class="sp-lead">${cite(a.standfirst, P)}</p>
-${(a.keynums || []).length ? `<h2>Key numbers</h2><ul class="sp-keynums">${a.keynums.map(k => `<li><b>${esc(k.v)}</b> ${cite(k.l, P)}${k.c ? `<sup><a href="#${P}${k.c}">${k.c}</a></sup>` : ''}</li>`).join('')}</ul>` : ''}
+${(a.keynums || []).length ? `<h2>Key facts</h2><ul class="sp-keynums">${a.keynums.map(k => `<li><b>${esc(k.v)}</b> ${cite(k.l, P)}${k.c ? `<sup><a href="#${P}${k.c}">${k.c}</a></sup>` : ''}</li>`).join('')}</ul>` : ''}
 ${(a.body || []).map(b => `<h2>${esc(b.h)}</h2>${(b.p || []).map(p => `<p>${cite(p, P)}</p>`).join('')}`).join('\n')}
 ${a.policy && a.policy.rows ? sec(a.policy.title || 'Policy and law', `<div class="sp-table"><table><thead><tr><th>Instrument</th><th>Year</th><th>What it does</th><th>Status</th></tr></thead><tbody>${a.policy.rows.map(r => `<tr>${r.map(c => `<td>${cite(c, P)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`) : ''}
 ${a.economics ? sec(a.economics.title || 'Money and value', (a.economics.p || []).map(p => `<p>${cite(p, P)}</p>`).join('')) : ''}
@@ -249,20 +249,37 @@ for (const id of profIds) {
   const news = newsList.filter(n => n.country === id).slice(0, 12);
   const title = `${c.name}: digital government, digital ID, payments and data protection`;
   const desc = `${c.name} digital public infrastructure profile: ${p.rows.map(r => r[0]).join(', ')}. Lead agency: ${p.agency}. UN EGDI: ${p.egdi}.`;
+  // Quotable summary and quick answers, built only from the reviewed profile rows
+  const byStatus = k => p.rows.filter(r => r[2] === k).map(r => r[0]);
+  const glance = [['Operational', byStatus('op')], ['Partly in place', byStatus('part')], ['Law or policy only', byStatus('law')], ['Still to verify', byStatus('ver')]].filter(x => x[1].length);
+  const firstSentence = t => { const m = String(t).match(/^.+?[.!?](?=\s+[A-Z(]|$)/); return (m ? m[0] : String(t)).trim(); };
+  const rowFor = re => p.rows.find(r => re.test(r[0]));
+  const qa = [
+    [`What is ${c.name}’s UN E-Government Development Index ranking?`, `UN EGDI: ${p.egdi}.`],
+    [`Who leads digital government in ${c.name}?`, p.agency],
+    ...[[/^digital id/i, 'Does {c} have a national digital ID?'], [/^digital payments|^mobile money/i, 'Does {c} have digital or instant payments?'], [/^data protection/i, 'Does {c} have a data protection law?'], [/^cybersecurity/i, 'How does {c} handle cybersecurity?'], [/^ai governance/i, 'Does {c} have an AI policy or law?'], [/^data exchange/i, 'Does {c} have a government data exchange?']]
+      .map(([re, q]) => { const r = rowFor(re); return r ? [q.replace('{c}', c.name), `${STATUS[r[2]] || r[2]}. ${firstSentence(r[1])}`] : null; }).filter(Boolean)
+  ];
   const body = `<article class="sp-article">
 <p class="sp-kicker">Country profile · <a href="/regions/${slug(c.region)}/">${esc(c.region)}</a></p>
 <h1>${esc(c.name)}: digital government profile</h1>
-<p class="sp-meta">Reviewed <time datetime="${esc(p.reviewed)}">${esc(p.reviewed)}</time> · UN E-Government Development Index: ${esc(p.egdi)}</p>
+<p class="sp-meta">Last reviewed <time datetime="${esc(p.reviewed)}">${esc(p.reviewed)}</time> · UN E-Government Development Index: ${esc(p.egdi)}</p>
+<h2>Key facts</h2>
+<ul class="sp-keynums">${glance.map(([k, list]) => `<li><b>${esc(k)}:</b> ${esc(list.join(', '))}</li>`).join('')}<li><b>UN EGDI:</b> ${esc(p.egdi)}</li><li><b>Last reviewed:</b> ${esc(p.reviewed)}</li></ul>
 <dl class="sp-dl"><dt>Lead agency</dt><dd>${esc(p.agency)}</dd><dt>Strategy</dt><dd>${esc(p.strategy)}</dd></dl>
 <h2>Building blocks</h2>
 <div class="sp-table"><table><thead><tr><th>Area</th><th>What exists</th><th>Status</th></tr></thead><tbody>${p.rows.map(r => `<tr><th scope="row">${esc(r[0])}</th><td>${esc(r[1])}</td><td>${esc(STATUS[r[2]] || r[2])}</td></tr>`).join('')}</tbody></table></div>
+<h2>Quick answers</h2>
+${qa.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('\n')}
+<p class="sp-note">Answers come from the building-blocks table above, last reviewed ${esc(p.reviewed)}; see the sources below.</p>
 ${news.length ? `<h2>Latest news on ${esc(c.name)}</h2><ul class="sp-list">${news.map(newsCard).join('')}</ul>` : ''}
 <h2>Sources and reference sites</h2>
 <ol class="sp-sources">${p.sources.map(s => `<li><a href="${esc(s[1])}" rel="noopener">${esc(s[0])}</a></li>`).join('')}</ol>
 </article>`;
   write(`countries/${id}/index.html`, page({
     url: `/countries/${id}/`, title, desc, crumbs: [['Countries', '/countries/'], [c.name, `/countries/${id}/`]], app: `/#country-${id}`,
-    jsonld: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: title, description: clip(desc, 300), dateModified: p.reviewed, about: { '@type': 'Country', name: c.name }, publisher: ORG }],
+    jsonld: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: title, description: clip(desc, 300), dateModified: p.reviewed, about: { '@type': 'Country', name: c.name }, publisher: ORG },
+      { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: qa.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }],
     body
   }));
   sitemap.push([`/countries/${id}/`, p.reviewed]);
