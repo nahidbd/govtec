@@ -62,13 +62,14 @@ function cite(s, prefix) {
   return esc(s).replace(/\[(\d+)\]/g, (m, n) => `<sup><a href="#${prefix}${n}">${n}</a></sup>`);
 }
 
-function page({ url, title, desc, image, type = 'article', jsonld = [], crumbs = [], body, app, published, modified, noindex, lang = 'en', alts, seoTitle }) {
+function page({ url, title, desc, image, type = 'article', jsonld = [], crumbs = [], body, app, published, modified, noindex, lang = 'en', alts, seoTitle, altsInHead = true }) {
   const canon = SITE + url;
   const U = lang === 'en' ? null : I18N.UI[lang];
   const home = lang === 'en' ? '/' : `/${lang}/`;
   // hreflang: this page and its translations; x-default is the English page
   const altMap = alts && Object.keys(alts).length > 1 ? alts : { [lang]: url };
-  const hreflang = Object.entries(altMap).map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${SITE}${u}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${SITE}${altMap.en || url}">`;
+  const headMap = altsInHead ? altMap : { [lang]: url };
+  const hreflang = Object.entries(headMap).map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${SITE}${u}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${SITE}${headMap.en || url}">`;
   const langBar = `<p class="sp-langs" aria-label="Language">${['en', ...LANGS].map(l => { const u = altMap[l] || (l === 'en' ? '/' : `/${l}/`); return l === lang ? `<b lang="${l}">${esc(LANGNAME[l])}</b>` : `<a href="${u}" hreflang="${l}" lang="${l}">${esc(LANGNAME[l])}</a>`; }).join(' · ')}</p>`;
   const img = image || abs('img/og-govtec.jpg');
   const ld = [{
@@ -175,7 +176,7 @@ ${related.length ? `<h2>Related</h2><ul class="sp-list">${related.map(newsCard).
   const tr = I18N.NEWS[n.id] || {};
   const nAlts = { en: `/news/${n.id}/`, ...Object.fromEntries(LANGS.filter(l => tr[l]).map(l => [l, `/${l}/news/${n.id}/`])) };
   write(`news/${n.id}/index.html`, page({
-    url: `/news/${n.id}/`, title: n.title, seoTitle: n.seoTitle, desc: n.seoDesc || n.summary, image: im ? abs(im.src) : null, alts: nAlts,
+    url: `/news/${n.id}/`, title: n.title, seoTitle: n.seoTitle, desc: n.seoDesc || n.summary, image: im ? abs(im.src) : null, alts: nAlts, altsInHead: false,
     crumbs: [['News', '/news/'], [n.title, `/news/${n.id}/`]], app: `/#story-${n.id}`, published: d, modified: d,
     jsonld: [{
       '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clip(n.title, 110), description: clip(n.seoDesc || n.summary, 300),
@@ -471,11 +472,10 @@ ${fus.length ? `<h2>Open opportunities in ${esc(c.name)}</h2><ul class="sp-list"
 <p class="sp-note">More: <a href="/regions/${slug(c.region)}/">${esc(c.region)}: digital government news and rankings</a> · <a href="/countries/">all 193 countries</a></p>
 </article>`;
   write(`countries/${id}/index.html`, page({
-    url: `/countries/${id}/`, title, desc, crumbs: [['Countries', '/countries/'], [c.name, `/countries/${id}/`]], app: `/#country-${id}`, modified: last,
+    url: `/countries/${id}/`, title, desc, crumbs: [['Countries', '/countries/'], [c.name, `/countries/${id}/`]], app: `/#country-${id}`, modified: last, noindex: true,
     jsonld: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: title, description: clip(desc, 300), ...(last ? { dateModified: last } : {}), about: { '@type': 'Country', name: c.name, identifier: c.iso2.toUpperCase() }, publisher: ORG, ...FREE }],
     body
   }));
-  sitemap.push([`/countries/${id}/`, last]);
 }
 write('countries/index.html', page({
   url: '/countries/', title: 'All 193 countries: digital government profiles and UN e-government rankings', type: 'website',
@@ -552,7 +552,7 @@ ${related.length ? `<h2>${esc(U.latest)}</h2><ul class="sp-list">${related.map(c
     const tr = I18N.NEWS[n.id];
     const alts = { en: `/news/${n.id}/`, ...Object.fromEntries(LANGS.filter(x => tr[x]).map(x => [x, `/${x}/news/${n.id}/`])) };
     write(`${l}/news/${n.id}/index.html`, page({
-      lang: l, url: `/${l}/news/${n.id}/`, title: t.t, desc: t.s, image: im ? abs(im.src) : null, alts, published: d, modified: d,
+      lang: l, url: `/${l}/news/${n.id}/`, title: t.t, desc: t.s, image: im ? abs(im.src) : null, alts, published: d, modified: d, noindex: true, altsInHead: false,
       crumbs: [[U.news, `/${l}/`], [t.t, `/${l}/news/${n.id}/`]],
       jsonld: [{
         '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clip(t.t, 110), description: clip(t.s, 300), inLanguage: l,
@@ -562,7 +562,6 @@ ${related.length ? `<h2>${esc(U.latest)}</h2><ul class="sp-list">${related.map(c
       }],
       body
     }));
-    sitemap.push([`/${l}/news/${n.id}/`, d, im ? [{ loc: abs(im.src), title: im.alt }] : []]);
   }
   for (const r of REGIONS) {
     const rn = U.R[r] || r, news = trNews.filter(n => n.region === r), ctr = byRegion[r] || [];
@@ -706,7 +705,6 @@ const recent = [
   ...newsList.map(n => ({ u: `/news/${n.id}/`, d: isoDate(n.date), t: n.title })),
   ...AN.map(a => ({ u: `/analysis/${a.id}/`, d: isoDate(a.date), t: a.title }))
 ].filter(x => x.d && x.d >= recentCut);
-for (const n of newsList) { const d = isoDate(n.date); if (!d || d < recentCut) continue; for (const l of LANGS) { const t = (I18N.NEWS[n.id] || {})[l]; if (t) recent.push({ u: `/${l}/news/${n.id}/`, d, t: t.t, l }); } }
 out.set('news-sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 ${recent.map(x => `<url><loc>${SITE}${x.u}</loc><news:news><news:publication><news:name>${NAME}</news:name><news:language>${x.l || 'en'}</news:language></news:publication><news:publication_date>${x.d}</news:publication_date><news:title>${esc(x.t)}</news:title></news:news></url>`).join('\n')}
