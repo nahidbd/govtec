@@ -198,6 +198,9 @@ write('news/index.html', page({
 }));
 sitemap.push(['/news/', isoDate(D.UPDATED)]);
 
+/* Email sign-up box for plain pages: posts to functions/api/subscribe.js (works without JavaScript). */
+const subBox = src => `<form class="sp-sub" action="/api/subscribe" method="post"><h2>Get new grants, jobs and events by email</h2><p>A free weekly email of new opportunities and events in digital government, DPI and AI. We use your email only for this; every email has a one-click unsubscribe.</p><p class="sp-sub-row"><label class="sp-sr" for="sub-${src}">Email address</label><input id="sub-${src}" type="email" name="email" required autocomplete="email" placeholder="you@organisation.org"><input type="hidden" name="source" value="page:${src}"><span class="sp-hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></span><button class="sp-btn" type="submit">Subscribe free</button></p></form>`;
+
 /* ---------- analysis ---------- */
 for (const a of AN) {
   const d = isoDate(a.date), u = a.updated ? isoDate(a.updated) : d;
@@ -372,7 +375,8 @@ write('events/index.html', page({
   body: `<h1>Events</h1><p class="sp-lead">Conferences, summits, forums, workshops, seminars, webinars and trainings on digital government, DPI, AI, cybersecurity, fintech and digital health, in person and online.</p>
 <h2>Upcoming</h2><ul class="sp-list">${evUpcoming.filter(e => e.start).map(evLine).join('')}</ul>
 ${evUpcoming.some(e => !e.start) ? `<h2>Dates to be announced</h2><ul class="sp-list">${evUpcoming.filter(e => !e.start).map(evLine).join('')}</ul>` : ''}
-${evPast.length ? `<h2>Recently held</h2><ul class="sp-list">${evPast.map(evLine).join('')}</ul>` : ''}`
+${evPast.length ? `<h2>Recently held</h2><ul class="sp-list">${evPast.map(evLine).join('')}</ul>` : ''}
+${subBox('events')}`
 }));
 sitemap.push(['/events/', todayIso]);
 
@@ -403,6 +407,7 @@ for (const f of FU) {
 <p><a class="sp-btn" href="${esc(f.url)}" rel="noopener">Apply on the official page</a></p>
 <p><small>Checked ${esc(f.checked || '')}. GovTec lists opportunities free of charge and never asks for fees; apply only through the organisation’s own page.</small></p>
 <p class="sp-note">More: <a href="/funding/">all open grants, fellowships and jobs</a> · <a href="/topics/${f.theme}/">${esc(T[f.theme] || '')}</a></p>
+${open ? subBox('funding-item') : ''}
 </article>`;
   let ld = [];
   const ctry = countriesIn(f.where), remote = /home-based|remote/i.test(f.where || '');
@@ -443,6 +448,7 @@ write('funding/closing-soon/index.html', page({
   jsonld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Opportunities closing in the next 30 days', itemListElement: fuMonth.map((f, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + `/funding/${f.id}/` })) }],
   body: `<h1>Closing soon: grants, fellowships and jobs</h1><p class="sp-lead">Opportunities in digital government, DPI, AI, data, cybersecurity, fintech and digital health that close in the next 30 days, soonest deadline first. Updated ${esc(D.UPDATED)}.</p>
 ${fuMonth.length ? `<ul class="sp-list">${fuMonth.map(fuSoonLine).join('')}</ul>` : '<p>Nothing closes in the next 30 days.</p>'}
+${subBox('closing-soon')}
 <p class="sp-note">More: <a href="/funding/">all open grants, fellowships and jobs</a> · <a href="/events/">events</a></p>`
 }));
 sitemap.push(['/funding/closing-soon/', todayIso]);
@@ -454,7 +460,8 @@ write('funding/index.html', page({
   body: `<h1>Grants, fellowships and jobs</h1><p class="sp-lead">Open opportunities for people and organisations working on digital government, DPI, AI, data, cybersecurity, fintech and digital health, soonest deadline first. GovTec never charges and never lists anything that asks applicants for fees.</p>
 ${fuSoon.length ? `<h2>Closing in the next 14 days</h2><ul class="sp-list">${fuSoon.map(fuSoonLine).join('')}</ul><p class="sp-note"><a href="/funding/closing-soon/">Everything closing in the next 30 days</a></p>` : ''}
 ${fuNew.length ? `<h2>Added this week</h2><ul class="sp-list">${fuNew.map(fuLine).join('')}</ul>` : ''}
-${Object.entries(byKind).map(([k, list]) => `<h2>${esc(k)}</h2><ul class="sp-list">${list.map(fuLine).join('')}</ul>`).join('\n')}`
+${Object.entries(byKind).map(([k, list]) => `<h2>${esc(k)}</h2><ul class="sp-list">${list.map(fuLine).join('')}</ul>`).join('\n')}
+${subBox('funding')}`
 }));
 sitemap.push(['/funding/', todayIso]);
 

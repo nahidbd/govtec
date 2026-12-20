@@ -30,7 +30,7 @@ function pagehead(crumb, title, lede, actions){
 function toast(msg){ const t=document.createElement('div'); t.className='toast'; t.setAttribute('role','status'); t.textContent=msg; document.body.appendChild(t); setTimeout(()=>t.remove(),2600); }
 function newsletterBlock(){
   return `<section class="band" id="subscribe-band"><div class="wrap"><div class="card" style="padding:32px;flex-direction:row;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
-  <div class="stack" style="gap:6px;flex:1 1 360px;min-width:0"><h2>The Weekly Global Brief</h2><p class="muted">The developments that mattered, every week, in a five-minute read. Free.</p></div>
+  <div class="stack" style="gap:6px;flex:1 1 360px;min-width:0"><h2>Grants, jobs and events, every week</h2><p class="muted">New grants, fellowships, jobs and events in digital government, DPI and AI, plus the week’s key developments. Free. We use your email only for this, and every email has a one-click unsubscribe.</p></div>
   <form class="row js-sub" style="flex:1 1 380px;min-width:0"><label class="sr" for="sub-email">Email address</label><input id="sub-email" type="email" required placeholder="you@organisation.org" style="flex:1 1 220px;width:auto"><button class="btn" type="submit">Subscribe</button></form>
   </div></div></section>`;
 }
@@ -558,12 +558,12 @@ V.premium = () => pagehead('Beta access','Everything is free during the beta','W
     <p class="muted">We will announce any change to access well in advance. Feedback during the beta shapes what comes next.</p>
     <div class="row"><a class="btn" href="#subscribe">Subscribe free</a><a class="btn btn-line" href="#reports">Read the analysis</a></div>
   </div></section>`;
-V.subscribe = () => pagehead('Subscribe','Subscribe to GovTec','Choose your themes and regions. We send the Weekly Global Brief and, if you like, daily alerts.') + `
+V.subscribe = () => pagehead('Subscribe','Subscribe to GovTec','A free weekly email: new grants, fellowships, jobs and events in digital government, DPI and AI, plus the week’s key developments. Choose your themes and region. We use your email only for this, and every email has a one-click unsubscribe.') + `
   <section class="band"><div class="wrap"><form class="card js-sub" style="padding:26px;gap:18px;max-width:760px">
     <div class="field"><label for="s-email">Email address</label><input id="s-email" type="email" required placeholder="you@organisation.org"></div>
     <div class="field"><span class="lab">Themes</span><div class="grid g2" style="gap:4px">${THEMES.map((t,i)=>`<label class="check"><input type="checkbox" id="s-t${i}" ${i<3?'checked':''}>${esc(t.label)}</label>`).join('')}</div></div>
     <div class="field"><label for="s-reg">Region</label><select id="s-reg"><option>All regions</option>${REGIONS.map(r=>`<option>${r}</option>`).join('')}</select></div>
-    <div class="field"><label for="s-freq">How often</label><select id="s-freq"><option>Weekly brief only</option><option>Weekly brief + daily alerts</option></select></div>
+    <div class="field"><label for="s-freq">What to include</label><select id="s-freq"><option>Grants, jobs, events and news</option><option>Grants and jobs only</option><option>Events only</option></select></div>
     <button class="btn" type="submit" style="align-self:flex-start">Subscribe</button>
   </form></div></section>`;
 
@@ -1197,7 +1197,16 @@ function netlifySend(f, btn, done, err, failMsg){
 document.addEventListener('submit', e => {
   const f = e.target; e.preventDefault();
   if (f.classList.contains('js-search')) { st.q = f.querySelector('input').value.trim(); if (location.hash === '#news') render(); else location.hash = 'news'; }
-  else if (f.classList.contains('js-sub')) { const em = f.querySelector('input[type=email]'); if (!em.value || !em.checkValidity()) { em.focus(); toast('Enter a valid email address'); return; } toast('Thanks. Email delivery starts with the first weekly brief.'); f.reset(); }
+  else if (f.classList.contains('js-sub')) {
+    const em = f.querySelector('input[type=email]'); if (!em.value || !em.checkValidity()) { em.focus(); toast('Enter a valid email address'); return; }
+    const themes = [...f.querySelectorAll('input[type=checkbox][id^="s-t"]')].filter(c => c.checked).map(c => c.parentElement.textContent.trim()).join('; ');
+    const reg = f.querySelector('#s-reg'), freq = f.querySelector('#s-freq'), btn = f.querySelector('button[type=submit]');
+    if (btn) btn.disabled = true;
+    fetch('/api/subscribe', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: em.value, themes, region: reg ? reg.value : '', freq: freq ? freq.value : '', source: 'app:' + (location.hash || '#home').slice(1, 60) }) })
+      .then(r => r.ok ? r.json() : { ok: false }).then(d => { if (d.ok) { toast('Thank you: you are on the list for the weekly email.'); f.reset(); } else toast('That address did not work. Please check it and try again.'); })
+      .catch(() => toast('We could not reach the server. Please try again, or email hello@synapseconsulting.services.'))
+      .finally(() => { if (btn) btn.disabled = false; });
+  }
   else if (f.classList.contains('js-ask')) { const v = $('#askin').value.trim(); if (!v) { $('#askin').focus(); return; } st.askFree = v; render(); }
   else if (f.classList.contains('js-consult')) {
     const ok = ['c-name','c-org','c-brief'].every(id => $('#'+id).value.trim()) && $('#c-email').value && $('#c-email').checkValidity();

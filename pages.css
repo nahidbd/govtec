@@ -51,3 +51,13 @@
 .sp-cols li{break-inside:avoid;padding:3px 0}
 [dir="rtl"] .sp-article,[dir="rtl"] .sp-main{text-align:right}
 [dir="rtl"] .sp-sources,[dir="rtl"] .sp-list{padding-right:1.2em;padding-left:0}
+
+/* email sign-up box (plain pages) */
+.sp-sub{margin:32px 0 8px;padding:20px 22px;border:1px solid var(--line,#D6DEE8);border-radius:10px;background:var(--sunken,#EEF3F8)}
+.sp-sub h2{margin:0 0 6px;font-size:1.2rem}
+.sp-sub p{margin:6px 0}
+.sp-sub-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.sp-sub input[type=email]{flex:1 1 240px;min-width:0;padding:10px 12px;border:1px solid var(--line,#B9C5D3);border-radius:6px;font:inherit}
+.sp-sub .sp-btn{border:0;cursor:pointer}
+.sp-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sp-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
