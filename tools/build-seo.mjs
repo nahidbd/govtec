@@ -829,6 +829,47 @@ out.set('index.html', index);
 out.set('404.html', stamp(fs.readFileSync(path.join(ROOT, '404.html'), 'utf8')));
 out.set('version.json', JSON.stringify({ v: SITE_VERSION }) + '\n');
 
+/* ---------- weekly email (email/weekly/index.html) ----------
+   An email-ready digest of the last 7 days, rebuilt every day: newest analysis, new funding, deadlines in the
+   next 14 days, new events and top news. Inline styles and tables only, so it survives email clients.
+   The editor (or the Saturday update) pastes it into a Brevo campaign for the list "GovTec weekly email".
+   noindex and not in the sitemap: it is a working file, not a page for readers. */
+{
+  const week = todayIso, utm = c => `utm_source=brevo&utm_medium=email&utm_campaign=weekly-${week}${c ? '&utm_content=' + c : ''}`;
+  const L = (p, c) => `${SITE}${p}${p.includes('?') ? '&' : '?'}${utm(c)}`;
+  const A = (href, text) => `<a href="${href}" style="color:#0b5c4b;font-weight:bold;text-decoration:none;">${text}</a>`;
+  const small = t => `<br><span style="font-size:13px;color:#6b6b66;font-family:Arial,sans-serif;">${t}</span>`;
+  const sec = (h, items) => items.length ? `<tr><td style="padding:26px 32px 4px;font-size:19px;font-weight:bold;border-top:1px solid #e5e5e0;">${h}</td></tr>${items.map(i => `<tr><td style="padding:10px 32px 0;font-size:16px;line-height:23px;">${i}</td></tr>`).join('')}` : '';
+  const a = AN[0];
+  const newF = fuNew.slice(0, 12), newIds = new Set(newF.map(f => f.id));
+  const soonF = fuSoon.filter(f => !newIds.has(f.id)).slice(0, 8);
+  const newE = evUpcoming.filter(e => /^\d{4}-\d{2}-\d{2}$/.test(e.checked || '') && BUILD_NOW - Date.parse(e.checked) <= 7 * DAY).slice(0, 8);
+  const topN = newsList.slice(0, 4);
+  const fItem = f => A(L(`/funding/${f.id}/`, f.id), esc(f.title)) + small(`${esc(f.kind)} · ${esc(f.funder)} · ${esc(f.closeText)}`);
+  const subject = `GovTec weekly: ${newF.length ? newF.length + ' new grants and jobs' : 'grants and jobs closing soon'}${newE.length ? ', ' + newE.length + ' events' : ''}`;
+  const html = `<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>${esc(subject)}</title></head>
+<body style="margin:0;padding:0;background:#f4f4f0;">
+<div style="display:none;max-height:0;overflow:hidden;">${esc(clip(`${newF.length} new opportunities, ${fuSoon.length} closing in 14 days${a ? ', and this week’s analysis: ' + a.title : ''}`, 140))}</div>
+<table width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#f4f4f0"><tr><td align="center" style="padding:24px 12px;">
+<table width="600" cellspacing="0" cellpadding="0" border="0" bgcolor="#ffffff" style="max-width:600px;width:100%;font-family:Georgia,'Times New Roman',serif;color:#1d1d1b;">
+<tr><td style="padding:28px 32px 4px;font-size:28px;font-weight:bold;">Gov<i>Tec</i> <span style="font-size:15px;font-weight:normal;color:#6b6b66;font-family:Arial,sans-serif;">weekly · ${esc(D.UPDATED)}</span></td></tr>
+<tr><td style="padding:6px 32px 18px;font-size:16px;line-height:24px;">New grants, jobs, fellowships and events in digital government, DPI and AI, checked on each organisation’s own page. GovTec never lists anything that asks applicants for fees.</td></tr>
+${a ? sec('This week’s analysis', [A(L(`/analysis/${a.id}/`, 'analysis'), esc(a.title)) + `<br><span style="font-size:15px;line-height:22px;">${esc(clip(a.standfirst || '', 260))}</span>`]) : ''}
+${sec(`New this week (${newF.length})`, newF.map(fItem))}
+${sec('Closing in the next 14 days', soonF.map(fItem))}
+${sec('New events', newE.map(e => A(L(`/events/${e.id}/`, e.id), esc(e.title)) + small(`${esc(e.dateText || 'Dates to be announced')} · ${esc(e.city)}${e.country && e.country !== e.city ? ', ' + esc(e.country) : ''} · ${esc(e.format)}`)))}
+${sec('In the news', topN.map(n => A(L(`/news/${n.id}/`, n.id), esc(n.title))))}
+<tr><td style="padding:26px 32px 0;font-size:16px;line-height:24px;border-top:1px solid #e5e5e0;">More: ${A(L('/funding/closing-soon/', 'more'), 'everything closing soon')} · ${A(L('/funding/remote/', 'more'), 'remote roles')} · ${A(L('/events/', 'more'), 'all events')}</td></tr>
+<tr><td style="padding:16px 32px 0;font-size:16px;line-height:24px;">Know an opportunity we missed? Reply to this email.</td></tr>
+<tr><td style="padding:26px 32px 28px;font-size:12px;line-height:19px;color:#6b6b66;font-family:Arial,sans-serif;">You receive this because you signed up at <a href="${L('/', 'footer')}" style="color:#6b6b66;">govtec.org</a>. We use your email only for this weekly email. <a href="{{ unsubscribe }}" style="color:#6b6b66;">Unsubscribe</a>.</td></tr>
+</table></td></tr></table>
+</body></html>
+`;
+  write('email/weekly/index.html', html);
+  write('email/weekly/subject.txt', subject + '\n');
+}
+
 /* ---------- write, removing pages whose item no longer exists ---------- */
 for (const dir of ['news', 'analysis', 'countries', 'focus', 'events', 'funding', 'topics', 'sectors', 'regions', ...LANGS.flatMap(l => [`${l}/news`, `${l}/regions`])]) {
   const d = path.join(ROOT, dir);
