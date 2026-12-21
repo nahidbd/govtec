@@ -12,3 +12,8 @@
 /version.json
   ! Cache-Control
   Cache-Control: no-store, max-age=0
+
+# The weekly email digest is copied into Brevo campaigns from app.brevo.com.
+/email/*
+  Access-Control-Allow-Origin: https://app.brevo.com
+  X-Robots-Tag: noindex
