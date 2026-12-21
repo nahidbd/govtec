@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 20 Dec 2026. 334 news items, 9 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 69 upcoming events and 74 open grants, fellowships and jobs.
+Updated 21 Dec 2026. 339 news items, 9 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 72 upcoming events and 80 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -30,6 +30,11 @@ Updated 20 Dec 2026. 334 news items, 9 in-depth analyses, 51 full country profil
 - [A health card for 200 million people: what Bangladesh can learn from India, the UK and Singapore](https://govtec.org/analysis/a2/) (2 Nov 2026): Bangladesh has promised every citizen an e-health card by 2028, linked to a national health database, and has doubled its health budget. Other countries show that the card is the easy part. Linking records, getting…
 
 ## Latest news
+- [Kenya plans ‘Taifa One’, a single sign-on platform that joins up government systems for public servants](https://govtec.org/news/n335/) (18 Dec 2026)
+- [India’s Aadhaar app reaches 8.5 crore downloads, with more than 1 crore mobile number updates done on the phone](https://govtec.org/news/n336/) (16 Dec 2026)
+- [Ethiopia’s telebirr adds a Mastercard virtual card for online payments abroad and lets foreign visitors pay at local QR codes](https://govtec.org/news/n337/) (15–18 Dec 2026)
+- [Sri Lanka’s central bank and digital economy ministry discuss using LankaQR payment data to lend to small businesses](https://govtec.org/news/n338/) (17–18 Dec 2026)
+- [Bangladesh approves Tk 5,742 crore for three ‘NextGen’ education projects, including an AI-assisted learning system for primary schools](https://govtec.org/news/n339/) (15–16 Dec 2026)
 - [Alberta says about 350,000 people may be affected after hackers took real personal data from a government test system](https://govtec.org/news/n327/) (12–19 Dec 2026)
 - [US State Department takes some systems offline while it investigates a ‘potential security incident’](https://govtec.org/news/n328/) (17–18 Dec 2026)
 - [Germany clears a law that lets its intelligence agencies match faces against the internet, and use non-EU providers as a last resort](https://govtec.org/news/n329/) (18 Dec 2026)
@@ -50,8 +55,3 @@ Updated 20 Dec 2026. 334 news items, 9 in-depth analyses, 51 full country profil
 - [Nepal makes the national ID number compulsory for health insurance patients, with emergency care only after a first visit without it](https://govtec.org/news/n319/) (11–16 Dec 2026)
 - [Liberia signs up banks and fintechs for its national payment switch, with a full launch planned for January 2027](https://govtec.org/news/n315/) (16–17 Dec 2026)
 - [Papua New Guinea starts a two-month drive to enrol public servants in SevisPass, its digital ID](https://govtec.org/news/n316/) (10–17 Dec 2026)
-- [Hackers use the ‘NemesIIS’ Microsoft flaw to break into more than a dozen US federal agencies within hours of its disclosure](https://govtec.org/news/n318/) (8–16 Dec 2026)
-- [Bangladesh’s cyber team warns that the ‘Caspian Raven’ spying campaign is probing Microsoft 365 accounts at local organisations](https://govtec.org/news/n313/) (17 Dec 2026)
-- [Tamil Nadu will give tenant farmers their own digital farmer ID, without needing to own the land they work](https://govtec.org/news/n317/) (12 Dec 2026)
-- [South Korea opens ‘AI for All’, free AI assistants on domestic models that can book trains and obtain public certificates](https://govtec.org/news/n305/) (14–15 Dec 2026)
-- [Nigeria confirms a 2025 cyberattack on its immigration systems after a researcher shows access to millions of passport and visa records](https://govtec.org/news/n306/) (10–11 Dec 2026)
