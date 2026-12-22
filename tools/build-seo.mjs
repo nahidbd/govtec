@@ -56,6 +56,7 @@ const strip = s => String(s ?? '').replace(/\[(\d+)\]/g, '');
 const imgOf = id => { const v = IMG[id]; return v && v.status === 'done' && v.src ? v : null; };
 const abs = p => SITE + '/' + p.replace(/^\//, '');
 const slug = s => String(s).toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const inSec = (n, x) => n.sector === x || (n.sectors2 || []).includes(x);
 const BUILD_NOW = Date.now();
 
 function cite(s, prefix) {
@@ -172,7 +173,7 @@ ${im ? `<figure><img src="/${esc(im.src)}" width="${im.w}" height="${im.h}" alt=
 <ol class="sp-sources">${n.links.map(l => `<li><a href="${esc(l[2])}" rel="noopener">${esc(l[0])}</a>, ${esc(l[1])}</li>`).join('')}</ol>
 ${country && D.PROFILES[n.country] ? `<p>See also: <a href="/countries/${n.country}/">${esc(country.name)}: digital government profile</a></p>` : ''}
 ${related.length ? `<h2>Related</h2><ul class="sp-list">${related.map(newsCard).join('')}</ul>` : ''}
-<p class="sp-note">More on <a href="/topics/${n.theme}/">${esc(T[n.theme] || '')}</a> · <a href="/sectors/${slug(n.sector)}/">${esc(n.sector)}</a>${country ? ` · <a href="/countries/${n.country}/">${esc(country.name)}</a>` : ''}</p>
+<p class="sp-note">More on <a href="/topics/${n.theme}/">${esc(T[n.theme] || '')}</a> · <a href="/sectors/${slug(n.sector)}/">${esc(n.sector)}</a>${(n.sectors2 || []).map(x => ` · <a href="/sectors/${slug(x)}/">${esc(x)}</a>`).join('')}${country ? ` · <a href="/countries/${n.country}/">${esc(country.name)}</a>` : ''}</p>
 </article>`;
   const tr = I18N.NEWS[n.id] || {};
   const nAlts = { en: `/news/${n.id}/`, ...Object.fromEntries(LANGS.filter(l => tr[l]).map(l => [l, `/${l}/news/${n.id}/`])) };
@@ -183,7 +184,7 @@ ${related.length ? `<h2>Related</h2><ul class="sp-list">${related.map(newsCard).
       '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clip(n.title, 110), description: clip(n.seoDesc || n.summary, 300),
       ...(n.region && n.region !== 'Global' ? { spatialCoverage: { '@type': 'Place', name: n.region } } : {}),
       datePublished: d, dateModified: d, image: im ? [abs(im.src)] : [abs('img/og-govtec.jpg')],
-      articleSection: T[n.theme], keywords: [T[n.theme], n.sector, country && country.name].filter(Boolean).join(', '),
+      articleSection: T[n.theme], keywords: [T[n.theme], n.sector, ...(n.sectors2 || []), country && country.name].filter(Boolean).join(', '),
       author: ORG, publisher: ORG, mainEntityOfPage: SITE + `/news/${n.id}/`,
       isBasedOn: n.links.map(l => l[2]), ...FREE, ...(country ? { contentLocation: { '@type': 'Country', name: country.name } } : {})
     }],
@@ -727,7 +728,7 @@ ${fus.length ? `<h2>Open grants and jobs</h2><ul class="sp-list">${fus.map(fuLin
 }
 for (const sec of D.SECTORS) {
   const sl = slug(sec);
-  const news = newsList.filter(n => n.sector === sec), ans = AN.filter(a => a.sector === sec);
+  const news = newsList.filter(n => inSec(n, sec)), ans = AN.filter(a => a.sector === sec);
   const evs = evUpcoming.filter(e => e.sector === sec && e.start), fus = fuOpen.filter(f => f.sector === sec);
   const title = `${sec}: digitalisation news, analysis and opportunities`;
   write(`sectors/${sl}/index.html`, page({
@@ -746,7 +747,7 @@ ${fus.length ? `<h2>Open grants and jobs</h2><ul class="sp-list">${fus.map(fuLin
 /* sectors hub: current sectors and the full sector map */
 {
   const G = D.SECTOR_GROUPS || [], DESC = D.SECTOR_DESC || {};
-  const cnt = x => x.sector ? newsList.filter(n => n.sector === x.sector).length : x.theme ? newsList.filter(n => n.theme === x.theme).length : newsList.filter(n => n.sub === x.id).length;
+  const cnt = x => x.sector ? newsList.filter(n => inSec(n, x.sector)).length : x.theme ? newsList.filter(n => n.theme === x.theme).length : newsList.filter(n => n.sub === x.id).length;
   const subLi = x => `<li><b>${esc(x.name)}</b>${!x.sector && !x.theme ? ' <small>(new)</small>' : ''}: ${esc(x.desc)}${x.sector ? ` <a href="/sectors/${slug(x.sector)}/">${esc(x.sector)}</a>` : x.theme ? ` <a href="/topics/${x.theme}/">${esc(T[x.theme])}</a>` : ''}<br><small>${cnt(x)} news items</small></li>`;
   write('sectors/index.html', page({
     url: '/sectors/', title: 'Sectors: digitalisation news by sector, from fintech and health to agriculture and energy', type: 'website',
