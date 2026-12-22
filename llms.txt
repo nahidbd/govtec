@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 21 Dec 2026. 339 news items, 9 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 72 upcoming events and 80 open grants, fellowships and jobs.
+Updated 22 Dec 2026. 343 news items, 9 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 76 upcoming events and 88 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -11,7 +11,7 @@ Updated 21 Dec 2026. 339 news items, 9 in-depth analyses, 51 full country profil
 - [Regions](https://govtec.org/regions/): [Africa](https://govtec.org/regions/africa/), [Americas](https://govtec.org/regions/americas/), [Asia-Pacific](https://govtec.org/regions/asia-pacific/), [Europe](https://govtec.org/regions/europe/), [Middle East](https://govtec.org/regions/middle-east/), [Global](https://govtec.org/regions/global/)
 - [Policy & Law Tracker](https://govtec.org/policy-tracker/): AI, data protection, cybersecurity and DPI laws worldwide
 - [Events](https://govtec.org/events/): conferences, workshops and webinars on digital government; by place and year: [2027](https://govtec.org/events/2027/), [south asia](https://govtec.org/events/south-asia/), [bangladesh](https://govtec.org/events/bangladesh/), [india](https://govtec.org/events/india/), [asia pacific](https://govtec.org/events/asia-pacific/), [africa](https://govtec.org/events/africa/), [europe](https://govtec.org/events/europe/), [americas](https://govtec.org/events/americas/), [online](https://govtec.org/events/online/)
-- [Grants, fellowships and jobs](https://govtec.org/funding/): open opportunities, soonest deadline first; [closing in the next 30 days](https://govtec.org/funding/closing-soon/); by type: [remote](https://govtec.org/funding/remote/), [consultancies](https://govtec.org/funding/consultancies/), [jobs](https://govtec.org/funding/jobs/), [fellowships](https://govtec.org/funding/fellowships/), [grants](https://govtec.org/funding/grants/), [calls for papers](https://govtec.org/funding/calls-for-papers/)
+- [Grants, fellowships and jobs](https://govtec.org/funding/): open opportunities, soonest deadline first; [closing in the next 30 days](https://govtec.org/funding/closing-soon/); by type: [remote](https://govtec.org/funding/remote/), [consultancies](https://govtec.org/funding/consultancies/), [jobs](https://govtec.org/funding/jobs/), [fellowships](https://govtec.org/funding/fellowships/), [grants](https://govtec.org/funding/grants/), [calls for papers](https://govtec.org/funding/calls-for-papers/), [south asia](https://govtec.org/funding/south-asia/)
 - [Glossary](https://govtec.org/glossary/)
 - Topics: [E-governance & services](https://govtec.org/topics/egov/), [Digital Public Infrastructure](https://govtec.org/topics/dpi/), [Digital governance & policy](https://govtec.org/topics/pol/), [Artificial intelligence](https://govtec.org/topics/ai/), [Cybersecurity](https://govtec.org/topics/cyb/), [Sector digitalisation](https://govtec.org/topics/sec/), [Green digitalisation](https://govtec.org/topics/grn/), [Enabling areas](https://govtec.org/topics/enb/)
 - Sectors: [Government](https://govtec.org/sectors/government/), [Fintech & payments](https://govtec.org/sectors/fintech-and-payments/), [Health](https://govtec.org/sectors/health/), [Education](https://govtec.org/sectors/education/), [Agriculture](https://govtec.org/sectors/agriculture/), [Social protection](https://govtec.org/sectors/social-protection/), [Telecom](https://govtec.org/sectors/telecom/), [Trade & business](https://govtec.org/sectors/trade-and-business/), [Energy & climate](https://govtec.org/sectors/energy-and-climate/)
@@ -30,6 +30,10 @@ Updated 21 Dec 2026. 339 news items, 9 in-depth analyses, 51 full country profil
 - [A health card for 200 million people: what Bangladesh can learn from India, the UK and Singapore](https://govtec.org/analysis/a2/) (2 Nov 2026): Bangladesh has promised every citizen an e-health card by 2028, linked to a national health database, and has doubled its health budget. Other countries show that the card is the easy part. Linking records, getting…
 
 ## Latest news
+- [Bangladesh Bank tells lenders to keep digital banking offline until it is fully safe, as more than two dozen banks pause online services](https://govtec.org/news/n340/) (20–22 Dec 2026)
+- [Bank of Maharashtra says attackers moved ₹92.5 crore out of institutional accounts, most of it from a state rural roads scheme](https://govtec.org/news/n341/) (14–21 Dec 2026)
+- [DR Congo restarts national ID registration through a 15-year partnership with Ghana’s Margins ID Group, starting in Kinshasa](https://govtec.org/news/n342/) (19 Dec 2026)
+- [Kenya’s central bank bars payment firms from opening customer or merchant accounts on an AI decision alone](https://govtec.org/news/n343/) (14–21 Dec 2026)
 - [Kenya plans ‘Taifa One’, a single sign-on platform that joins up government systems for public servants](https://govtec.org/news/n335/) (18 Dec 2026)
 - [India’s Aadhaar app reaches 8.5 crore downloads, with more than 1 crore mobile number updates done on the phone](https://govtec.org/news/n336/) (16 Dec 2026)
 - [Ethiopia’s telebirr adds a Mastercard virtual card for online payments abroad and lets foreign visitors pay at local QR codes](https://govtec.org/news/n337/) (15–18 Dec 2026)
@@ -51,7 +55,3 @@ Updated 21 Dec 2026. 339 news items, 9 in-depth analyses, 51 full country profil
 - [UK tests how shops and online services will check digital driving licences ahead of a 2027 launch in the GOV.UK Wallet](https://govtec.org/news/n326/) (9–18 Dec 2026)
 - [New Zealand gets its first accredited digital photo ID, a proof-of-age card that sits in the Govt.nz app](https://govtec.org/news/n325/) (18 Dec 2026)
 - [Brazil’s lower house votes 298 to 154 to fast-track the AI bill, before the rapporteur’s text has been debated](https://govtec.org/news/n314/) (16–17 Dec 2026)
-- [Bangladesh prepares a Tk 790 crore, three-year plan to protect power, finance and telecoms from cyberattacks](https://govtec.org/news/n312/) (17 Dec 2026)
-- [Nepal makes the national ID number compulsory for health insurance patients, with emergency care only after a first visit without it](https://govtec.org/news/n319/) (11–16 Dec 2026)
-- [Liberia signs up banks and fintechs for its national payment switch, with a full launch planned for January 2027](https://govtec.org/news/n315/) (16–17 Dec 2026)
-- [Papua New Guinea starts a two-month drive to enrol public servants in SevisPass, its digital ID](https://govtec.org/news/n316/) (10–17 Dec 2026)

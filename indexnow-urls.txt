@@ -1,4 +1,8 @@
 https://govtec.org/
+https://govtec.org/news/n340/
+https://govtec.org/news/n341/
+https://govtec.org/news/n342/
+https://govtec.org/news/n343/
 https://govtec.org/news/n335/
 https://govtec.org/news/n336/
 https://govtec.org/news/n337/
@@ -417,6 +421,7 @@ https://govtec.org/events/e49/
 https://govtec.org/events/e81/
 https://govtec.org/events/e143/
 https://govtec.org/events/e34/
+https://govtec.org/events/e24/
 https://govtec.org/events/e130/
 https://govtec.org/events/e5/
 https://govtec.org/events/e94/
@@ -427,9 +432,9 @@ https://govtec.org/events/e123/
 https://govtec.org/events/e108/
 https://govtec.org/events/e119/
 https://govtec.org/events/e120/
-https://govtec.org/events/e24/
 https://govtec.org/events/e63/
 https://govtec.org/events/e128/
+https://govtec.org/events/e149/
 https://govtec.org/events/e85/
 https://govtec.org/events/e76/
 https://govtec.org/events/e18/
@@ -461,6 +466,7 @@ https://govtec.org/events/e139/
 https://govtec.org/events/e116/
 https://govtec.org/events/e133/
 https://govtec.org/events/e98/
+https://govtec.org/events/e148/
 https://govtec.org/events/e125/
 https://govtec.org/events/e136/
 https://govtec.org/events/e134/
@@ -468,9 +474,11 @@ https://govtec.org/events/e8/
 https://govtec.org/events/e10/
 https://govtec.org/events/e56/
 https://govtec.org/events/e141/
+https://govtec.org/events/e146/
 https://govtec.org/events/e79/
 https://govtec.org/events/e137/
 https://govtec.org/events/e127/
+https://govtec.org/events/e147/
 https://govtec.org/events/e100/
 https://govtec.org/events/e107/
 https://govtec.org/events/e131/
@@ -485,11 +493,11 @@ https://govtec.org/events/africa/
 https://govtec.org/events/europe/
 https://govtec.org/events/americas/
 https://govtec.org/events/online/
-https://govtec.org/funding/f163/
 https://govtec.org/funding/f160/
 https://govtec.org/funding/f162/
 https://govtec.org/funding/f105/
 https://govtec.org/funding/f111/
+https://govtec.org/funding/f186/
 https://govtec.org/funding/f155/
 https://govtec.org/funding/f22/
 https://govtec.org/funding/f26/
@@ -527,9 +535,13 @@ https://govtec.org/funding/f95/
 https://govtec.org/funding/f113/
 https://govtec.org/funding/f161/
 https://govtec.org/funding/f165/
+https://govtec.org/funding/f180/
 https://govtec.org/funding/f144/
 https://govtec.org/funding/f112/
+https://govtec.org/funding/f183/
 https://govtec.org/funding/f152/
+https://govtec.org/funding/f181/
+https://govtec.org/funding/f178/
 https://govtec.org/funding/f124/
 https://govtec.org/funding/f136/
 https://govtec.org/funding/f168/
@@ -538,6 +550,7 @@ https://govtec.org/funding/f107/
 https://govtec.org/funding/f174/
 https://govtec.org/funding/f87/
 https://govtec.org/funding/f115/
+https://govtec.org/funding/f179/
 https://govtec.org/funding/f148/
 https://govtec.org/funding/f154/
 https://govtec.org/funding/f171/
@@ -548,6 +561,7 @@ https://govtec.org/funding/f92/
 https://govtec.org/funding/f108/
 https://govtec.org/funding/f79/
 https://govtec.org/funding/f134/
+https://govtec.org/funding/f184/
 https://govtec.org/funding/f133/
 https://govtec.org/funding/f159/
 https://govtec.org/funding/f169/
@@ -555,6 +569,7 @@ https://govtec.org/funding/f173/
 https://govtec.org/funding/f137/
 https://govtec.org/funding/f156/
 https://govtec.org/funding/f172/
+https://govtec.org/funding/f182/
 https://govtec.org/funding/f164/
 https://govtec.org/funding/f176/
 https://govtec.org/funding/f126/
@@ -564,6 +579,7 @@ https://govtec.org/funding/f167/
 https://govtec.org/funding/f157/
 https://govtec.org/funding/f53/
 https://govtec.org/funding/f97/
+https://govtec.org/funding/f185/
 https://govtec.org/funding/f91/
 https://govtec.org/funding/closing-soon/
 https://govtec.org/funding/remote/
@@ -572,6 +588,7 @@ https://govtec.org/funding/jobs/
 https://govtec.org/funding/fellowships/
 https://govtec.org/funding/grants/
 https://govtec.org/funding/calls-for-papers/
+https://govtec.org/funding/south-asia/
 https://govtec.org/funding/
 https://govtec.org/countries/
 https://govtec.org/regions/africa/
