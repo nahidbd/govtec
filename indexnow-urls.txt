@@ -636,6 +636,8 @@ https://govtec.org/sectors/social-protection/
 https://govtec.org/sectors/telecom/
 https://govtec.org/sectors/trade-and-business/
 https://govtec.org/sectors/energy-and-climate/
+https://govtec.org/sectors/technology/
+https://govtec.org/sectors/hacking/
 https://govtec.org/sectors/
 https://govtec.org/policy-tracker/
 https://govtec.org/glossary/
