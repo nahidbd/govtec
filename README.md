@@ -21,7 +21,8 @@ Earlier names: the site was Digivern, then CGTK, before GovTec (December 2026 co
 | `images.js`, `img/`, `tools/process-images.mjs`, `.github/workflows/process-images.yml` | Images for news items (see below) |
 | `tools/check-sources.mjs` and `.github/workflows/check-sources.yml` | Monthly link check of the "Our sources" list (`SOURCES` in `data.js`: name, url, group, region, country, sectors). Writes `tools/sources-report.json` and sets `SOURCES_CHECKED`. The page shows how many news items cite each source; "Propose a source" posts to the Netlify contact form with the subject "GovTec source proposal". |
 | `analysis.js` | In-depth analysis: key numbers, charts, timeline, impact assessment, global and in-country comparison, numbered sources |
-| `_headers` | Security headers |
+| `_headers` | Security headers, including a report-only Content-Security-Policy (logs problems, blocks nothing) |
+| `functions/_middleware.js` | Redirects old addresses; hides repository files (`.github/`, `tools/`, `README.md`, `*.toml`) from the live site |
 | `wrangler.toml` | Cloudflare Pages settings and the statistics database binding |
 | `functions/api/hit.js` | Records a page view (no cookies, no IP addresses) |
 | `functions/api/stats.js` | Returns totals for the Site statistics page (`#stats`) |

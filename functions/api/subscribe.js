@@ -6,6 +6,8 @@
    The reader's browser also sends the address to Brevo's sign-up form (sub.js on plain pages, app.js in the
    app), which adds it to the list "GovTec weekly email" (id 3) and sends the welcome email. Brevo ignores
    sign-ups sent from servers, so this function only records whether that worked (column brevo).
+   Signing up again never changes the status column, so someone marked 'unsubscribed' is not switched back to
+   'active'. Unsubscribes are recorded in Brevo: send only from the Brevo list, never from this table.
    A Brevo failure never loses a sign-up: D1 stays the master copy. */
 const EMAIL = /^[^\s@<>"',;]{1,64}@[a-z0-9.-]{1,190}\.[a-z]{2,24}$/i;
 const clean = (v, n) => String(v || '').replace(/[\u0000-\u001f<>]/g, '').slice(0, n);
@@ -28,7 +30,7 @@ export async function onRequestPost({ request, env }) {
       `INSERT INTO subscribers (email, created, updated, themes, region, freq, source, country, status)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'active')
        ON CONFLICT(email) DO UPDATE SET updated = excluded.updated, themes = COALESCE(excluded.themes, themes),
-         region = COALESCE(excluded.region, region), freq = COALESCE(excluded.freq, freq), status = 'active'`
+         region = COALESCE(excluded.region, region), freq = COALESCE(excluded.freq, freq)`
     ).bind(email, now, now, clean(b.themes, 400) || null, clean(b.region, 60) || null, clean(b.freq, 60) || null, clean(b.source, 120) || null, country).run();
     if (b.brevo === true || b.brevo === '1') await env.DB.prepare('UPDATE subscribers SET brevo = ? WHERE email = ?').bind(now, email).run();
     return back(true);

@@ -868,7 +868,7 @@ function pageInfo(path){
 }
 const countryName = c => { if (!c) return 'Unknown'; try { return new Intl.DisplayNames(['en'], {type:'region'}).of(c); } catch (e) { return c; } };
 st.statDays = st.statDays || 30;
-V.stats = () => pagehead('Site statistics','Site statistics','How many people visit GovTec, what they read and where they come from. Counted without cookies or personal data.') + `
+V.stats = () => pagehead('Site statistics','Site statistics','How many people visit GovTec, what they read and where they come from. This counter uses no cookies and stores no personal data.') + `
   <section class="band"><div class="wrap stack" style="gap:22px">
     <div class="row" role="toolbar" aria-label="Period">${[[7,'Last 7 days'],[30,'Last 30 days'],[90,'Last 90 days'],[3650,'All time']].map(d=>`<button class="chip" data-act="statdays" data-v="${d[0]}" aria-pressed="${st.statDays==d[0]}">${d[1]}</button>`).join('')}</div>
     <div id="statbox"><p class="muted">Loading statistics…</p></div>
@@ -906,7 +906,7 @@ function loadStats(){
         ${statList('Sections', pick('Section'))}
         ${statList('Devices', d.devices.map(x => ({label: x.device === 'mobile' ? 'Phone or tablet' : 'Computer', n: +x.visits})))}
       </div>
-      <p class="footnote">A visit is counted once per browser tab session. Pages read counts every page opened. Search engines and bots are excluded. No cookies, IP addresses or personal data are stored.</p>`;
+      <p class="footnote">A visit is counted once per browser tab session. Pages read counts every page opened. Search engines and bots are excluded. This counter uses no cookies and stores no IP addresses or personal data. Separately, the site uses Google Analytics, which sets its own cookies.</p>`;
   }).catch(() => { box.innerHTML = '<p class="notice">Statistics are not available right now. Please try again later.</p>'; });
 }
 
