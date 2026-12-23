@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 22 Dec 2026. 343 news items, 9 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 76 upcoming events and 88 open grants, fellowships and jobs.
+Updated 23 Dec 2026. 347 news items, 9 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 81 upcoming events and 96 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -30,6 +30,10 @@ Updated 22 Dec 2026. 343 news items, 9 in-depth analyses, 51 full country profil
 - [A health card for 200 million people: what Bangladesh can learn from India, the UK and Singapore](https://govtec.org/analysis/a2/) (2 Nov 2026): Bangladesh has promised every citizen an e-health card by 2028, linked to a national health database, and has doubled its health budget. Other countries show that the card is the easy part. Linking records, getting…
 
 ## Latest news
+- [Bangladesh sets 26 March 2027 start for a Tk 942.89 crore project to make Parliament paperless by 2030](https://govtec.org/news/n344/) (20 Dec 2026)
+- [Bangladesh's finance minister, central bank and banks agree to draw up a joint cyber defence plan within 10 days](https://govtec.org/news/n345/) (21–22 Dec 2026)
+- [India and Canada start work on linking UPI with Canada's payment system, says India's commerce minister](https://govtec.org/news/n346/) (18–19 Dec 2026)
+- [India's child rights commission proposes age bands and safe defaults for children on social media and gaming platforms](https://govtec.org/news/n347/) (19 Dec 2026)
 - [Bangladesh Bank tells lenders to keep digital banking offline until it is fully safe, as more than two dozen banks pause online services](https://govtec.org/news/n340/) (20–22 Dec 2026)
 - [Bank of Maharashtra says attackers moved ₹92.5 crore out of institutional accounts, most of it from a state rural roads scheme](https://govtec.org/news/n341/) (14–21 Dec 2026)
 - [DR Congo restarts national ID registration through a 15-year partnership with Ghana’s Margins ID Group, starting in Kinshasa](https://govtec.org/news/n342/) (19 Dec 2026)
@@ -51,7 +55,3 @@ Updated 22 Dec 2026. 343 news items, 9 in-depth analyses, 51 full country profil
 - [Senegal prepares a pilot of its MOSIP-based SenIN digital ID and picks the first joined-up public services for 2027](https://govtec.org/news/n321/) (16–17 Dec 2026)
 - [Spain investigates a run of cyberattacks on its tax agency, transplant organisation, airports operator and, reportedly, the Interior Ministry](https://govtec.org/news/n323/) (30 Nov–18 Dec 2026)
 - [Bulgaria will release BG Wallet, its EU digital identity wallet, in January 2027 as the enabling bill clears committee](https://govtec.org/news/n322/) (15–16 Dec 2026)
-- [Azerbaijan and Central Asian central banks plan a shared payments hub, with the first cross-border QR payments in 2027](https://govtec.org/news/n324/) (17 Dec 2026)
-- [UK tests how shops and online services will check digital driving licences ahead of a 2027 launch in the GOV.UK Wallet](https://govtec.org/news/n326/) (9–18 Dec 2026)
-- [New Zealand gets its first accredited digital photo ID, a proof-of-age card that sits in the Govt.nz app](https://govtec.org/news/n325/) (18 Dec 2026)
-- [Brazil’s lower house votes 298 to 154 to fast-track the AI bill, before the rapporteur’s text has been debated](https://govtec.org/news/n314/) (16–17 Dec 2026)
