@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url><loc>https://govtec.org/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://govtec.org/news/n351/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://govtec.org/news/n352/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://govtec.org/news/n351/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://govtec.org/img/n351.webp</image:loc></image:image></url>
+<url><loc>https://govtec.org/news/n352/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://govtec.org/img/n352.webp</image:loc></image:image></url>
 <url><loc>https://govtec.org/news/n348/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://govtec.org/img/n348.webp</image:loc></image:image></url>
 <url><loc>https://govtec.org/news/n349/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://govtec.org/img/n349.webp</image:loc></image:image></url>
 <url><loc>https://govtec.org/news/n350/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://govtec.org/img/n350.webp</image:loc></image:image></url>
