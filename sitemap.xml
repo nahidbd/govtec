@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url><loc>https://govtec.org/</loc><lastmod>2026-12-26</lastmod></url>
-<url><loc>https://govtec.org/news/n353/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://govtec.org/news/n353/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://govtec.org/img/n353.webp</image:loc></image:image></url>
 <url><loc>https://govtec.org/news/n351/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://govtec.org/img/n351.webp</image:loc></image:image></url>
 <url><loc>https://govtec.org/news/n352/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://govtec.org/img/n352.webp</image:loc></image:image></url>
 <url><loc>https://govtec.org/news/n348/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://govtec.org/img/n348.webp</image:loc></image:image></url>
@@ -355,7 +355,7 @@
 <url><loc>https://govtec.org/news/n35/</loc><lastmod>2026-02-17</lastmod><image:image><image:loc>https://govtec.org/img/n35.webp</image:loc></image:image></url>
 <url><loc>https://govtec.org/news/n36/</loc><lastmod>2026-02-09</lastmod><image:image><image:loc>https://govtec.org/img/n36.webp</image:loc></image:image></url>
 <url><loc>https://govtec.org/news/</loc><lastmod>2026-12-26</lastmod></url>
-<url><loc>https://govtec.org/analysis/a10/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://govtec.org/img/n340.webp</image:loc></image:image></url>
+<url><loc>https://govtec.org/analysis/a10/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://govtec.org/img/n353.webp</image:loc></image:image></url>
 <url><loc>https://govtec.org/analysis/a9/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://govtec.org/img/n319.webp</image:loc></image:image></url>
 <url><loc>https://govtec.org/analysis/a8/</loc><lastmod>2026-12-12</lastmod><image:image><image:loc>https://govtec.org/img/n259.webp</image:loc></image:image></url>
 <url><loc>https://govtec.org/analysis/a7/</loc><lastmod>2026-12-05</lastmod><image:image><image:loc>https://govtec.org/img/n187.webp</image:loc></image:image></url>
