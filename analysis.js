@@ -19,6 +19,918 @@
 */
 const ANALYSES = [
 {
+ "id": "a10",
+ "theme": "cyb",
+ "sector": "Fintech & payments",
+ "region": "Asia-Pacific",
+ "country": "bangladesh",
+ "date": "26 Dec 2026",
+ "readMins": 15,
+ "kicker": "Cybersecurity · Bangladesh in South Asian context",
+ "title": "Switched off for safety: what Bangladesh’s digital banking freeze says about cyber resilience in South Asian finance",
+ "standfirst": "In the week before Christmas, at least 34 Bangladeshi banks shut or limited internet banking, apps and wallet links after a wave of cyberattacks, and the central bank told them not to reopen fully until the national cyber agency gives clearance. Ten years after hackers took $81 million from Bangladesh Bank, and in the same week that attackers moved ₹92.5 crore out of a state-owned bank in Pune, GovTec looks at how the crisis unfolded, what the numbers show, how India, Pakistan, Kenya and the EU handle such shocks, and what it will take to switch digital finance back on safely.",
+ "infographic": {
+  "title": "Bangladesh’s December banking cyber crisis, at a glance",
+  "sub": "A warning in November, a breach on 30 November, and a near-nationwide pause in December.",
+  "blocks": [
+   {
+    "type": "stats",
+    "title": "The scale",
+    "items": [
+     {
+      "icon": "bank",
+      "v": "14",
+      "l": "banks, a finance company and a mobile wallet named by Bangladesh Bank as hit or at risk (22 Dec 2026)",
+      "c": 3
+     },
+     {
+      "icon": "alert",
+      "v": "34",
+      "l": "banks that suspended or restricted online banking from 20 December",
+      "c": 7
+     },
+     {
+      "icon": "coin",
+      "v": "Tk 27 cr",
+      "l": "loss at Bangladesh Krishi Bank alone, initial central bank assessment (23 Dec)",
+      "c": 7
+     },
+     {
+      "icon": "server",
+      "v": "5,721",
+      "l": "IP addresses blocked by the National Cyber Security Agency, plus 428 disconnected",
+      "c": 4
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "title": "How it unfolded",
+    "steps": [
+     {
+      "icon": "alert",
+      "date": "17 Nov",
+      "status": "done",
+      "label": "Government CIRT issues a high-risk alert",
+      "c": [
+       6
+      ]
+     },
+     {
+      "icon": "bank",
+      "date": "29 Nov",
+      "status": "done",
+      "label": "Bangladesh Bank warns all banks",
+      "c": [
+       1
+      ]
+     },
+     {
+      "icon": "server",
+      "date": "30 Nov",
+      "status": "done",
+      "label": "First breach, through a known GeoServer flaw",
+      "c": [
+       4
+      ]
+     },
+     {
+      "icon": "shield",
+      "date": "20–21 Dec",
+      "status": "done",
+      "label": "Banks pause online services; regulator says stay offline until safe",
+      "c": [
+       2,
+       6
+      ]
+     },
+     {
+      "icon": "check",
+      "date": "24 Dec",
+      "status": "planned",
+      "label": "Phased reopening, full restart only after cyber agency clearance",
+      "c": [
+       11
+      ]
+     }
+    ]
+   },
+   {
+    "type": "iconArray",
+    "title": "Most developing economies are not ready",
+    "pct": 47,
+    "icon": "shield",
+    "big": "47%",
+    "label": "of 74 emerging and developing economies surveyed by the IMF had a national, financial-sector cyber strategy",
+    "c": 18,
+    "legend": [
+     "strategy in place",
+     "no strategy"
+    ]
+   },
+   {
+    "type": "compare",
+    "title": "Two Pune banks, eight years apart",
+    "items": [
+     {
+      "label": "Cosmos Bank, Aug 2018",
+      "v": 94.42,
+      "text": "₹94.42 crore",
+      "icon": "card"
+     },
+     {
+      "label": "Bank of Maharashtra, Dec 2026",
+      "v": 92.55,
+      "text": "₹92.55 crore",
+      "icon": "transfer",
+      "hl": true
+     }
+    ],
+    "c": [
+     26,
+     22
+    ],
+    "note": "Amounts moved out by attackers, as reported at the time."
+   }
+  ]
+ },
+ "keynums": [
+  {
+   "v": "14",
+   "l": "institutions named by Bangladesh Bank on 22 December 2026 as hit by, or at risk from, the attacks",
+   "c": 3
+  },
+  {
+   "v": "34",
+   "l": "banks that suspended or restricted online banking from 20 December 2026",
+   "c": 7
+  },
+  {
+   "v": "Tk 27 crore",
+   "l": "Bangladesh Krishi Bank’s loss in the central bank’s initial assessment (23 Dec 2026); the ICT minister had put losses at Tk 48 lakh at three banks",
+   "c": 7
+  },
+  {
+   "v": "Tk 102,242 bn",
+   "l": "value of digital transactions in Bangladesh in 2025, up 13% on 2024 (Bangladesh Bank Payment Systems Report)",
+   "c": 20
+  },
+  {
+   "v": "$81 m",
+   "l": "taken in the February 2016 Bangladesh Bank heist through stolen SWIFT credentials; about $18 m was recovered",
+   "c": 16
+  },
+  {
+   "v": "47%",
+   "l": "of 74 emerging and developing economies had a financial-sector cyber strategy (IMF, April 2024)",
+   "c": 18
+  }
+ ],
+ "body": [
+  {
+   "h": "The short version",
+   "p": [
+    "From Sunday 20 December 2026, at least 34 banks in Bangladesh suspended or restricted internet banking, mobile apps and links to mobile wallets after a run of cyberattacks [7][13]. On 21 December Bangladesh Bank told lenders not to restart suspended services until they were safe [2], and on 22 December it named 14 institutions that had been hit or were at risk: twelve banks, the finance company Meridian Finance and Investment, and the mobile wallet Nagad [3][37]. Citizens Bank denies it was attacked and Nagad says it stopped every attempt [7].",
+    "The National Cyber Security Agency (NCSA) traced the first breach to 30 November, through a known flaw in GeoServer software on Bangladesh Agricultural Research Council servers, followed by a second wave on National Data Centre servers on 5 December. It described the operation as apparently AI-assisted and found no clear evidence of large-scale data theft or ransomware up to 21 December [4]. Losses are still disputed: the ICT minister spoke of Tk 48 lakh at three banks [5], while the central bank’s initial assessment put Bangladesh Krishi Bank’s loss alone at about Tk 27 crore [7].",
+    "On 24 December the central bank said services would reopen in phases, bank by bank, and that no full restart would happen without clearance from the NCSA. “Security comes first,” said its spokesperson, Arief Hossain Khan [11][12]. The pause protects customers in the short run, but each day offline pushes people back to branches and cash and tests trust in the digital payments the country has spent a decade building [4][20]."
+   ]
+  },
+  {
+   "h": "Background and history: how did Bangladesh get here?",
+   "p": [
+    "Bangladesh has lived with banking cyber risk since February 2016, when attackers used SWIFT credentials stolen with a keystroke logger to send nearly three dozen payment orders worth $951 million from Bangladesh Bank’s account at the Federal Reserve Bank of New York. Five orders, worth $101 million, were authorised; $81 million reached the Philippines and only about $18 million of it was recovered [16]. The heist became a global case study in weak authentication and missing segregation of duties [16].",
+    "Since then the legal base has changed three times. The Digital Security Act 2018 created a national digital security council, the Cyber Security Act 2023 replaced it, and the Cyber Security Ordinance 2025, promulgated on 21 May 2025, repealed the 2023 act; the national cyber body under the ordinance dates from 26 August 2025 [33]. Its role in December, giving the clearance on which banks’ return depends, is the first big test of that new structure [11].",
+    "Meanwhile, digital finance grew fast. Internet banking passed Tk 1 trillion in a single month for the first time in January 2025 [21], and internet banking transactions rose by more than Tk 1.99 trillion, or over 32%, in July–January of the 2025–26 financial year compared with a year earlier [19]. The more of the economy runs through these channels, the more a shutdown costs."
+   ]
+  },
+  {
+   "h": "What do the data show?",
+   "p": [
+    "Bangladesh Bank’s Payment Systems Report 2025 counts 546.3 crore digital transactions worth Tk 102,242 billion in 2025, both up 13% on 2024, while the value of non-digital transactions fell 7% [20]. Digital channels now carry about a third of all payment value (GovTec calculation from the same report) [20]. A pause across a large share of banks therefore touches salaries, supplier payments and remittances, not just shopping.",
+    "Across the world, the IMF finds that the number of cyberattacks has almost doubled since before the pandemic and that nearly one-fifth of incidents hit financial firms, about half of them banks [17][18]. Financial firms have reported almost $12 billion in direct losses since 2004, and the IMF estimates that an extreme loss for the sector, expected about once in ten years, has grown from about $300 million in 2017 to up to $2.2 billion [18].",
+    "Official fraud data can mislead. In India, card, internet and digital payment frauds of ₹1 lakh and above reported by banks fell from 28,836 cases worth ₹1,452 crore in 2023–24 to 293 cases worth ₹29 crore in 2025–26, while the value of all bank frauds rose 46% to ₹48,021 crore [24]. The categories capture large cases reported by banks, not the mass of small scams, and a single attack such as December’s at Bank of Maharashtra (₹92.55 crore) can exceed a whole year of reported digital fraud [22][24]."
+   ]
+  },
+  {
+   "h": "What happened when other countries’ banks were attacked?",
+   "p": [
+    "India has seen two big attacks on Pune banks. In August 2018 attackers hit Cosmos Bank’s ATM switch and moved ₹94.42 crore in two days, about ₹78 crore through some 12,000 card withdrawals abroad and ₹13.92 crore by SWIFT to Hong Kong [26][27]. Between 14 and 17 December 2026, attackers changed administrative roles on Bank of Maharashtra’s online banking platform and moved ₹92.55 crore from institutional accounts in 1,113 transactions, mostly from a state rural roads scheme; the bank restored the money to the scheme account [22][23]. India requires cyber incidents to be reported to CERT-In within six hours [32], and the RBI is considering a “kill switch” that would let customers block all debit transactions at once [25].",
+    "Pakistan’s 2018 episode is the closest parallel to Bangladesh’s pause. After BankIslami lost Rs 2.6 million in an attack on 27 October 2018 [28], around ten banks blocked international card payments as a precaution and the State Bank of Pakistan ordered banks to tighten card security and monitor transactions in real time [29]. Officials disagreed on the scale: PakCERT spoke of 19,864 compromised cards at 22 banks, while the central bank said only one bank had been breached [30].",
+    "Elsewhere, rules now push for speed and openness. Since 17 January 2025 the EU’s Digital Operational Resilience Act (DORA) has required financial firms to report major ICT incidents to supervisors under a single regime [31]. In December 2026 the Central Bank of Kenya told payment providers to report material fraud, data breaches and disruptions within 24 hours, and barred account opening on an AI decision alone [34][35]."
+   ]
+  },
+  {
+   "h": "Where does Bangladesh stand now?",
+   "p": [
+    "By 23 December Bangladesh Bank teams had visited around 40 banks and financial institutions, and the regulator said most of the missing money was traceable within the banking and mobile wallet networks and had been blocked [8]. It plans inspections at 24 banks and eventually 61 in phases [9][13], gave all banks two working days to audit recovered and unrecovered amounts [10], and ordered transactions frozen in accounts with incomplete or unverified customer checks, which it believes attackers exploited [6].",
+    "Banks will repay customers who lost money through the banks’ own failings, with separate treatment for losses caused by customers sharing PINs or one-time codes [9][13]. Banks that ignored the regulator’s instructions will be held liable, though none had been found to do so by 24 December [11]. The finance minister, the central bank and bank associations agreed on 22 December to draw up a joint cyber defence plan within seven to ten days [14].",
+    "Two gaps remain. There is still no single official loss figure, and the government and central bank have not published the criteria the NCSA will use to clear banks, beyond an eight-point directive and vulnerability testing [5][7][8]. Mobile money also felt the shock: bKash paused five bank-linked services at the banks’ request while keeping wallet-to-wallet transfers running [15]."
+   ]
+  },
+  {
+   "h": "Outlook: what could happen next?",
+   "p": [
+    "Orderly restart (most likely): banks reopen in phases through January as they pass inspections and testing, the joint plan sets shared monitoring and reporting, and the central bank publishes refund rules. Digital volumes dip in December and recover over the following months [8][9][14].",
+    "Slow, uneven restart: clearance takes weeks for weaker banks, especially state-owned lenders that were hit hardest, so customers move money to banks and wallets that are back online. Disputes over who pays for losses drag on, and remittances and merchant payments shift back to cash for a time [7][11].",
+    "Second shock: a new breach, or evidence that the attackers took data after all, forces another pause. That would hurt trust far more than the first freeze and could push the government towards tighter, slower rules for remote account opening and app banking [4][6]."
+   ]
+  },
+  {
+   "h": "GovTec’s assessment",
+   "p": [
+    "Switching services off was a defensible emergency step: money was moving out through weak points, and most of it could still be traced and blocked inside the country [8]. But a pause is not a plan. A financial system that can only protect itself by going offline has a resilience problem that the next attack will expose again.",
+    "Three things would make the restart credible. First, one official, regularly updated account of what happened, which institutions lost what and how much was recovered, instead of conflicting figures from ministers, regulators and banks [5][7]. Second, published clearance criteria and a reporting deadline in hours, as India, Kenya and the EU already set [31][32][34]. Third, stronger identity checks for remotely opened accounts and wallets, since mule accounts are how stolen money moves [6].",
+    "The lesson from 2016, Pune and Karachi is the same: attackers go after the weakest connected system, often a supplier or an old server rather than the bank’s core [4][16][26]. Bangladesh’s new cyber agency now has a chance to show that a coordinated national response can be faster and more open than the scattered responses of the past."
+   ]
+  }
+ ],
+ "policy": {
+  "intro": "The response draws on a new cyber law and a stack of emergency central bank orders.",
+  "rows": [
+   [
+    "Cyber Security Ordinance",
+    "21 May 2025",
+    "Repealed the Cyber Security Act 2023; basis for the national cyber body [33]",
+    "In force"
+   ],
+   [
+    "Bangladesh Bank warning to all banks",
+    "29 Nov 2026",
+    "Told banks to follow national cyber security guidance, on the cyber agency’s advice [1][4]",
+    "Issued"
+   ],
+   [
+    "Order to keep suspended services offline",
+    "21 Dec 2026",
+    "No restart until services are safe [2]",
+    "In force"
+   ],
+   [
+    "Freeze on accounts with unverified customer checks",
+    "Dec 2026",
+    "Stops transactions in accounts with incomplete or unverified KYC [6]",
+    "In force"
+   ],
+   [
+    "Loss audit letter to all banks",
+    "22 Dec 2026",
+    "Two working days to report recovered and unrecovered amounts; review of four types of logs [10]",
+    "Issued"
+   ],
+   [
+    "Joint cyber defence plan",
+    "Agreed 22 Dec 2026",
+    "Central bank, bank associations and government to draft a first plan in 7–10 days [14]",
+    "In preparation"
+   ],
+   [
+    "NCSA clearance for full restart",
+    "Announced 24 Dec 2026",
+    "No full-scale digital banking until the cyber agency gives clearance [11][36]",
+    "Pending"
+   ]
+  ]
+ },
+ "implementation": {
+  "intro": "The emergency steps are moving; the rules that would prevent a repeat are not yet written.",
+  "rows": [
+   [
+    "Inspections of affected banks",
+    "12 teams from 22 Dec; 24 banks planned, 61 in phases",
+    "on track",
+    "Teams had visited around 40 institutions by 23 Dec [8][9][13]"
+   ],
+   [
+    "Tracing and blocking stolen money",
+    "From 22 Dec",
+    "on track",
+    "Most funds said to be traceable within banks and wallets [8]"
+   ],
+   [
+    "Official loss figure",
+    "Promised at end of investigation",
+    "delayed",
+    "Minister’s Tk 48 lakh and central bank’s Tk 27 crore (one bank) differ [5][7]"
+   ],
+   [
+    "Refund guidelines for customers",
+    "Planned",
+    "not started",
+    "Banks to repay losses caused by their own failings [9]"
+   ],
+   [
+    "Phased reopening of digital services",
+    "From 21–24 Dec",
+    "unclear",
+    "Most banks back on a limited scale; full restart needs clearance [11]"
+   ],
+   [
+    "Joint cyber defence plan",
+    "Due about 1 Jan 2027",
+    "unclear",
+    "7–10 days from 22 Dec [14]"
+   ]
+  ]
+ },
+ "economics": {
+  "figures": [
+   {
+    "v": "Tk 102,242 bn",
+    "l": "digital transactions in Bangladesh, 2025",
+    "c": 20
+   },
+   {
+    "v": "Tk 1.047 tn",
+    "l": "internet banking in January 2025, the first month above Tk 1 trillion",
+    "c": 21
+   },
+   {
+    "v": "Tk 27 crore",
+    "l": "Bangladesh Krishi Bank’s loss, initial assessment",
+    "c": 7
+   },
+   {
+    "v": "$12 bn",
+    "l": "direct losses reported by financial firms worldwide since 2004",
+    "c": 18
+   },
+   {
+    "v": "$2.2 bn",
+    "l": "IMF estimate of a once-in-ten-years extreme cyber loss for financial firms",
+    "c": 18
+   }
+  ],
+  "p": [
+   "The direct losses reported so far are small next to the flows at risk. Even the larger estimate, about Tk 27 crore at one bank [7], is a tiny fraction of the Tk 102,242 billion that moved digitally in 2025 [20]. The bigger cost is the pause itself: payments delayed, customers queuing at branches [4], and businesses and families falling back on cash.",
+   "Who pays matters for incentives. If banks must refund customers when their own controls fail [9], they have a reason to invest; if losses fall on customers, trust in digital channels will suffer. The IMF’s work suggests the sector’s potential extreme losses are now measured in billions of dollars worldwide [18], which argues for shared defences, testing and insurance rather than bank-by-bank responses."
+  ]
+ },
+ "charts": [
+  {
+   "type": "bar",
+   "title": "Digital payments keep growing in Bangladesh",
+   "sub": "Value of digital transactions, Tk billion",
+   "fmt": "int",
+   "rows": [
+    [
+     "2024",
+     90383,
+     ""
+    ],
+    [
+     "2025",
+     102242,
+     "hl"
+    ]
+   ],
+   "c": [
+    20
+   ]
+  },
+  {
+   "type": "bar",
+   "title": "In India, reported digital payment fraud fell sharply",
+   "sub": "Card, internet and digital payment frauds of ₹1 lakh and above reported by banks, ₹ crore",
+   "fmt": "int",
+   "rows": [
+    [
+     "2023–24",
+     1452,
+     ""
+    ],
+    [
+     "2024–25",
+     517,
+     ""
+    ],
+    [
+     "2025–26",
+     29,
+     "hl"
+    ]
+   ],
+   "c": [
+    24
+   ]
+  },
+  {
+   "type": "bar",
+   "title": "How Cosmos Bank lost ₹94 crore in 2018",
+   "sub": "Amounts moved out by attackers, ₹ crore",
+   "fmt": "dec",
+   "rows": [
+    [
+     "Card withdrawals abroad (Visa)",
+     78,
+     "hl"
+    ],
+    [
+     "SWIFT transfers to Hong Kong",
+     13.92,
+     ""
+    ],
+    [
+     "Card withdrawals in India (RuPay)",
+     2.5,
+     ""
+    ]
+   ],
+   "c": [
+    26
+   ]
+  },
+  {
+   "type": "bar",
+   "title": "The worst-case cyber loss for finance has grown",
+   "sub": "IMF estimate of an extreme loss for financial firms, expected once in ten years, $ million",
+   "fmt": "int",
+   "rows": [
+    [
+     "2017",
+     300,
+     ""
+    ],
+    [
+     "Latest estimate (2024)",
+     2200,
+     "hl"
+    ]
+   ],
+   "c": [
+    18
+   ]
+  }
+ ],
+ "timeline": {
+  "title": "Bank cyberattacks and the rules that followed",
+  "items": [
+   [
+    "Feb 2016",
+    "Hackers take $81 million from Bangladesh Bank through SWIFT",
+    16
+   ],
+   [
+    "Aug 2018",
+    "Cosmos Bank, Pune, loses ₹94.42 crore through its ATM switch and SWIFT",
+    26
+   ],
+   [
+    "27 Oct 2018",
+    "Attack on BankIslami; about ten Pakistani banks then block international card use",
+    28
+   ],
+   [
+    "May 2022",
+    "India requires cyber incidents to be reported to CERT-In within six hours",
+    32
+   ],
+   [
+    "Apr 2024",
+    "IMF warns that cyber risk threatens financial stability",
+    17
+   ],
+   [
+    "17 Jan 2025",
+    "EU’s DORA rules for financial firms apply",
+    31
+   ],
+   [
+    "21 May 2025",
+    "Bangladesh promulgates the Cyber Security Ordinance",
+    33
+   ],
+   [
+    "17 Nov 2026",
+    "Bangladesh’s government CIRT issues a high-risk alert",
+    6
+   ],
+   [
+    "30 Nov 2026",
+    "First breach, through a GeoServer flaw on a research council server",
+    4
+   ],
+   [
+    "14–17 Dec 2026",
+    "₹92.55 crore moved out of Bank of Maharashtra",
+    22
+   ],
+   [
+    "Dec 2026",
+    "Kenya’s central bank sets 24-hour incident reporting for payment firms",
+    34
+   ],
+   [
+    "20 Dec 2026",
+    "Dozens of Bangladeshi banks pause online services",
+    7
+   ],
+   [
+    "22 Dec 2026",
+    "Bangladesh Bank names 14 institutions; inspections begin",
+    3
+   ],
+   [
+    "24 Dec 2026",
+    "Phased reopening; full restart only after cyber agency clearance",
+    11
+   ]
+  ]
+ },
+ "impact": [
+  {
+   "who": "Bank customers",
+   "dir": "−",
+   "size": "High",
+   "text": "Lost access to internet and app banking for days; refunds promised where banks were at fault [9][13]."
+  },
+  {
+   "who": "Customers who lost money",
+   "dir": "±",
+   "size": "Medium",
+   "text": "Most funds said to be traceable and blocked [8]; losses from shared PINs or codes are treated separately [9]."
+  },
+  {
+   "who": "Mobile wallet users",
+   "dir": "−",
+   "size": "Medium",
+   "text": "Bank-linked wallet services paused; wallet-to-wallet transfers kept running [15]."
+  },
+  {
+   "who": "State-owned banks",
+   "dir": "−",
+   "size": "High",
+   "text": "Among the hardest hit, including the largest reported loss at Bangladesh Krishi Bank [3][7]."
+  },
+  {
+   "who": "Bangladesh Bank and the NCSA",
+   "dir": "±",
+   "size": "High",
+   "text": "A first test of coordinated national response; credibility depends on clear figures and criteria [4][11]."
+  },
+  {
+   "who": "Other South Asian regulators",
+   "dir": "+",
+   "size": "Medium",
+   "text": "A live case for faster reporting rules and customer-side kill switches [25][32]."
+  }
+ ],
+ "voices": [
+  {
+   "who": "Arief Hossain Khan, spokesperson and Executive Director, Bangladesh Bank",
+   "group": "Government",
+   "stance": "support",
+   "view": "“Security comes first.” There is no reason to rush the whole system back until security is fully ensured.",
+   "c": 11
+  },
+  {
+   "who": "Faqir Mahbub Anam, Telecommunications and ICT Minister, Bangladesh",
+   "group": "Government",
+   "stance": "concern",
+   "view": "The impact was limited and the money stayed in the country, but “We are concerned about AI.”",
+   "c": 5
+  },
+  {
+   "who": "Amir Khosru Mahmud Chowdhury, Finance Minister, Bangladesh",
+   "group": "Government",
+   "stance": "support",
+   "view": "“There is nothing to panic about.”",
+   "c": 4
+  },
+  {
+   "who": "Abdul Hai Sarker, chairman, Bangladesh Association of Banks",
+   "group": "Industry",
+   "stance": "mixed",
+   "view": "No damage had been done so far, but there are still chances of hacking.",
+   "c": 4
+  },
+  {
+   "who": "Mashrur Arefin, chairman, Association of Bankers Bangladesh, and City Bank MD",
+   "group": "Industry",
+   "stance": "mixed",
+   "view": "“Cyberattacks are now a global problem.”",
+   "c": 7
+  },
+  {
+   "who": "Alamgir Hossain, managing director, Citizens Bank",
+   "group": "Industry",
+   "stance": "concern",
+   "view": "Denied that his bank was attacked, although it is on the central bank’s list.",
+   "c": 7
+  },
+  {
+   "who": "IMF Global Financial Stability Report team",
+   "group": "Development partner",
+   "stance": "concern",
+   "view": "Only about half of countries surveyed had a financial-sector cyber strategy or dedicated regulations.",
+   "c": 17
+  },
+  {
+   "who": "Muhammad Sohail, Cybercrimes Director, Federal Investigation Agency, Pakistan (2018)",
+   "group": "Government",
+   "stance": "concern",
+   "view": "“Banks hide information about cyber robberies.”",
+   "c": 30
+  }
+ ],
+ "world": {
+  "title": "How other countries handle bank cyber shocks",
+  "cols": [
+   "Country",
+   "What happened or applies",
+   "Response",
+   "Lesson"
+  ],
+  "rows": [
+   [
+    "India",
+    "₹92.55 crore moved from Bank of Maharashtra, Dec 2026 [22]; Cosmos Bank ₹94.42 crore, 2018 [26]",
+    "Money restored to the scheme account [23]; six-hour reporting to CERT-In [32]",
+    "Fast reporting; RBI weighs a customer kill switch [25]"
+   ],
+   [
+    "Pakistan",
+    "BankIslami attack, Oct 2018 [28]",
+    "About ten banks blocked international card use; SBP ordered real-time monitoring [29]",
+    "Precautionary pauses work only with clear public figures [30]"
+   ],
+   [
+    "Kenya",
+    "Directive to payment providers, Dec 2026 [34]",
+    "24-hour reporting of fraud and breaches; no AI-only onboarding [35]",
+    "Identity checks and reporting in one rulebook"
+   ],
+   [
+    "European Union",
+    "DORA, applied from 17 Jan 2025 [31]",
+    "Single regime for reporting major ICT incidents [31]",
+    "Resilience rules cover suppliers as well as banks"
+   ],
+   [
+    "Global",
+    "Financial firms face nearly one-fifth of incidents [18]",
+    "Only 49% of surveyed developing economies have incident reporting regimes [18]",
+    "Most countries still lack the basics"
+   ]
+  ]
+ },
+ "home": {
+  "title": "Inside Bangladesh: what each institution reported",
+  "cols": [
+   "Institution",
+   "What was reported",
+   "Source date",
+   "Status"
+  ],
+  "rows": [
+   [
+    "Bangladesh Krishi Bank",
+    "Largest loss, about Tk 27 crore, in the initial assessment [7]",
+    "23 Dec 2026",
+    "Under investigation"
+   ],
+   [
+    "Islami Bank",
+    "About Tk 38 lakh taken from internet banking accounts on 3 December [6]",
+    "22 Dec 2026",
+    "Under investigation"
+   ],
+   [
+    "BDBL",
+    "Unauthorised transfers of about Tk 13 lakh through the National Payment Switch via its app [1][2]",
+    "21 Dec 2026",
+    "Under investigation"
+   ],
+   [
+    "Sonali Bank",
+    "Several internet services suspended from 15 December [9]",
+    "23 Dec 2026",
+    "Phased reopening"
+   ],
+   [
+    "Nagad",
+    "On the central bank’s list; says all attempts were stopped and no customer lost money [7]",
+    "23 Dec 2026",
+    "Disputed"
+   ],
+   [
+    "Citizens Bank",
+    "On the central bank’s list; managing director denies any attack [7]",
+    "23 Dec 2026",
+    "Disputed"
+   ],
+   [
+    "bKash",
+    "Paused five bank-linked services at banks’ request [15]",
+    "21 Dec 2026",
+    "Wallet transfers kept running"
+   ]
+  ]
+ },
+ "watch": [
+  "The joint cyber defence plan due about 1 January 2027, and whether it sets incident reporting deadlines [14].",
+  "A single official loss and recovery figure from Bangladesh Bank [5][7].",
+  "Published refund guidelines for customers who lost money [9].",
+  "The criteria the National Cyber Security Agency uses to clear banks for a full restart [8][11].",
+  "Whether India’s RBI moves ahead with a customer kill switch for digital payments [25].",
+  "Digital transaction figures for December 2026 and January 2027, to measure the cost of the pause [20]."
+ ],
+ "sources": [
+  [
+   "Over two dozen banks suspend or limit digital services amid cyber threat fears",
+   "Dhaka Tribune, 21 Dec 2026",
+   "https://www.dhakatribune.com/business/428203/over-two-dozen-banks-suspend-or-limit-digital"
+  ],
+  [
+   "No digital banking until security is assured: Bangladesh Bank",
+   "bdnews24.com, 21 Dec 2026",
+   "https://bdnews24.com/economy/ozzgeg8ag6"
+  ],
+  [
+   "Sonali, Islami Bank, Nagad among 14 institutions hit by cyberattacks: BB",
+   "The Financial Express, 22 Dec 2026",
+   "https://thefinancialexpress.com.bd/national/sonali-islami-bank-nagad-among-14-institutions-hit-by-cyberattacks-bb"
+  ],
+  [
+   "Regulator lists, sends inspection teams for mending digital holes",
+   "The Financial Express, 23 Dec 2026",
+   "https://thefinancialexpress.com.bd/trade/regulator-lists-sends-inspection-teams-for-mending-digital-holes"
+  ],
+  [
+   "Tk 4.8m stolen by cyberattacks at three banks: ICT minister",
+   "The Financial Express, 22 Dec 2026",
+   "https://thefinancialexpress.com.bd/national/tk-480mn-stolen-by-cyberattacks-at-three-banks-ict-minister"
+  ],
+  [
+   "Major setback for digital transactions",
+   "Prothom Alo English, 22 Dec 2026",
+   "https://en.prothomalo.com/bangladesh/ux3s1e8pl0"
+  ],
+  [
+   "AI-driven cyberattacks pound digital banking in Bangladesh",
+   "The Daily Star via Asia News Network, 23 Dec 2026",
+   "https://asianews.network/ai-driven-cyberattacks-pound-digital-banking-in-bangladesh/"
+  ],
+  [
+   "Most funds lost in cyberattacks traceable, blocked within banking networks: BB",
+   "BSS, 23 Dec 2026",
+   "https://www.bssnews.net/news/459702"
+  ],
+  [
+   "Bangladesh Bank plans inspections at 24 banks over cyber risks",
+   "bdnews24.com, 23 Dec 2026",
+   "https://bdnews24.com/business/wza71q6oec"
+  ],
+  [
+   "Bangladesh Bank orders audits of cyberattack losses",
+   "Traders Union, 23 Dec 2026",
+   "https://tradersunion.com/news/regulators/show/4847150-bangladesh-bank-cyberattack-loss-audits/"
+  ],
+  [
+   "Bangladesh Bank: No full-scale digital banking without security clearance",
+   "Dhaka Tribune (UNB), 24 Dec 2026",
+   "https://www.dhakatribune.com/business/banks/428458/bangladesh-bank-no-full-scale-digital-banking"
+  ],
+  [
+   "Cyberattacks: Banks’ digital services will not fully resume until security is ensured, says Bangladesh Bank",
+   "Prothom Alo English, 24 Dec 2026",
+   "https://en.prothomalo.com/business/local/v8b36c222k"
+  ],
+  [
+   "Cyberattacks force 34 Bangladeshi banks to cut online services",
+   "The Next Web, 25 Dec 2026",
+   "https://thenextweb.com/news/bangladesh-banks-cyberattacks-online-services-bank-of-india"
+  ],
+  [
+   "BB, other banks to prepare joint plan to tackle cyber threats",
+   "The Business Standard, 22 Dec 2026",
+   "https://www.tbsnews.net/economy/banking/bb-other-banks-prepare-joint-plan-tackle-cyber-threats-1639916"
+  ],
+  [
+   "bKash suspends bank-linked services, keeps wallet running",
+   "The Daily Star, 21 Dec 2026",
+   "https://www.thedailystar.net/business/news/bkash-suspends-bank-linked-services-keeps-wallet-running-4366081"
+  ],
+  [
+   "Lessons Learned From the Bangladesh Bank Heist",
+   "ISACA Journal, 6 Dec 2023",
+   "https://www.isaca.org/resources/isaca-journal/issues/2023/volume-6/lessons-learned-from-the-bangladesh-bank-heist"
+  ],
+  [
+   "Rising Cyber Threats Pose Serious Concerns for Financial Stability",
+   "IMF Blog, 9 Apr 2024",
+   "https://www.imf.org/en/blogs/articles/2024/04/09/rising-cyber-threats-pose-serious-concerns-for-financial-stability"
+  ],
+  [
+   "Global Financial Stability Report, Chapter 3: Cyber Risk: A Growing Concern for Macrofinancial Stability",
+   "IMF, April 2024",
+   "https://imf.org/-/media/Files/Publications/GFSR/2024/April/English/ch3.ashx"
+  ],
+  [
+   "Internet banking transactions up over 32pc in July-Jan of FY 26",
+   "The Financial Express, 17 Apr 2026",
+   "https://thefinancialexpress.com.bd/home/internet-banking-transactions-up-over-32pc-in-july-jan-of-fy-26"
+  ],
+  [
+   "Digital transactions up 13% in volume, value in 2025: BB report",
+   "The Daily Star, 2026",
+   "https://www.thedailystar.net/business/news/digital-transactions-13-volume-value-2025-bb-report-4201181"
+  ],
+  [
+   "Monthly digital banking deals past Tk 1.0t mark in January",
+   "The Financial Express, 29 Mar 2025",
+   "https://thefinancialexpress.com.bd/economy/monthly-digital-banking-deals-past-tk-10t-mark-in-january"
+  ],
+  [
+   "Bank of Maharashtra tanks 6% on ₹92-cr cyber fraud; sees no material impact",
+   "Business Standard, 21 Dec 2026",
+   "https://www.business-standard.com/amp/markets/news/bank-of-maharashtra-share-tanks-6-on-92-cr-cyber-fraud-sees-no-material-impact-126122100386_1.html"
+  ],
+  [
+   "Bank of Maharashtra cyber fraud: ₹86.14 cr returned to govt account; BCCI gets ₹3.92 cr back",
+   "Upstox News, 21 Dec 2026",
+   "https://upstox.com/news/business-news/latest-updates/bank-of-maharashtra-cyber-fraud-86-14-cr-returned-to-govt-account-bcci-gets-3-92-cr-back/article-205339/"
+  ],
+  [
+   "Bank frauds down 57% to 10,114 cases but up 46% to ₹48,021 Cr in FY26 vs FY25",
+   "Outlook Business (PTI), 29 May 2026",
+   "https://www.outlookbusiness.com/news/financial-institutions-report-over-10000-cases-of-fraud-involving-48000-cr-in-fy26-rbi-data"
+  ],
+  [
+   "Bank fraud amount jumps 46% to ₹48,021 crore in FY26; RBI weighs kill switch to curb digital risks",
+   "Free Press Journal, 29 May 2026",
+   "https://www.freepressjournal.in/business/bank-fraud-amount-jumps-46-to-48021-crore-in-fy26-rbi-weighs-kill-switch-to-curb-digital-risks"
+  ],
+  [
+   "Hackers transfer Rs 94 crore from Pune’s Cosmos Bank",
+   "Business Standard (IANS), 14 Aug 2018",
+   "https://business-standard.com/article/news-ians/hackers-transfer-rs-94-crore-from-pune-s-cosmos-bank-118081400538_1.html"
+  ],
+  [
+   "Cosmos Bank cyberheist",
+   "Security Affairs, 17 Aug 2018",
+   "https://securityaffairs.com/75406/cyber-crime/cosmos-bank-cyberheist.html"
+  ],
+  [
+   "Cyber attack costs BankIslami Rs2.6m",
+   "Dawn, 30 Oct 2018",
+   "https://www.dawn.com/news/1442324"
+  ],
+  [
+   "Around 10 banks block international payments on debit and credit cards",
+   "Dawn, 4 Nov 2018",
+   "https://www.dawn.com/news/1443474"
+  ],
+  [
+   "Banks being hit by cyber attacks: FIA",
+   "The Express Tribune, 7 Nov 2018",
+   "https://tribune.com.pk/story/1842178/banks-hit-cyber-attacks-fia"
+  ],
+  [
+   "Entry into application of DORA regulation on 17 January 2025",
+   "CSSF, Luxembourg, 15 Jan 2025",
+   "https://www.cssf.lu/en/2025/01/entry-in-application-of-dora-regulation-on-17-january-2025/"
+  ],
+  [
+   "India: new and onerous cyber security framework and breach reporting obligations",
+   "Linklaters, 25 May 2022",
+   "https://www.linklaters.com/en/insights/blogs/digilinks/2022/may/india-new-and-onerous-cyber-security-framework-and-breach-reporting-obligations"
+  ],
+  [
+   "National Cyber Security Agency (Bangladesh)",
+   "Wikipedia",
+   "https://en.wikipedia.org/wiki/National_Cyber_Security_Agency_(Bangladesh)"
+  ],
+  [
+   "Regulatory Directive to Payment Service Providers (PSPs) on Customer and Merchant Onboarding",
+   "Central Bank of Kenya, Dec 2026",
+   "https://centralbank.go.ke/wp-content/uploads/page/Regulatory-Directive-to-Payment-Service-Providers-on-Customer-and-Merchant-Onboarding.pdf"
+  ],
+  [
+   "CBK Bars AI-Only Account Approvals Under New Payments Onboarding Rules",
+   "The Kenyan Wallstreet, 14 Dec 2026",
+   "https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules"
+  ],
+  [
+   "No full-scale digital banking without security clearance: Bangladesh Bank",
+   "The Business Standard, 24 Dec 2026",
+   "https://www.tbsnews.net/economy/banking/no-full-scale-digital-banking-without-security-clearance-bangladesh-bank-1642181"
+  ],
+  [
+   "BB: 12 banks, 1 NBFI & Nagad affected by cyberattack",
+   "Dhaka Tribune, 22 Dec 2026",
+   "https://www.dhakatribune.com/business/banks/428274/bb-12-banks-1-nbfi-nagad-affected-by"
+  ]
+ ],
+ "related": [
+  "n353",
+  "n340",
+  "n345",
+  "n341",
+  "n343",
+  "n350"
+ ]
+},
+{
  "id": "a9",
  "theme": "dpi",
  "sector": "Health",
