@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 25 Dec 2026. 352 news items, 9 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 86 upcoming events and 103 open grants, fellowships and jobs.
+Updated 26 Dec 2026. 353 news items, 10 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 88 upcoming events and 104 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -19,6 +19,7 @@ Updated 25 Dec 2026. 352 news items, 9 in-depth analyses, 51 full country profil
 - [RSS feed](https://govtec.org/feed.xml)
 
 ## Latest analysis
+- [Switched off for safety: what Bangladesh’s digital banking freeze says about cyber resilience in South Asian finance](https://govtec.org/analysis/a10/) (26 Dec 2026): In the week before Christmas, at least 34 Bangladeshi banks shut or limited internet banking, apps and wallet links after a wave of cyberattacks, and the central bank told them not to reopen fully until the national…
 - [No number, no treatment? What Nepal’s health insurance rule says about making national ID the key to public services](https://govtec.org/analysis/a9/) (19 Dec 2026): Since 16 December, people insured under Nepal’s public health programme must give a national ID number, and those who come back a second time without it get emergency care only. Two days later came reports of the full…
 - [Public money goes digital: what Europe’s digital euro deal means, and what the world’s other experiments teach](https://govtec.org/analysis/a8/) (12 Dec 2026): After three and a half years of negotiation, the EU agreed on 10 December to create a digital euro: free for people, usable offline, capped at a few thousand euros per wallet and backed by a guarantee that shops must…
 - [One gateway, 32 million records: what Kenya’s disputed eCitizen leak means for one-stop government portals](https://govtec.org/analysis/a7/) (5 Dec 2026): A hacker group says it took 740 GB from eCitizen, the portal through which Kenyans reach some 24,000 government services, and files said to cover 32 million people have begun circulating. The operator denies any data…
@@ -30,6 +31,7 @@ Updated 25 Dec 2026. 352 news items, 9 in-depth analyses, 51 full country profil
 - [A health card for 200 million people: what Bangladesh can learn from India, the UK and Singapore](https://govtec.org/analysis/a2/) (2 Nov 2026): Bangladesh has promised every citizen an e-health card by 2028, linked to a national health database, and has doubled its health budget. Other countries show that the card is the easy part. Linking records, getting…
 
 ## Latest news
+- [Bangladesh Bank names 14 institutions hit by cyberattacks as the cyber agency traces the first breach to 30 November](https://govtec.org/news/n353/) (22–25 Dec 2026)
 - [Morocco readies remote renewal of its electronic ID card and asks India for help with UPI and Aadhaar](https://govtec.org/news/n351/) (22–24 Dec 2026)
 - [India’s 30% cap on any one UPI app is due on 31 December, with no word yet from NPCI and reports of another delay](https://govtec.org/news/n352/) (1–16 Dec 2026)
 - [Zimbabwe says citizens will get a digital national ID in 2027, starting in Harare and Bulawayo](https://govtec.org/news/n348/) (9–23 Dec 2026)
@@ -54,4 +56,3 @@ Updated 25 Dec 2026. 352 news items, 9 in-depth analyses, 51 full country profil
 - [Hong Kong links its instant payment system to UnionPay’s QR network, letting bank customers pay abroad from their usual app](https://govtec.org/news/n330/) (14–18 Dec 2026)
 - [Pakistan approves 14 fintech operators to join Raast, as QR payments to merchants jump from 4 million to 180 million in a year](https://govtec.org/news/n331/) (15 Dec 2026)
 - [India’s digital health mission passes 98 crore health IDs and 131 crore linked records, but the link to daily care is still being built](https://govtec.org/news/n332/) (14–15 Dec 2026)
-- [India has switched off more than 30 million Aadhaar numbers of people who have died, up from 25 million in February](https://govtec.org/news/n333/) (18 Dec 2026)
