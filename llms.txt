@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 26 Dec 2026. 353 news items, 10 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 88 upcoming events and 104 open grants, fellowships and jobs.
+Updated 27 Dec 2026. 355 news items, 10 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 93 upcoming events and 110 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -31,6 +31,8 @@ Updated 26 Dec 2026. 353 news items, 10 in-depth analyses, 51 full country profi
 - [A health card for 200 million people: what Bangladesh can learn from India, the UK and Singapore](https://govtec.org/analysis/a2/) (2 Nov 2026): Bangladesh has promised every citizen an e-health card by 2028, linked to a national health database, and has doubled its health budget. Other countries show that the card is the easy part. Linking records, getting…
 
 ## Latest news
+- [Bangladesh Bank says banks must repay customers who lose money through flaws in their own systems, as 13 of 14 attacked institutions had servers down](https://govtec.org/news/n354/) (22–24 Dec 2026)
+- [Senegal picks health, education, agriculture, justice and social protection as the first sectors to build services on its digital public infrastructure](https://govtec.org/news/n355/) (23–26 Dec 2026)
 - [Bangladesh Bank names 14 institutions hit by cyberattacks as the cyber agency traces the first breach to 30 November](https://govtec.org/news/n353/) (22–25 Dec 2026)
 - [Morocco readies remote renewal of its electronic ID card and asks India for help with UPI and Aadhaar](https://govtec.org/news/n351/) (22–24 Dec 2026)
 - [India’s 30% cap on any one UPI app is due on 31 December, with no word yet from NPCI and reports of another delay](https://govtec.org/news/n352/) (1–16 Dec 2026)
@@ -54,5 +56,3 @@ Updated 26 Dec 2026. 353 news items, 10 in-depth analyses, 51 full country profi
 - [US State Department takes some systems offline while it investigates a ‘potential security incident’](https://govtec.org/news/n328/) (17–18 Dec 2026)
 - [Germany clears a law that lets its intelligence agencies match faces against the internet, and use non-EU providers as a last resort](https://govtec.org/news/n329/) (18 Dec 2026)
 - [Hong Kong links its instant payment system to UnionPay’s QR network, letting bank customers pay abroad from their usual app](https://govtec.org/news/n330/) (14–18 Dec 2026)
-- [Pakistan approves 14 fintech operators to join Raast, as QR payments to merchants jump from 4 million to 180 million in a year](https://govtec.org/news/n331/) (15 Dec 2026)
-- [India’s digital health mission passes 98 crore health IDs and 131 crore linked records, but the link to daily care is still being built](https://govtec.org/news/n332/) (14–15 Dec 2026)
