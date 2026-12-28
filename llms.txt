@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 27 Dec 2026. 355 news items, 10 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 93 upcoming events and 110 open grants, fellowships and jobs.
+Updated 28 Dec 2026. 360 news items, 10 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 100 upcoming events and 120 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -31,6 +31,11 @@ Updated 27 Dec 2026. 355 news items, 10 in-depth analyses, 51 full country profi
 - [A health card for 200 million people: what Bangladesh can learn from India, the UK and Singapore](https://govtec.org/analysis/a2/) (2 Nov 2026): Bangladesh has promised every citizen an e-health card by 2028, linked to a national health database, and has doubled its health budget. Other countries show that the card is the easy part. Linking records, getting…
 
 ## Latest news
+- [Pakistan’s World Bank-backed digital economy project has 13.6 million PakID users but no transactions yet on its business portal](https://govtec.org/news/n356/) (23–27 Dec 2026)
+- [Most Bangladeshi banks restore digital banking after the cyberattacks, with temporary transaction caps; bKash and Nagad fully back](https://govtec.org/news/n358/) (24–28 Dec 2026)
+- [Bangladesh plans a Tk 470 crore pilot of e-health cards for 1.64 crore people in six districts, but sends it back to look for foreign loans](https://govtec.org/news/n357/) (8–27 Dec 2026)
+- [Sri Lanka plans a first version of its digital ID with Infosys in early 2027, starting with government employees and 16-year-olds](https://govtec.org/news/n360/) (27 Dec 2026)
+- [Nepalis to pay 3.5 million Indian merchants by QR code from their own bank apps, with Fonepay aiming for a 1 January start](https://govtec.org/news/n359/) (26 Dec 2026)
 - [Bangladesh Bank says banks must repay customers who lose money through flaws in their own systems, as 13 of 14 attacked institutions had servers down](https://govtec.org/news/n354/) (22–24 Dec 2026)
 - [Senegal picks health, education, agriculture, justice and social protection as the first sectors to build services on its digital public infrastructure](https://govtec.org/news/n355/) (23–26 Dec 2026)
 - [Bangladesh Bank names 14 institutions hit by cyberattacks as the cyber agency traces the first breach to 30 November](https://govtec.org/news/n353/) (22–25 Dec 2026)
@@ -51,8 +56,3 @@ Updated 27 Dec 2026. 355 news items, 10 in-depth analyses, 51 full country profi
 - [India’s Aadhaar app reaches 8.5 crore downloads, with more than 1 crore mobile number updates done on the phone](https://govtec.org/news/n336/) (16 Dec 2026)
 - [Ethiopia’s telebirr adds a Mastercard virtual card for online payments abroad and lets foreign visitors pay at local QR codes](https://govtec.org/news/n337/) (15–18 Dec 2026)
 - [Sri Lanka’s central bank and digital economy ministry discuss using LankaQR payment data to lend to small businesses](https://govtec.org/news/n338/) (17–18 Dec 2026)
-- [Bangladesh approves Tk 5,742 crore for three ‘NextGen’ education projects, including an AI-assisted learning system for primary schools](https://govtec.org/news/n339/) (15–16 Dec 2026)
-- [Alberta says about 350,000 people may be affected after hackers took real personal data from a government test system](https://govtec.org/news/n327/) (12–19 Dec 2026)
-- [US State Department takes some systems offline while it investigates a ‘potential security incident’](https://govtec.org/news/n328/) (17–18 Dec 2026)
-- [Germany clears a law that lets its intelligence agencies match faces against the internet, and use non-EU providers as a last resort](https://govtec.org/news/n329/) (18 Dec 2026)
-- [Hong Kong links its instant payment system to UnionPay’s QR network, letting bank customers pay abroad from their usual app](https://govtec.org/news/n330/) (14–18 Dec 2026)
