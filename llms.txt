@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 28 Dec 2026. 360 news items, 10 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 100 upcoming events and 120 open grants, fellowships and jobs.
+Updated 29 Dec 2026. 365 news items, 10 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 107 upcoming events and 131 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -31,6 +31,11 @@ Updated 28 Dec 2026. 360 news items, 10 in-depth analyses, 51 full country profi
 - [A health card for 200 million people: what Bangladesh can learn from India, the UK and Singapore](https://govtec.org/analysis/a2/) (2 Nov 2026): Bangladesh has promised every citizen an e-health card by 2028, linked to a national health database, and has doubled its health budget. Other countries show that the card is the easy part. Linking records, getting…
 
 ## Latest news
+- [Rajasthan takes more than 100 government websites offline after a suspected ransomware attempt on its state data centre](https://govtec.org/news/n361/) (24–27 Dec 2026)
+- [Kenya’s central bank bars payment firms from opening customer and merchant accounts on AI decisions alone](https://govtec.org/news/n362/) (Dec 2026)
+- [Fifteen data centre and cloud providers say Nigeria is ready for the central bank’s 1 January payment data localisation deadline](https://govtec.org/news/n363/) (27–28 Dec 2026)
+- [Pakistan sets up a nine-agency regulatory forum for the digital economy, with the Pakistan Digital Authority as secretariat](https://govtec.org/news/n364/) (24–28 Dec 2026)
+- [Cyberattacks took about Tk 54 crore from four Bangladeshi banks and Nagad, with Tk 20 crore recovered, preliminary figures show](https://govtec.org/news/n365/) (25 Dec 2026)
 - [Pakistan’s World Bank-backed digital economy project has 13.6 million PakID users but no transactions yet on its business portal](https://govtec.org/news/n356/) (23–27 Dec 2026)
 - [Most Bangladeshi banks restore digital banking after the cyberattacks, with temporary transaction caps; bKash and Nagad fully back](https://govtec.org/news/n358/) (24–28 Dec 2026)
 - [Bangladesh plans a Tk 470 crore pilot of e-health cards for 1.64 crore people in six districts, but sends it back to look for foreign loans](https://govtec.org/news/n357/) (8–27 Dec 2026)
@@ -51,8 +56,3 @@ Updated 28 Dec 2026. 360 news items, 10 in-depth analyses, 51 full country profi
 - [Bangladesh Bank tells lenders to keep digital banking offline until it is fully safe, as more than two dozen banks pause online services](https://govtec.org/news/n340/) (20–22 Dec 2026)
 - [Bank of Maharashtra says attackers moved ₹92.5 crore out of institutional accounts, most of it from a state rural roads scheme](https://govtec.org/news/n341/) (14–21 Dec 2026)
 - [DR Congo restarts national ID registration through a 15-year partnership with Ghana’s Margins ID Group, starting in Kinshasa](https://govtec.org/news/n342/) (19 Dec 2026)
-- [Kenya’s central bank bars payment firms from opening customer or merchant accounts on an AI decision alone](https://govtec.org/news/n343/) (14–21 Dec 2026)
-- [Kenya plans ‘Taifa One’, a single sign-on platform that joins up government systems for public servants](https://govtec.org/news/n335/) (18 Dec 2026)
-- [India’s Aadhaar app reaches 8.5 crore downloads, with more than 1 crore mobile number updates done on the phone](https://govtec.org/news/n336/) (16 Dec 2026)
-- [Ethiopia’s telebirr adds a Mastercard virtual card for online payments abroad and lets foreign visitors pay at local QR codes](https://govtec.org/news/n337/) (15–18 Dec 2026)
-- [Sri Lanka’s central bank and digital economy ministry discuss using LankaQR payment data to lend to small businesses](https://govtec.org/news/n338/) (17–18 Dec 2026)
