@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 29 Dec 2026. 365 news items, 10 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 107 upcoming events and 131 open grants, fellowships and jobs.
+Updated 30 Dec 2026. 368 news items, 10 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 113 upcoming events and 143 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -31,6 +31,9 @@ Updated 29 Dec 2026. 365 news items, 10 in-depth analyses, 51 full country profi
 - [A health card for 200 million people: what Bangladesh can learn from India, the UK and Singapore](https://govtec.org/analysis/a2/) (2 Nov 2026): Bangladesh has promised every citizen an e-health card by 2028, linked to a national health database, and has doubled its health budget. Other countries show that the card is the easy part. Linking records, getting…
 
 ## Latest news
+- [India opens consultation on a regulatory framework for AI, with comments due by 31 January 2027](https://govtec.org/news/n366/) (24 Dec 2026)
+- [Sri Lanka’s digital ID faces a Court of Appeal challenge over the Infosys contract, with a hearing set for 2 March 2027](https://govtec.org/news/n367/) (29 Dec 2026)
+- [Bangladesh launches a trade portal, a trade e-learning platform and a networking platform for women entrepreneurs](https://govtec.org/news/n368/) (29 Dec 2026)
 - [Rajasthan takes more than 100 government websites offline after a suspected ransomware attempt on its state data centre](https://govtec.org/news/n361/) (24–27 Dec 2026)
 - [Kenya’s central bank bars payment firms from opening customer and merchant accounts on AI decisions alone](https://govtec.org/news/n362/) (Dec 2026)
 - [Fifteen data centre and cloud providers say Nigeria is ready for the central bank’s 1 January payment data localisation deadline](https://govtec.org/news/n363/) (27–28 Dec 2026)
@@ -53,6 +56,3 @@ Updated 29 Dec 2026. 365 news items, 10 in-depth analyses, 51 full country profi
 - [Bangladesh's finance minister, central bank and banks agree to draw up a joint cyber defence plan within 10 days](https://govtec.org/news/n345/) (21–22 Dec 2026)
 - [India and Canada start work on linking UPI with Canada's payment system, says India's commerce minister](https://govtec.org/news/n346/) (18–19 Dec 2026)
 - [India's child rights commission proposes age bands and safe defaults for children on social media and gaming platforms](https://govtec.org/news/n347/) (19 Dec 2026)
-- [Bangladesh Bank tells lenders to keep digital banking offline until it is fully safe, as more than two dozen banks pause online services](https://govtec.org/news/n340/) (20–22 Dec 2026)
-- [Bank of Maharashtra says attackers moved ₹92.5 crore out of institutional accounts, most of it from a state rural roads scheme](https://govtec.org/news/n341/) (14–21 Dec 2026)
-- [DR Congo restarts national ID registration through a 15-year partnership with Ghana’s Margins ID Group, starting in Kinshasa](https://govtec.org/news/n342/) (19 Dec 2026)
