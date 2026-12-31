@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url><loc>https://govtec.org/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://govtec.org/news/n369/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://govtec.org/news/n370/</loc><lastmod>2026-12-29</lastmod></url>
-<url><loc>https://govtec.org/news/n371/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://govtec.org/news/n372/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://govtec.org/news/n369/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://govtec.org/img/n369.webp</image:loc></image:image></url>
+<url><loc>https://govtec.org/news/n370/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://govtec.org/img/n370.webp</image:loc></image:image></url>
+<url><loc>https://govtec.org/news/n371/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://govtec.org/img/n371.webp</image:loc></image:image></url>
+<url><loc>https://govtec.org/news/n372/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://govtec.org/img/n372.webp</image:loc></image:image></url>
 <url><loc>https://govtec.org/news/n366/</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://govtec.org/img/n366.webp</image:loc></image:image></url>
 <url><loc>https://govtec.org/news/n367/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://govtec.org/img/n367.webp</image:loc></image:image></url>
 <url><loc>https://govtec.org/news/n368/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://govtec.org/img/n368.webp</image:loc></image:image></url>
