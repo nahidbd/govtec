@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url><loc>https://govtec.org/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://govtec.org/news/n373/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://govtec.org/news/n374/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://govtec.org/news/n375/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://govtec.org/news/n376/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://govtec.org/news/n377/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://govtec.org/news/n378/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://govtec.org/news/n373/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://govtec.org/img/n373.webp</image:loc></image:image></url>
+<url><loc>https://govtec.org/news/n374/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://govtec.org/img/n374.webp</image:loc></image:image></url>
+<url><loc>https://govtec.org/news/n375/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://govtec.org/img/n375.webp</image:loc></image:image></url>
+<url><loc>https://govtec.org/news/n376/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://govtec.org/img/n376.webp</image:loc></image:image></url>
+<url><loc>https://govtec.org/news/n377/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://govtec.org/img/n377.webp</image:loc></image:image></url>
+<url><loc>https://govtec.org/news/n378/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://govtec.org/img/n378.webp</image:loc></image:image></url>
 <url><loc>https://govtec.org/news/n369/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://govtec.org/img/n369.webp</image:loc></image:image></url>
 <url><loc>https://govtec.org/news/n370/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://govtec.org/img/n370.webp</image:loc></image:image></url>
 <url><loc>https://govtec.org/news/n371/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://govtec.org/img/n371.webp</image:loc></image:image></url>
