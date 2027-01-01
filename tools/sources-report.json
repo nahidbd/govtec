@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-05",
- "total": 160,
- "ok": 110,
- "blocked": 44,
- "broken": 6,
+ "checked": "2027-01-01",
+ "total": 173,
+ "ok": 115,
+ "blocked": 50,
+ "broken": 8,
  "problems": [
   {
    "name": "UNDP Digital",
@@ -11,6 +11,13 @@
    "status": "blocked",
    "code": 403,
    "final": "https://www.undp.org/digital"
+  },
+  {
+   "name": "UNCTAD (digital economy and e-commerce)",
+   "url": "https://unctad.org/topic/ecommerce-and-digital-economy",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://unctad.org/topic/ecommerce-and-digital-economy"
   },
   {
    "name": "UNHCR (digital identity and inclusion)",
@@ -39,6 +46,13 @@
    "status": "broken",
    "code": 307,
    "final": "https://asean.org/"
+  },
+  {
+   "name": "Smart Africa",
+   "url": "https://smartafrica.org/",
+   "status": "broken",
+   "code": 0,
+   "error": "CERT_HAS_EXPIRED"
   },
   {
    "name": "African Development Bank",
@@ -104,18 +118,25 @@
    "final": "https://www.opengovpartnership.org/"
   },
   {
+   "name": "Internet Society",
+   "url": "https://www.internetsociety.org/",
+   "status": "broken",
+   "code": 504,
+   "final": "https://www.internetsociety.org/"
+  },
+  {
    "name": "Global Forum on Cyber Expertise",
    "url": "https://thegfce.org/",
    "status": "broken",
    "code": 0,
-   "error": "ECONNREFUSED"
+   "error": "ENOTFOUND"
   },
   {
    "name": "StEP Initiative (e-waste)",
    "url": "https://www.step-initiative.org/",
    "status": "broken",
-   "code": 0,
-   "error": "UND_ERR_SOCKET"
+   "code": 520,
+   "final": "https://www.step-initiative.org/"
   },
   {
    "name": "GSMA (incl. mobile money)",
@@ -174,13 +195,6 @@
    "final": "https://www.economist.com/"
   },
   {
-   "name": "Bloomberg",
-   "url": "https://www.bloomberg.com/",
-   "status": "blocked",
-   "code": 403,
-   "final": "https://www.bloomberg.com/"
-  },
-  {
    "name": "Devex",
    "url": "https://www.devex.com/",
    "status": "blocked",
@@ -188,11 +202,39 @@
    "final": "https://www.devex.com/"
   },
   {
+   "name": "Dhaka Tribune",
+   "url": "https://www.dhakatribune.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.dhakatribune.com/"
+  },
+  {
+   "name": "Capital FM Kenya",
+   "url": "https://capitalfm.africa/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://capitalfm.africa/"
+  },
+  {
    "name": "OpenGov Asia",
    "url": "https://opengovasia.com/",
    "status": "blocked",
    "code": 403,
    "final": "https://opengovasia.com/"
+  },
+  {
+   "name": "Global Government Forum",
+   "url": "https://www.globalgovernmentforum.com/",
+   "status": "broken",
+   "code": 520,
+   "final": "https://www.globalgovernmentforum.com/"
+  },
+  {
+   "name": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.bleepingcomputer.com/"
   },
   {
    "name": "The Financial Express",
@@ -258,6 +300,13 @@
    "final": "https://techpoint.africa/"
   },
   {
+   "name": "The New Times (Rwanda)",
+   "url": "https://www.newtimes.co.rw/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.newtimes.co.rw/"
+  },
+  {
    "name": "Daily Monitor",
    "url": "https://www.monitor.co.ug/",
    "status": "blocked",
@@ -286,6 +335,13 @@
    "final": "https://www.rapporteur.com/"
   },
   {
+   "name": "Politico Europe",
+   "url": "https://www.politico.eu/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.politico.eu/"
+  },
+  {
    "name": "Computer Weekly",
    "url": "https://www.computerweekly.com/",
    "status": "blocked",
@@ -293,11 +349,11 @@
    "final": "https://www.computerweekly.com/"
   },
   {
-   "name": "UN E-Government Knowledgebase (EGDI)",
-   "url": "https://publicadministration.un.org/egovkb/en-us/Data/Compare-Countries",
-   "status": "broken",
-   "code": 0,
-   "error": "HPE_INVALID_HEADER_TOKEN"
+   "name": "UNCTAD Cyberlaw Tracker",
+   "url": "https://unctad.org/topic/ecommerce-and-digital-economy/ecommerce-law-reform/summary-adoption-e-commerce-legislation-worldwide",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://unctad.org/topic/ecommerce-and-digital-economy/ecommerce-law-reform/summary-adoption-e-commerce-legislation-worldwide"
   },
   {
    "name": "IMF Financial Access Survey",
@@ -376,7 +432,7 @@
    "url": "https://www.itu.int/",
    "status": "ok",
    "code": 200,
-   "final": "https://www.itu.int/"
+   "final": "https://www.itu.int/en/Pages/default.aspx"
   },
   {
    "name": "UNICEF",
@@ -409,8 +465,8 @@
   {
    "name": "UNCTAD (digital economy and e-commerce)",
    "url": "https://unctad.org/topic/ecommerce-and-digital-economy",
-   "status": "ok",
-   "code": 200,
+   "status": "blocked",
+   "code": 403,
    "final": "https://unctad.org/topic/ecommerce-and-digital-economy"
   },
   {
@@ -514,9 +570,9 @@
   {
    "name": "Smart Africa",
    "url": "https://smartafrica.org/",
-   "status": "ok",
-   "code": 200,
-   "final": "https://smartafrica.org/"
+   "status": "broken",
+   "code": 0,
+   "error": "CERT_HAS_EXPIRED"
   },
   {
    "name": "African Development Bank",
@@ -571,7 +627,7 @@
    "name": "EUR-Lex (EU law)",
    "url": "https://eur-lex.europa.eu/",
    "status": "ok",
-   "code": 202,
+   "code": 200,
    "final": "https://eur-lex.europa.eu/"
   },
   {
@@ -689,8 +745,8 @@
   {
    "name": "Internet Society",
    "url": "https://www.internetsociety.org/",
-   "status": "ok",
-   "code": 200,
+   "status": "broken",
+   "code": 504,
    "final": "https://www.internetsociety.org/"
   },
   {
@@ -719,7 +775,7 @@
    "url": "https://thegfce.org/",
    "status": "broken",
    "code": 0,
-   "error": "ECONNREFUSED"
+   "error": "ENOTFOUND"
   },
   {
    "name": "CyberPeace Institute",
@@ -760,8 +816,8 @@
    "name": "StEP Initiative (e-waste)",
    "url": "https://www.step-initiative.org/",
    "status": "broken",
-   "code": 0,
-   "error": "UND_ERR_SOCKET"
+   "code": 520,
+   "final": "https://www.step-initiative.org/"
   },
   {
    "name": "GSMA (incl. mobile money)",
@@ -885,8 +941,8 @@
   {
    "name": "Bloomberg",
    "url": "https://www.bloomberg.com/",
-   "status": "blocked",
-   "code": 403,
+   "status": "ok",
+   "code": 200,
    "final": "https://www.bloomberg.com/"
   },
   {
@@ -909,6 +965,55 @@
    "status": "ok",
    "code": 200,
    "final": "https://www.biometricupdate.com/"
+  },
+  {
+   "name": "Kenyans.co.ke",
+   "url": "https://www.kenyans.co.ke/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.kenyans.co.ke/"
+  },
+  {
+   "name": "TechTrendsKE",
+   "url": "https://techtrendske.co.ke/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://techtrendske.co.ke/"
+  },
+  {
+   "name": "Dhaka Tribune",
+   "url": "https://www.dhakatribune.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.dhakatribune.com/"
+  },
+  {
+   "name": "Reserve Bank of India",
+   "url": "https://www.rbi.org.in/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.rbi.org.in/"
+  },
+  {
+   "name": "Citizen Digital",
+   "url": "https://www.citizen.digital/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://citizen.digital/"
+  },
+  {
+   "name": "Capital FM Kenya",
+   "url": "https://capitalfm.africa/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://capitalfm.africa/"
+  },
+  {
+   "name": "Inc42",
+   "url": "https://inc42.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://inc42.com/"
   },
   {
    "name": "ID Tech Wire",
@@ -955,8 +1060,8 @@
   {
    "name": "Global Government Forum",
    "url": "https://www.globalgovernmentforum.com/",
-   "status": "ok",
-   "code": 200,
+   "status": "broken",
+   "code": 520,
    "final": "https://www.globalgovernmentforum.com/"
   },
   {
@@ -979,6 +1084,41 @@
    "status": "ok",
    "code": 200,
    "final": "https://www.thedailystar.net/"
+  },
+  {
+   "name": "Nairametrics",
+   "url": "https://nairametrics.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://nairametrics.com/"
+  },
+  {
+   "name": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.bleepingcomputer.com/"
+  },
+  {
+   "name": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.helpnetsecurity.com/"
+  },
+  {
+   "name": "ETV Bharat",
+   "url": "https://www.etvbharat.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.etvbharat.com/"
+  },
+  {
+   "name": "The Rio Times",
+   "url": "https://www.riotimesonline.com/",
+   "status": "ok",
+   "code": 200,
+   "final": "https://www.riotimesonline.com/"
   },
   {
    "name": "The Business Standard",
@@ -1114,6 +1254,13 @@
    "final": "https://techafricanews.com/"
   },
   {
+   "name": "The New Times (Rwanda)",
+   "url": "https://www.newtimes.co.rw/",
+   "status": "blocked",
+   "code": 403,
+   "final": "https://www.newtimes.co.rw/"
+  },
+  {
    "name": "Ecofin Agency",
    "url": "https://www.ecofinagency.com/",
    "status": "ok",
@@ -1214,8 +1361,8 @@
   {
    "name": "Politico Europe",
    "url": "https://www.politico.eu/",
-   "status": "ok",
-   "code": 200,
+   "status": "blocked",
+   "code": 403,
    "final": "https://www.politico.eu/"
   },
   {
@@ -1228,9 +1375,9 @@
   {
    "name": "UN E-Government Knowledgebase (EGDI)",
    "url": "https://publicadministration.un.org/egovkb/en-us/Data/Compare-Countries",
-   "status": "broken",
-   "code": 0,
-   "error": "HPE_INVALID_HEADER_TOKEN"
+   "status": "ok",
+   "code": 200,
+   "final": "https://maintenance.un.org/"
   },
   {
    "name": "World Bank GovTech Maturity Index",
@@ -1263,8 +1410,8 @@
   {
    "name": "UNCTAD Cyberlaw Tracker",
    "url": "https://unctad.org/topic/ecommerce-and-digital-economy/ecommerce-law-reform/summary-adoption-e-commerce-legislation-worldwide",
-   "status": "ok",
-   "code": 200,
+   "status": "blocked",
+   "code": 403,
    "final": "https://unctad.org/topic/ecommerce-and-digital-economy/ecommerce-law-reform/summary-adoption-e-commerce-legislation-worldwide"
   },
   {

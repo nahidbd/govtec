@@ -1059,7 +1059,7 @@ const SOURCE_GROUPS = {
   jobs:'Jobs and opportunities',
   funding:'Funders and grant programmes'
 };
-const SOURCES_CHECKED = '2026-12-05';
+const SOURCES_CHECKED = '2027-01-01';
 const SOURCES = [
   // Tier 1 · Official: global
   {name:'UN DESA (E-Government Survey)', url:'https://publicadministration.desa.un.org/', group:'official', region:'Global', sectors:['Government']},
