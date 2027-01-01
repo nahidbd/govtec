@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 31 Dec 2026. 372 news items, 10 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 118 upcoming events and 148 open grants, fellowships and jobs.
+Updated 1 Jan 2027. 378 news items, 10 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 126 upcoming events and 134 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -31,6 +31,12 @@ Updated 31 Dec 2026. 372 news items, 10 in-depth analyses, 51 full country profi
 - [A health card for 200 million people: what Bangladesh can learn from India, the UK and Singapore](https://govtec.org/analysis/a2/) (2 Nov 2026): Bangladesh has promised every citizen an e-health card by 2028, linked to a national health database, and has doubled its health budget. Other countries show that the card is the easy part. Linking records, getting…
 
 ## Latest news
+- [Nigeria’s central bank gives banks and payment firms until 30 September 2027 to keep payment data in the country](https://govtec.org/news/n373/) (31 Dec 2026)
+- [India’s NPCI gives UPI apps until December 2027 to meet the 30% market-share cap, the third extension](https://govtec.org/news/n374/) (31 Dec 2026)
+- [India starts SIM binding for messaging apps and an RBI-backed compensation scheme for digital fraud victims on 1 January 2027](https://govtec.org/news/n375/) (1 Jan 2027)
+- [Sri Lanka’s data protection law starts to bind government and companies on 1 January 2027](https://govtec.org/news/n376/) (1 Jan 2027)
+- [Pakistan’s mobile wallets partly restored after two days of disruption; cause still not confirmed](https://govtec.org/news/n377/) (30–31 Dec 2026)
+- [Nepal’s farmer registry has 2.7 million households but has issued no farmer cards after seven years](https://govtec.org/news/n378/) (27 Dec 2026)
 - [Pakistan’s mobile wallets and digital banking are disrupted as the prime minister sets up a cybersecurity task force](https://govtec.org/news/n369/) (29–30 Dec 2026)
 - [Pakistan orders banks, telecom operators and agencies to offer face and iris checks by 31 January 2027](https://govtec.org/news/n370/) (28–29 Dec 2026)
 - [Bangladesh’s Election Commission restores online national ID services after a 13-day suspension](https://govtec.org/news/n371/) (30 Dec 2026)
@@ -50,9 +56,3 @@ Updated 31 Dec 2026. 372 news items, 10 in-depth analyses, 51 full country profi
 - [Nepalis to pay 3.5 million Indian merchants by QR code from their own bank apps, with Fonepay aiming for a 1 January start](https://govtec.org/news/n359/) (26 Dec 2026)
 - [Bangladesh Bank says banks must repay customers who lose money through flaws in their own systems, as 13 of 14 attacked institutions had servers down](https://govtec.org/news/n354/) (22–24 Dec 2026)
 - [Senegal picks health, education, agriculture, justice and social protection as the first sectors to build services on its digital public infrastructure](https://govtec.org/news/n355/) (23–26 Dec 2026)
-- [Bangladesh Bank names 14 institutions hit by cyberattacks as the cyber agency traces the first breach to 30 November](https://govtec.org/news/n353/) (22–25 Dec 2026)
-- [Morocco readies remote renewal of its electronic ID card and asks India for help with UPI and Aadhaar](https://govtec.org/news/n351/) (22–24 Dec 2026)
-- [India’s 30% cap on any one UPI app is due on 31 December, with no word yet from NPCI and reports of another delay](https://govtec.org/news/n352/) (1–16 Dec 2026)
-- [Zimbabwe says citizens will get a digital national ID in 2027, starting in Harare and Bulawayo](https://govtec.org/news/n348/) (9–23 Dec 2026)
-- [Bangladesh wants to cut its dependence on India for internet bandwidth under a new telecom policy](https://govtec.org/news/n349/) (21–22 Dec 2026)
-- [Nigeria’s central bank keeps the 1 January deadline for storing payment data in the country after inspecting Lagos data centres](https://govtec.org/news/n350/) (22–23 Dec 2026)
