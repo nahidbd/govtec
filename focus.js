@@ -19,6 +19,1375 @@
 (function(){
 const MONTHS = [
 {
+ "key": "2027-01",
+ "label": "January 2027",
+ "published": "1 Jan 2027",
+ "country": {
+  "id": "afghanistan",
+  "name": "Afghanistan",
+  "iso2": "af",
+  "region": "Asia-Pacific",
+  "capital": "Kabul",
+  "lat": 34.5553,
+  "lon": 69.2075,
+  "bbox": [
+   60.5,
+   29.4,
+   74.9,
+   38.5
+  ],
+  "standfirst": "Afghanistan rose 16 places in the 2026 UN E-Government Survey, to 172nd of 194, and has issued 18.3 million electronic ID cards. Yet in September 2025 the Taliban-run de facto authorities switched off internet and phone networks nationwide for 48 hours, and a strong 2026 harvest has not stopped 19.2 million people from facing acute food insecurity this winter. This month GovTec looks at how Afghanistan’s digital services are growing while the network stays under tight control, and how digital tools are used to track crops and target food aid.",
+  "facts": [
+   [
+    "Official name",
+    "Islamic Emirate of Afghanistan (name used by the Taliban-run de facto authorities; the UN refers to them as the de facto authorities)"
+   ],
+   [
+    "Capital",
+    "Kabul"
+   ],
+   [
+    "Coordinates of capital",
+    "34.56° N, 69.21° E"
+   ],
+   [
+    "Region",
+    "South/Central Asia, landlocked"
+   ],
+   [
+    "Land borders",
+    "Pakistan 2,670 km, Tajikistan 1,357 km, Iran 921 km, Turkmenistan 804 km, Uzbekistan 144 km, China 91 km (total 5,987 km) [47]"
+   ],
+   [
+    "Area",
+    "652,230 km² [47]"
+   ],
+   [
+    "Population",
+    "43.8 million (2025, UN World Population Prospects 2024) [45]; 45.4 million (Oct 2026, DataReportal) [5]; 36.4 million (1404 solar year estimate of the de facto statistics authority, which says no census has been held since 1979) [46]"
+   ],
+   [
+    "Official languages",
+    "Pashto and Dari"
+   ],
+   [
+    "Currency",
+    "Afghani (AFN)"
+   ],
+   [
+    "Time zone",
+    "Afghanistan Time, UTC+4:30 (no daylight saving)"
+   ],
+   [
+    "Internet domain · calling code",
+    ".af · +93"
+   ],
+   [
+    "Governing authority",
+    "Taliban-run de facto authorities since August 2021; Russia became the first country to formally recognise them on 3 July 2025 [44]"
+   ]
+  ],
+  "factsNote": "Borders and area from CIA World Factbook data (2021). Population estimates differ widely because no census has been held since 1979 [46]. Other basic facts are general reference information.",
+  "keynums": [
+   {
+    "v": "172 of 194",
+    "l": "Afghanistan’s rank in the UN E-Government Development Index 2026 (score 0.356), up from 188th in 2024; it left the ‘low EGDI’ group",
+    "c": 1
+   },
+   {
+    "v": "11.1 million",
+    "l": "internet users in October 2026, 24.4% of the population; 34.3 million people offline",
+    "c": 5
+   },
+   {
+    "v": "30.9 million",
+    "l": "cellular mobile connections in late 2026 (68.2% of the population)",
+    "c": 5
+   },
+   {
+    "v": "18.3 million",
+    "l": "e-Tazkira electronic ID cards issued since May 2018, including 827,060 in Jan–Jun 2026 (27% to women)",
+    "c": 9
+   },
+   {
+    "v": "48 hours",
+    "l": "nationwide internet and phone shutdown, 29 Sep–1 Oct 2025; the World Bank put output losses at US$3–4 million",
+    "c": 22
+   },
+   {
+    "v": "19.2 million",
+    "l": "people (38%) projected in IPC Phase 3+ acute food insecurity for the Nov 2026–Apr 2027 lean season, despite a strong harvest",
+    "c": 24
+   }
+  ],
+  "infographic": {
+   "title": "Afghanistan’s digital state, at a glance",
+   "sub": "Services have moved online faster than the network that carries them, and the de facto authorities can switch that network off.",
+   "blocks": [
+    {
+     "type": "stats",
+     "title": "Who is connected",
+     "items": [
+      {
+       "icon": "tower",
+       "v": "30.9 m",
+       "l": "cellular mobile connections in late 2026, 68.2% of the population",
+       "c": 5
+      },
+      {
+       "icon": "wifi",
+       "v": "10 m+",
+       "l": "4G users, up from just over 2 million in 2021 (ministry figure)",
+       "c": 6
+      },
+      {
+       "icon": "id",
+       "v": "18.3 m",
+       "l": "e-Tazkira electronic ID cards issued since May 2018",
+       "c": 9
+      },
+      {
+       "icon": "shield",
+       "v": "39/100",
+       "l": "Internet Society Pulse internet resilience score",
+       "c": 8
+      }
+     ]
+    },
+    {
+     "type": "flow",
+     "title": "From blackout to a national internet exchange",
+     "steps": [
+      {
+       "icon": "alert",
+       "date": "15 Sep 2025",
+       "status": "done",
+       "label": "Fibre-optic internet cut in provinces",
+       "note": "Ordered ‘to prevent immorality’, according to the Balkh administration [20]",
+       "c": [
+        14,
+        20
+       ]
+      },
+      {
+       "icon": "wifi",
+       "date": "29 Sep–1 Oct 2025",
+       "status": "done",
+       "label": "48-hour nationwide internet and phone shutdown",
+       "note": "Traffic fell to about 1% of normal; output losses of US$3–4 million [14][22]",
+       "c": [
+        14,
+        22
+       ]
+      },
+      {
+       "icon": "phone",
+       "date": "Oct 2025",
+       "status": "done",
+       "label": "Facebook and Instagram restricted on mobile networks",
+       "note": "NetBlocks called it an ‘intentional restriction’ [19]",
+       "c": [
+        19
+       ]
+      },
+      {
+       "icon": "alert",
+       "date": "Aug 2026",
+       "status": "done",
+       "label": "Ministry halts all fibre-optic expansion and repair",
+       "note": "‘Until further notice’, with no reason given [38]",
+       "c": [
+        38
+       ]
+      },
+      {
+       "icon": "server",
+       "date": "Sep 2026",
+       "status": "done",
+       "label": "National Internet Exchange (NIXA) ready",
+       "note": "Keeps domestic traffic in the country, with firewalls and traffic-analysis tools [39]",
+       "c": [
+        39
+       ]
+      }
+     ]
+    },
+    {
+     "type": "iconArray",
+     "title": "A strong harvest, but not enough food",
+     "pct": 38,
+     "icon": "people",
+     "big": "38%",
+     "label": "of Afghans, 19.2 million people, projected in IPC Phase 3 or worse (acute food insecurity) for November 2026–April 2027",
+     "c": 24,
+     "legend": [
+      "Phase 3 or worse",
+      "Other"
+     ]
+    },
+    {
+     "type": "meters",
+     "title": "UN EGDI 2026: the three parts of Afghanistan’s score",
+     "items": [
+      {
+       "label": "Online services",
+       "pct": 46.2,
+       "text": "0.462"
+      },
+      {
+       "label": "Human capital",
+       "pct": 31,
+       "text": "0.310"
+      },
+      {
+       "label": "Telecommunications infrastructure",
+       "pct": 29.6,
+       "text": "0.296"
+      }
+     ],
+     "c": [
+      1
+     ]
+    }
+   ]
+  },
+  "charts": [
+   {
+    "title": "Afghanistan’s UN E-Government rank, 2016–2026",
+    "sub": "Rank among countries assessed (194 countries in 2026); a lower number is better",
+    "type": "bar",
+    "fmt": "int",
+    "rows": [
+     [
+      "2016",
+      171
+     ],
+     [
+      "2018",
+      177
+     ],
+     [
+      "2020",
+      169
+     ],
+     [
+      "2022",
+      184
+     ],
+     [
+      "2024",
+      188
+     ],
+     [
+      "2026",
+      172,
+      "hl"
+     ]
+    ],
+    "c": [
+     4,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "title": "Individuals using the internet in Afghanistan, 2016–2024",
+    "sub": "% of population (ITU data via World Bank); DataReportal estimates 24.4% for October 2026",
+    "type": "bar",
+    "fmt": "dec",
+    "rows": [
+     [
+      "2016",
+      11
+     ],
+     [
+      "2018",
+      16.8
+     ],
+     [
+      "2020",
+      17.1
+     ],
+     [
+      "2022",
+      15.9
+     ],
+     [
+      "2024",
+      16.1,
+      "hl"
+     ]
+    ],
+    "c": [
+     8,
+     5
+    ]
+   },
+   {
+    "title": "Afghanistan’s wheat harvest against need",
+    "sub": "Million tonnes (figures of the de facto agriculture ministry)",
+    "type": "bar",
+    "fmt": "dec",
+    "rows": [
+     [
+      "2025",
+      4.54
+     ],
+     [
+      "2026",
+      5.15,
+      "hl"
+     ],
+     [
+      "2026 need",
+      7.09
+     ]
+    ],
+    "c": [
+     26
+    ]
+   }
+  ],
+  "body": [
+   {
+    "h": "How far has Afghanistan’s e-government come?",
+    "p": [
+     "A long way in two years: it made one of the largest moves in the 2026 UN E-Government Survey. Afghanistan rose from 188th in 2024 (score 0.208) to 172nd of 194 (score 0.356), and it was the only Asian country to leave the lowest EGDI group [2][1]. The score is the highest in the series since 2016, when Afghanistan ranked 171st with 0.231, although the rank is still below the 169th place it held in 2020 [4].",
+     "The gains are uneven. Afghanistan’s online services sub-index (0.462) is well ahead of its telecommunications infrastructure (0.296) and human capital (0.310) scores [1], so the services on offer have moved ahead of the networks and skills needed to use them.",
+     "The same period brought the country’s first nationwide internet and phone shutdown. From 29 September to 1 October 2025 the Taliban-run de facto authorities cut connectivity to about 1% of normal levels, after cutting fibre-optic internet in provinces from 15 September [18][14][16]. These authorities have governed Afghanistan since August 2021; in July 2025 Russia became the first country to formally recognise them [44]."
+    ]
+   },
+   {
+    "h": "Who is online, and who controls the network?",
+    "p": [
+     "About a quarter of Afghans use the internet. DataReportal counts 11.1 million internet users (24.4% of the population) and 30.9 million cellular connections in late 2026, leaving 34.3 million people offline [5]. The ministry of communications says 4G users passed 10 million, up from just over 2 million in 2021, and cites about 32 million active SIM cards [6]. ITU data put internet use at 16.1% of the population in 2024, up from 11.0% in 2016 [8].",
+     "The network is still growing. The de facto administration reported 851 km of fibre laid and about 350 new telecom antennas in the 1447 lunar year [10], and the regulator ATRA imposed its second retail price cap in four years, cutting mobile data prices by 15 afghanis per GB and voice rates by more than 36% [7].",
+     "Control has grown alongside access. In September 2026 the ministry said a National Internet Exchange (NIXA), with firewalls and traffic-analysis tools, was ready to keep domestic traffic inside the country, describing it as a step towards ‘digital sovereignty’ [39]. A month earlier it had ordered telecom companies to halt fibre-optic expansion, repair and relocation work ‘until further notice’, giving no reason [38]. Starlink terminals are banned: two were seized in Khost in July 2026 and three people handed to police [37]. Internet Society’s Pulse rates Afghanistan’s internet resilience at 39 out of 100 and its Global Cybersecurity Index score at 18 out of 100 [8]."
+    ]
+   },
+   {
+    "h": "What did the 2025 internet shutdown cost?",
+    "p": [
+     "The World Bank estimated output losses of about US$2 million a day, or US$3–4 million in total, and said the blackout reinforced the cash-based nature of the economy [22]. Cloudflare saw national web and DNS traffic fall to zero at around 17:00 local time on 29 September 2025 [14].",
+     "The wider costs were human. UNAMA’s human rights service found that banks closed, money transfers stopped, biometric registration and cash distribution for returnees stalled, and health workers reported deaths that could have been prevented [16]. UN Women reported that NGOs halted humanitarian operations and that women could not reach emergency cash aid during the blackout [21].",
+     "Restrictions did not end when the networks came back. About a week later NetBlocks reported an ‘intentional restriction’ of Facebook and Instagram on mobile networks [19]. Access Now and the #KeepItOn coalition counted the blackout as the fifth shutdown in Afghanistan since 2021 [17]."
+    ]
+   },
+   {
+    "h": "How many Afghans have a digital ID?",
+    "p": [
+     "Nearly 18.3 million people had received the e-Tazkira electronic ID card by October 2026, including 827,060 in the first half of 2026: 600,546 men and 226,514 women [9]. Cards are issued at 87 distribution centres and at an Asan Khedmat centre in Abu Dhabi, and cost AFN 500. According to IOM, women need a male guardian’s authorisation to obtain the ID [9].",
+     "Other services are moving online. The de facto authorities report moving passport registration online, digitising work permits and handling about 214,000 ID corrections online in the 1447 lunar year [10]. Herat launched electronic work permits, with online application, document upload and tracking, in February 2026 [41].",
+     "Returnees are the largest gap. More than 6 million Afghans have come back from Pakistan and Iran since September 2023, and UNHCR, FAO, UNDP and UNICEF are launching an initiative to issue up to 1.5 million civil documents over three years [48]."
+    ]
+   },
+   {
+    "h": "Is Afghanistan moving from cash to digital payments?",
+    "p": [
+     "Slowly, and largely through aid programmes. In January 2026 Da Afghanistan Bank (DAB) began implementing a strategy for expanding electronic payments, approved by the Prime Minister’s Office, together with a decree from the Taliban leader on collecting revenue through digital systems [12]. UNDP notes DAB’s National Digitalization Strategy 2025–2029, which aims to widen formal financial services for women and rural people [36].",
+     "In the 1446 lunar year, to June 2025, DAB licensed further e-money and payment institutions and gave three banks branchless-banking licences [13]. Its September 2024 list shows six licensed e-money institutions, from M-Paisa (2013) to HesabPay (2023) and Aurum Pay (2024) [11].",
+     "HesabPay reports more than 1 million users and says it has carried over US$35 million in UNHCR aid to 625,000 returnees [34]. WFP has used it since 2023 and has 49,000 account holders on it, including 20,600 women in its Mother and Child Benefit Programme [28]. The wider system remains fragile: the World Bank found that point-of-sale coverage fell 12% in a year and that interoperability between banks had not been fully restored [22]."
+    ]
+   },
+   {
+    "h": "Why does agriculture matter so much to Afghanistan?",
+    "p": [
+     "Because most Afghans live from it. Agriculture is the main source of food, jobs and income for 80% of Afghans [33], employs 46% of the workforce and accounts for 95% of water withdrawals [23].",
+     "A strong 2026 harvest drove nearly all of the year’s 3% economic growth, but output per person fell 3.3% and casual labourers’ wages bought 27% less wheat flour [23]. The de facto agriculture ministry reports a wheat harvest of 5.15 million tonnes, up 13.4%, against needs of 7.09 million tonnes [26], and FAO forecasts cereal imports of 4.6 million tonnes for 2026/27 [25].",
+     "Better harvests have not brought food security. FAO and WFP project 19.2 million people, 38% of the population, in IPC Phase 3 or worse for November 2026 to April 2027, with about 5 million in Phase 4 [24]."
+    ]
+   },
+   {
+    "h": "How are farmers and food security using digital tools?",
+    "p": [
+     "Mostly through UN agencies rather than the de facto agriculture ministry. FAO’s GIEWS monitors crops from satellites, using the Agricultural Stress Index, vegetation health and precipitation indicators [25]. Seasonal monitors combine CHIRPS-GEFS rainfall forecasts, ECMWF outlooks and snow-water data; in April 2026 they found record-low snow water volume in three north-eastern basins [32].",
+     "FAO’s DIEM system surveys farming households by phone and face to face, and estimated that 1.73 million agricultural households needed emergency support in late 2025 [30]. WFP’s AF-PULSE combines climate, market and nutrition data into hotspot alerts; its early-warning analysis guided aid to more than 2 million people in late 2025, and the full platform is still in development [29]. OCHA’s anticipatory action framework for spring drought targets Balkh, Faryab, Jawzjan, Sar-e-Pul and Badghis [31].",
+     "Digital payments are reaching markets too. In Kabul, UNCDF and UNDP are moving merchants onto HesabPay wallets, QR codes and digital loan repayment; one shopkeeper who had been robbed three times while carrying cash said a transaction now takes ‘less than 10 seconds’ [35]."
+    ]
+   },
+   {
+    "h": "What is happening with water and regional links?",
+    "p": [
+     "The largest project is the 285-km Qosh Tepa canal, designed to irrigate about 550,000 ha in Balkh, Jowzjan and Faryab, whose second phase was 99% complete in November 2026 [27]. The de facto authorities say diversion from the Amu Darya will begin soon, while Uzbekistan’s water minister says withdrawals will not begin before 2030 [27]. The World Bank says Afghanistan has lost about 4.9 billion m³ of freshwater reserves a year since 2003 [23].",
+     "Regionally, Kabul and Ashgabat set up a committee in August 2026 to advance TAPI, the TAP power line, and railway and fibre-optic projects [42]. Deputy prime minister Abdul Ghani Baradar has said Afghanistan could become a data transit corridor between South and Central Asia [40]. A gravel road through the Wakhan Corridor opened on 4 October 2026, but it ends at a closed Chinese border [43]."
+    ]
+   }
+  ],
+  "policy": {
+   "rows": [
+    [
+     "Strategy for expanding electronic payments (approved by the Prime Minister’s Office) and decree on digital revenue collection",
+     "2026",
+     "Moves government revenue collection and payments from cash to electronic channels; DAB drew up an action plan with e-money and payment institutions [12]",
+     "Being implemented"
+    ],
+    [
+     "DAB National Digitalization Strategy 2025–2029",
+     "2025",
+     "Aims to expand formal financial services, especially for women and rural people, and reduce cash use [36]",
+     "Adopted (implementation unclear)"
+    ],
+    [
+     "Licensing of electronic money institutions (DAB)",
+     "2013",
+     "Six e-money institutions licensed by Sep 2024, from M-Paisa and M-Hawala (2013) to HesabPay (2023) and Aurum Pay (2024) [11]",
+     "In force"
+    ],
+    [
+     "Fibre-optic internet ban (order attributed to the Taliban leader)",
+     "2025",
+     "Cut fibre internet in up to 15 provinces from 15 Sep 2025 ‘to prevent immorality’, followed by a 48-hour nationwide shutdown [14][20]",
+     "Lifted Oct 2025; fibre work halted by ministry order Aug 2026 [38]"
+    ],
+    [
+     "Ban on Starlink use",
+     "2026",
+     "Provincial officials say Starlink devices are prohibited under the laws and directives of the de facto authorities; violators face legal action [37]",
+     "Enforced"
+    ],
+    [
+     "ATRA retail price cap (second in four years)",
+     "2026",
+     "Cuts mobile data by 15 afghanis per GB and voice rates by over 36% [7]",
+     "In force"
+    ]
+   ]
+  },
+  "implementation": {
+   "rows": [
+    [
+     "e-Tazkira electronic ID coverage",
+     "Ongoing (since May 2018)",
+     "on track",
+     "18.3 million cards issued; 827,060 in Jan–Jun 2026, 27% to women [9]"
+    ],
+    [
+     "UN legal identity initiative for returnees: up to 1.5 million civil documents",
+     "2026–2029",
+     "not started",
+     "Launch announced by UNHCR in June 2026 with FAO, UNDP and UNICEF [48]"
+    ],
+    [
+     "National Internet Exchange of Afghanistan (NIXA)",
+     "Sep 2026",
+     "done",
+     "Ministry said it was ready to begin operations; cost about AFN 10 million [39]"
+    ],
+    [
+     "Fibre-optic network expansion",
+     "1447 lunar year",
+     "delayed",
+     "851 km laid [10], then all expansion and repair work halted ‘until further notice’ in Aug 2026 [38]"
+    ],
+    [
+     "Electronic work permits",
+     "Feb 2026 (Herat)",
+     "done",
+     "Online application, upload and tracking launched [41]"
+    ],
+    [
+     "Digital revenue collection and e-payments action plan",
+     "2026",
+     "unclear",
+     "Plan agreed Jan 2026 [12]; POS coverage fell 12% in the previous year [22]"
+    ],
+    [
+     "Qosh Tepa canal (second phase)",
+     "2026",
+     "on track",
+     "99% complete in Nov 2026; Uzbekistan expects no withdrawals before 2030 [27]"
+    ],
+    [
+     "WFP AF-PULSE unified early-warning platform",
+     "2026",
+     "on track",
+     "Famine early-warning analysis already used to target over 2 million people in Q4 2025; full platform in development [29]"
+    ]
+   ]
+  },
+  "voices": [
+   {
+    "who": "Mullah Abdul Ghani Baradar, deputy prime minister for economic affairs (de facto authorities)",
+    "group": "Government",
+    "stance": "support",
+    "view": "Opening Kabul’s first communications and technology exhibition, he said Afghanistan could become ‘a data transit corridor linking South Asia and Central Asia’ and cited a digital document management system across government institutions.",
+    "c": 40
+   },
+   {
+    "who": "Sediqullah Khalid, First Deputy Governor, Da Afghanistan Bank",
+    "group": "Government",
+    "stance": "support",
+    "view": "Said implementing the electronic payments strategy will ‘enable the provision of fast and modern financial services to the public’.",
+    "c": 12
+   },
+   {
+    "who": "Haji Attaullah Zaid, spokesperson, Balkh provincial administration (de facto)",
+    "group": "Government",
+    "stance": "support",
+    "view": "Said the fibre-optic internet ban was ‘taken to prevent immorality’, on the order of the Taliban leader.",
+    "c": 20
+   },
+   {
+    "who": "UNAMA (UN Assistance Mission in Afghanistan)",
+    "group": "Development partner",
+    "stance": "concern",
+    "view": "Called on the de facto authorities to ‘immediately and fully restore nationwide Internet and telecommunications access’, warning of harm to banking, women and girls, emergency care and remittances.",
+    "c": 15
+   },
+   {
+    "who": "Richard Trenchard, FAO Representative in Afghanistan",
+    "group": "Development partner",
+    "stance": "mixed",
+    "view": "‘This year’s strong harvest shows what Afghan farmers can achieve’, though better harvests have not brought food security.",
+    "c": 24
+   },
+   {
+    "who": "John Aylieff, WFP Country Director in Afghanistan",
+    "group": "Development partner",
+    "stance": "concern",
+    "view": "Said the crisis is ‘increasingly being defined by the gap between growing needs and shrinking funding’.",
+    "c": 24
+   },
+   {
+    "who": "Stephen Rodriques, UNDP Resident Representative",
+    "group": "Development partner",
+    "stance": "mixed",
+    "view": "‘Aid cannot substitute for economic growth, which is essential for long-term job creation and self-reliance.’",
+    "c": 36
+   },
+   {
+    "who": "Access Now and the #KeepItOn coalition",
+    "group": "Civil society",
+    "stance": "concern",
+    "view": "‘Unequivocally denounce the ongoing nationwide internet blackout in Afghanistan’ and urged the Freedom Online Coalition to speak out.",
+    "c": 17
+   },
+   {
+    "who": "NetBlocks (internet observatory)",
+    "group": "Civil society",
+    "stance": "concern",
+    "view": "Said the Facebook and Instagram disruption after the blackout ‘shows an intentional restriction’ across multiple providers.",
+    "c": 19
+   },
+   {
+    "who": "Lucy Ferriss, board president, Afghan Female Student Outreach",
+    "group": "Expert",
+    "stance": "concern",
+    "view": "Had ‘absolutely no idea’ how Afghan women studying online could continue as full-time college students without a connection.",
+    "c": 20
+   },
+   {
+    "who": "Hussain Ali, Kabul shopkeeper using HesabPay",
+    "group": "Users",
+    "stance": "support",
+    "view": "Robbed three times while carrying cash, he now pays bills and takes payments by wallet, POS and QR code; a transaction takes ‘less than 10 seconds’.",
+    "c": 35
+   },
+   {
+    "who": "Healthcare worker interviewed by UNAMA",
+    "group": "Users",
+    "stance": "concern",
+    "view": "‘It was devastating. The phone call and internet blackout made me feel completely abandoned.’",
+    "c": 16
+   }
+  ],
+  "watch": [
+   "Whether the de facto authorities lift the August 2026 halt on fibre-optic expansion and repairs, and whether NIXA is used to filter traffic [38][39]",
+   "The November 2026–April 2027 lean season: 19.2 million people projected in IPC Phase 3+, with a possible El Niño bringing flood and crop-damage risks [24]",
+   "First water diversion into the Qosh Tepa canal and the reaction from Uzbekistan [27]",
+   "Progress on DAB’s e-payments strategy and digital revenue decree, and whether wallet use spreads beyond aid recipients [12][34]",
+   "Rollout of the UN initiative to document returnees and women’s access to the e-Tazkira [48][9]"
+  ],
+  "sources": [
+   [
+    "UN E-Government Survey 2026: From Digital Government to Agentic Government (annex, Afghanistan row)",
+    "UN DESA, Nov 2026",
+    "https://desapublications.un.org/file/23141/download"
+   ],
+   [
+    "UN E-Government Survey 2024, Technical Appendix (web version)",
+    "UN DESA, Oct 2024",
+    "https://desapublications.un.org/sites/default/files/publications/2024-10/Technical%20Appendix%20%28Web%20version%29%2030102024.pdf"
+   ],
+   [
+    "UN E-Government Survey 2022, Annexes",
+    "UN DESA, Nov 2022",
+    "https://desapublications.un.org/sites/default/files/publications/2022-11/Annexes%2BCover.pdf"
+   ],
+   [
+    "Comparative Analysis of the E-Government Development Index: A Case Study of Singapore and Afghanistan (Ramadhan & Purnomo, citing UN E-Government Knowledgebase)",
+    "Sosiohumaniora (Universitas Padjadjaran), Nov 2024",
+    "https://journals.unpad.ac.id/sosiohumaniora/article/download/56427/24994"
+   ],
+   [
+    "Digital 2027: Afghanistan",
+    "DataReportal (Kepios), 5 Nov 2026",
+    "https://datareportal.com/reports/digital-2027-afghanistan"
+   ],
+   [
+    "Afghanistan's 4G subscriber base surpasses 10 million",
+    "MEA Tech Watch, 27 Aug 2026",
+    "https://meatechwatch.com/?p=56904"
+   ],
+   [
+    "Afghanistan cuts internet prices 15% under second price cap as telecom sites surpass 500",
+    "MEA Tech Watch, Apr 2026",
+    "https://meatechwatch.com/2026/04/13/afghanistan-cuts-internet-prices-15-under-second-price-cap-as-telecom-sites-surpass-500/"
+   ],
+   [
+    "Internet Society Pulse country report: Afghanistan",
+    "Internet Society, accessed Dec 2026",
+    "https://pulse.internetsociety.org/en/reports/AF"
+   ],
+   [
+    "Afghanistan issues 18.3M digital IDs as returnees face documentation barriers",
+    "Biometric Update, 2 Oct 2026",
+    "https://www.biometricupdate.com/202610/afghanistan-issues-18-3m-digital-ids-as-returnees-face-documentation-barriers"
+   ],
+   [
+    "IEA presents annual performance reports of 7 key institutions",
+    "Pajhwok Afghan News, 9 Aug 2026",
+    "https://pajhwok.com/?p=734379"
+   ],
+   [
+    "List of licensed electronic money institutions (Non-Banking Financial Institutions Supervision Directorate)",
+    "Da Afghanistan Bank, 8 Sep 2024",
+    "https://dab.gov.af/sites/default/files/2024-09/Copy%20of%20EMIs%20List%20For%20Website%20%28DAB%29%20%28003%29.pdf"
+   ],
+   [
+    "DAB holds meeting on expanding electronic payments, digital revenue collection",
+    "Da Afghanistan Bank, 12 Jan 2026",
+    "https://dab.gov.af/node/14460"
+   ],
+   [
+    "DAB reports on major achievements, performances over past year",
+    "Da Afghanistan Bank, 23 Jul 2025",
+    "https://www.dab.gov.af/node/13739"
+   ],
+   [
+    "Nationwide Internet shutdown in Afghanistan extends localized disruptions (David Belson)",
+    "Cloudflare blog, 30 Sep 2025",
+    "https://blog.cloudflare.com/nationwide-internet-shutdown-in-afghanistan"
+   ],
+   [
+    "UNAMA calls on de facto authorities to urgently restore internet, telecommunications access in Afghanistan",
+    "UNAMA, 30 Sep 2025",
+    "https://unama.unmissions.org/en/node/63881"
+   ],
+   [
+    "Out of reach: The impact of telecommunications shutdowns on the Afghan people",
+    "UNAMA Human Rights Service, Oct 2025",
+    "https://minusca.unmissions.org/sites/default/files/2026-01/ENGLISH%20-%20Out%20of%20reach%20-%20October%202025_0.pdf"
+   ],
+   [
+    "The Taliban must restore internet access across Afghanistan now",
+    "Access Now and #KeepItOn coalition, 1 Oct 2025",
+    "https://www.accessnow.org/press-release/the-taliban-must-restore-internet-access-across-afghanistan/"
+   ],
+   [
+    "Afghanistan's cellphone, internet services down, monitoring shows (Reuters)",
+    "bdnews24.com, 30 Sep 2025",
+    "https://bdnews24.com/world/7977eff2459c"
+   ],
+   [
+    "Afghan mobile access to Facebook, Instagram intentionally restricted: watchdog (AFP)",
+    "Arab News, 9 Oct 2025",
+    "https://www.arabnews.com/node/2618324"
+   ],
+   [
+    "The Taliban wages war on high-speed internet",
+    "The Week, 18 Sep 2025",
+    "https://theweek.com/world-news/afghanistan-taliban-high-speed-internet-women-education"
+   ],
+   [
+    "When the Taliban shut down the internet, women lost their lifeline to aid, education and each other",
+    "UN Women, 16 Oct 2025",
+    "https://www.unwomen.org/en/news-stories/news/2025/10/when-the-taliban-shut-down-the-internet-women-lost-their-lifeline-to-aid-education-and-each-other"
+   ],
+   [
+    "Afghanistan Development Update, November 2025",
+    "World Bank, Nov 2025",
+    "https://thedocs.worldbank.org/en/doc/ece486358b8822699ada5d12cdb5cd09-0310012025/original/Fall-ADU-November-2025-Final-for-Publication.pdf"
+   ],
+   [
+    "Strong harvest lifts Afghanistan's economy, but falling incomes and water shortages …",
+    "World Bank press release, 17 Nov 2026",
+    "https://www.worldbank.org/en/news/press-release/2026/11/17/strong-harvest-lifts-afghanistan-s-economy-but-falling-incomes-and-water-shortages"
+   ],
+   [
+    "Food insecurity and child malnutrition worsen in Afghanistan despite strong agricultural season (FAO–WFP joint release)",
+    "WFP, 15 Oct 2026",
+    "https://www.wfp.org/news/food-insecurity-and-child-malnutrition-worsen-afghanistan-despite-strong-agricultural-season"
+   ],
+   [
+    "GIEWS Country Brief: Afghanistan (with Earth Observation crop monitoring)",
+    "FAO GIEWS, 15 Sep 2026",
+    "https://www.fao.org/giews/countrybrief/country.jsp?code=AFG"
+   ],
+   [
+    "Afghanistan's wheat harvest rises to 5.15 mln tons, but domestic demand remains higher (citing MAIL via Pajhwok)",
+    "UkrAgroConsult, 21 Oct 2026",
+    "https://ukragroconsult.com/en/news/afghanistans-wheat-harvest-rises-to-5-15-mln-tons-but-domestic-demand-remains-higher/"
+   ],
+   [
+    "Taliban say Afghanistan will soon begin diverting Amu Darya water into Qosh Tepa canal",
+    "Kun.uz, 26 Nov 2026",
+    "https://kun.uz/en/news/2026/11/26/taliban-say-afghanistan-will-soon-begin-diverting-amu-darya-water-into-qosh-tepa-canal-62390"
+   ],
+   [
+    "HesabPay: traceable cash-based transfers in Afghanistan (project overview)",
+    "WFP Innovation Accelerator, updated 13 Apr 2026",
+    "https://innovation.wfp.org/node/511"
+   ],
+   [
+    "AF-PULSE: unified early warning platform for Afghanistan (project overview)",
+    "WFP Innovation Accelerator, updated 16 Apr 2026",
+    "https://innovation.wfp.org/node/617"
+   ],
+   [
+    "Afghanistan: DIEM-Monitoring emergency agriculture support brief, Round 11",
+    "FAO (via ReliefWeb), Nov 2025",
+    "https://reliefweb.int/report/afghanistan/afghanistan-diem-monitoring-emergency-agriculture-support-brief-november-2025-round-11"
+   ],
+   [
+    "Afghanistan: Anticipatory Action Framework for drought",
+    "UN OCHA (via ReliefWeb), Mar 2026",
+    "https://reliefweb.int/report/afghanistan/afghanistan-anticipatory-action-framework-drought-march-2026"
+   ],
+   [
+    "Afghanistan Seasonal Monitor: precipitation received in April–May to allow normal completion of main 2025/26 season",
+    "ReliefWeb, 29 Apr 2026",
+    "https://reliefweb.int/report/afghanistan/afghanistan-seasonal-monitor-precipitation-received-april-may-allow-normal-completion-main-202526-agricultural-season-april-29-2026"
+   ],
+   [
+    "FAO in Afghanistan: about us",
+    "FAO, accessed Dec 2026",
+    "https://www.fao.org/afghanistan/about-us/en"
+   ],
+   [
+    "HesabPay scales to over 1 million users on Algorand, driven by Afghan humanitarian aid",
+    "Crypto Briefing, 6 Aug 2026",
+    "https://cryptobriefing.com/hesabpay-scales-one-million-users-algorand/"
+   ],
+   [
+    "From plastic bags to digital wallets: Afghanistan's modernizing marketplace",
+    "UNCDF, 30 Apr 2026",
+    "https://www.uncdf.org/article/9178/from-plastic-bags-to-digital-wallets-afghanistans-modernizing-marketplace"
+   ],
+   [
+    "Afghanistan Socioeconomic Review 2024–2025",
+    "UNDP, May 2026",
+    "https://www.undp.org/sites/g/files/zskgke326/files/2026-05/afghanistan_socioeconomic_review_2024-2025.pdf"
+   ],
+   [
+    "2 illegal Starlink devices seized in Khost",
+    "Pajhwok Afghan News, 30 Jul 2026",
+    "https://pajhwok.com/2026/07/30/2-illegal-starlink-devices-seized-in-khost/"
+   ],
+   [
+    "Taliban has launched psychological warfare against opponents, says NRF (page also reports ministry order halting fibre-optic work)",
+    "Afghanistan International, 27 Aug 2026",
+    "https://www.afintl.com/en/202608278997"
+   ],
+   [
+    "Afghanistan launches national internet exchange for domestic traffic",
+    "bne IntelliNews, 17 Sep 2026",
+    "https://www.intellinews.com/afghanistan-launches-national-internet-exchange-for-domestic-traffic-468593/?source=afghanistan"
+   ],
+   [
+    "Afghanistan can connect South, Central Asia through data transit: Baradar",
+    "Pajhwok Afghan News, 26 Jul 2026",
+    "https://pajhwok.com/2026/07/26/afghanistan-can-connect-south-central-asia-through-data-transit-baradar/"
+   ],
+   [
+    "First-ever electronic work permits system launched in Herat",
+    "Pajhwok Afghan News, 17 Feb 2026",
+    "https://pajhwok.com/2026/02/17/first-ever-electronic-work-permits-system-launched-in-herat/"
+   ],
+   [
+    "Kabul, Ashgabat agree to accelerate TAPI, TAP projects",
+    "Pajhwok Afghan News, 10 Aug 2026",
+    "https://pajhwok.com/2026/08/10/kabul-ashgabat-agree-to-accelerate-tapi-tap-projects/"
+   ],
+   [
+    "Afghanistan's new road to China ends at a closed border",
+    "Al Jazeera, 14 Nov 2026",
+    "https://www.aljazeera.com/features/2026/11/14/wakhan-corridor-afghanistan-china-taliban"
+   ],
+   [
+    "Russia becomes 1st country to formally recognize Taliban's latest rule in Afghanistan",
+    "PBS NewsHour (AP), 3 Jul 2025",
+    "https://www.pbs.org/newshour/world/russia-becomes-1st-country-to-formally-recognize-talibans-latest-rule-in-afghanistan"
+   ],
+   [
+    "World Population Dashboard: Afghanistan",
+    "UNFPA (UN WPP 2024), accessed Dec 2026",
+    "https://www.unfpa.org/data/world-population/AF"
+   ],
+   [
+    "Global, national figures differ: Afghanistan's exact population remains unclear",
+    "Pajhwok Afghan News, 31 Oct 2025",
+    "https://pajhwok.com/2025/10/31/global-national-figures-differ-afghanistans-exact-population-remains-unclear/"
+   ],
+   [
+    "Afghanistan geography profile (CIA World Factbook data, updated 18 Sep 2021)",
+    "IndexMundi, 2021",
+    "https://www.indexmundi.com/afghanistan/geography_profile.html"
+   ],
+   [
+    "Over 6m Afghans returned from Pakistan, Iran since 2023: UNHCR",
+    "Pajhwok Afghan News, 18 Jun 2026",
+    "https://pajhwok.com/2026/06/18/over-6m-afghans-returned-from-pakistan-iran-since-2023-unhcr/"
+   ]
+  ]
+ },
+ "sector": {
+  "name": "Agriculture",
+  "tag": "Agriculture",
+  "icon": "agri",
+  "standfirst": "Governments are registering farmers one by one: India has created 116.4 million Farmer IDs, and Kenya, Ethiopia, Bangladesh, Nigeria and Sierra Leone are building registries of their own, some tied to national ID or bank accounts. The harder part is turning a registration into a subsidy, a loan or useful advice, and on 30 December 2026 the EU added a new demand: plot geolocation for every shipment of seven commodities. This month GovTec looks at what digital agriculture infrastructure is delivering, and where it is stuck.",
+  "keynums": [
+   {
+    "v": "11.64 crore",
+    "l": "Farmer IDs created under India’s AgriStack by 30 November 2026 (116.4 million), ahead of the March 2027 deadline",
+    "c": 1
+   },
+   {
+    "v": "70 lakh",
+    "l": "farmers (7 million) who had used India’s Bharat-VISTAAR AI advisory by 30 December 2026, asking more than 1 crore questions",
+    "c": 2
+   },
+   {
+    "v": "8.9 million",
+    "l": "farmers registered on Kenya’s KIAMIS, the figure reported by the government (November 2026)",
+    "c": 3
+   },
+   {
+    "v": "~1 million",
+    "l": "Ethiopian farmers in the Fayda-linked farmer registry (November 2026); the target is 4 million by 2028",
+    "c": 11
+   },
+   {
+    "v": "23.5 million",
+    "l": "farmers Bangladesh plans to bring under its bank-linked Farmers’ Card in phases to 2028-29 (December 2026)",
+    "c": 15
+   },
+   {
+    "v": "30 Dec 2026",
+    "l": "the day the EU Deforestation Regulation began to apply to large and medium operators, who need plot geolocation for every shipment",
+    "c": 27
+   }
+  ],
+  "infographic": {
+   "title": "Digital infrastructure for farmers, at a glance",
+   "sub": "Registries are growing fast; getting benefits to the farmers on them is slower.",
+   "blocks": [
+    {
+     "type": "stats",
+     "title": "The global picture",
+     "items": [
+      {
+       "icon": "leaf",
+       "v": "608 m+",
+       "l": "family farms worldwide; five in six are under 2 hectares",
+       "c": 28
+      },
+      {
+       "icon": "map",
+       "v": "~35%",
+       "l": "of the world’s food produced by farms under 2 ha, on about 12% of farmland",
+       "c": 28
+      },
+      {
+       "icon": "people",
+       "v": "916 m",
+       "l": "people worked in agriculture, forestry and fishing in 2023, 26.1% of all jobs",
+       "c": 29
+      },
+      {
+       "icon": "phone",
+       "v": "3.1 bn",
+       "l": "people live within mobile broadband coverage but do not use mobile internet",
+       "c": 33
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "title": "How many farmers are on the register (millions)",
+     "items": [
+      {
+       "label": "India",
+       "v": 116.4,
+       "text": "116.4 m",
+       "icon": "id",
+       "hl": true
+      },
+      {
+       "label": "Kenya",
+       "v": 8.9,
+       "text": "8.9 m",
+       "icon": "id"
+      },
+      {
+       "label": "Nepal",
+       "v": 2.7,
+       "text": "2.70 m",
+       "icon": "id"
+      },
+      {
+       "label": "Ethiopia",
+       "v": 1,
+       "text": "~1 m",
+       "icon": "id"
+      },
+      {
+       "label": "Sierra Leone",
+       "v": 0.002,
+       "text": "2,000",
+       "icon": "id"
+      }
+     ],
+     "c": [
+      1,
+      3,
+      18,
+      11,
+      8
+     ],
+     "note": "These are different kinds of counts: Farmer IDs created in India (30 Nov 2026), farmers registered on KIAMIS in Kenya (government figure, Nov 2026), farm households registered in Nepal, of which 0.91 m are verified (20 Dec 2026), farmers in Ethiopia’s Fayda-linked registry (Nov 2026) and farmers in Sierra Leone’s pilot (30 Dec 2026)."
+    },
+    {
+     "type": "meters",
+     "title": "Nepal: registered is not delivered (GovTec calculation, 20 Dec 2026)",
+     "items": [
+      {
+       "label": "Registered farm households verified",
+       "pct": 33.5,
+       "text": "905,025 of 2,698,882 (33.5%)"
+      },
+      {
+       "label": "Given an ID number",
+       "pct": 6.7,
+       "text": "~180,000 (6.7%)"
+      },
+      {
+       "label": "Issued a farmer card",
+       "pct": 0,
+       "text": "None"
+      }
+     ],
+     "c": [
+      18
+     ]
+    },
+    {
+     "type": "flow",
+     "title": "EU Deforestation Regulation: the key dates",
+     "steps": [
+      {
+       "icon": "leaf",
+       "date": "31 Dec 2020",
+       "status": "done",
+       "label": "Cut-off date for deforestation",
+       "note": "Cattle, wood, cocoa, soy, oil palm, coffee and rubber must not come from land deforested after this date [27]",
+       "c": [
+        27
+       ]
+      },
+      {
+       "icon": "map",
+       "date": "30 Dec 2026",
+       "status": "done",
+       "label": "Applies to large and medium operators",
+       "note": "Due diligence statement with plot geolocation before goods are placed on the market or exported [26][27]",
+       "c": [
+        26,
+        27
+       ]
+      },
+      {
+       "icon": "clock",
+       "date": "30 Jun 2027",
+       "status": "target",
+       "label": "Most micro and small operators covered",
+       "note": "Simplified declaration possible [27]",
+       "c": [
+        27
+       ]
+      },
+      {
+       "icon": "clock",
+       "date": "30 Dec 2027",
+       "status": "target",
+       "label": "Product codes added in September 2026 apply",
+       "c": [
+        27
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "body": [
+   {
+    "h": "Who are the world’s farmers?",
+    "p": [
+     "Mostly smallholders. FAO counts more than 608 million family farms, and five in six farms are under 2 hectares; these small farms produce about 35% of the world’s food on about 12% of farmland (FAO, 2021) [28]. Agriculture, forestry and fishing employed 916 million people in 2023, 26.1% of all jobs worldwide and 46% in Africa, and women were 39.6% of the agricultural workforce [29].",
+     "Connectivity is still a barrier. GSMA reported in September 2026 that 3.1 billion people live within mobile broadband coverage but do not use mobile internet, and that in Sub-Saharan Africa an entry-level internet phone cost the poorest fifth of people 76% of average monthly income at the end of 2025 [33]. FAO’s Digital Villages Initiative aims to turn at least 1,000 rural localities into digital village hubs and has pilots in nine African countries: Ghana, Kenya, Liberia, Malawi, Niger, Nigeria, Senegal, Somalia and Zimbabwe [30].",
+     "Reaching these farmers with subsidies, credit and advice is the job that farmer registries, national IDs and digital payments are now being asked to do. The sections below show how far each has got."
+    ]
+   },
+   {
+    "h": "Is India’s AgriStack now being used?",
+    "p": [
+     "Yes, for crop procurement and fertiliser. On 30 December 2026 the agriculture ministry said Farmer IDs are used for procurement at minimum support prices (MSP) in nine states and for fertiliser distribution in 556 districts of 32 states [2].",
+     "AgriStack had created 11.64 crore (116.4 million) Farmer IDs by 30 November 2026, up from 10.31 crore on 3 August and ahead of the March 2027 deadline [1]. The ministry said the target had been met five months early; it gives that target as 12 crore, while The Policy Edge reports 11.64 crore created [1][2]. Women hold about 20–24% of the IDs [2].",
+     "The rabi 2026-27 digital crop survey covered 36.93 crore plots in 676 districts and 4.91 lakh villages [1]. States have ₹13,000 crore of special capital assistance in 2026-27 for uses linked to AgriStack, including ₹5,000 crore for fertiliser distribution and ₹4,000 crore for MSP procurement; in Chhattisgarh, one season of MSP paddy procurement covered more than 32 lakh farmers [1]. PM-KISAN has paid ₹4.66 lakh crore over 24 instalments [2]."
+    ]
+   },
+   {
+    "h": "Can AI advice reach farmers at scale?",
+    "p": [
+     "It is starting to. India’s Bharat-VISTAAR, launched in February 2026, had been used by about 70 lakh (7 million) farmers, who asked more than one crore questions, according to the agriculture minister on 30 December 2026 [2]. It is being expanded to 13 languages and can be reached on helpline 155261 [2].",
+     "Digital Green said in July 2026 that its FarmerChat served nearly 3 million farmers in six countries in more than ten languages, and that about 70% of them act on the advice. After its second version, the share of app users who asked a first question rose from 37.7% to 55.8% in Kenya and from 45.1% to 60.2% in Ethiopia [31]. In November 2026 Kenya’s Nakuru County signed an agreement with Digital Green to expand FarmerChat, with IFPRI evaluating it through a randomised controlled trial [7].",
+     "Reach is still thin in places. Ethiopia’s HaFAS national digital extension service reached 22,162 farmers through its zonal network in 2025, against a national target of 7 million [13]. Kenya’s draft digital agriculture policy says ethical AI rules are needed so that AI advice and credit-scoring tools do not exclude smallholders [5]."
+    ]
+   },
+   {
+    "h": "How are African countries building farmer registries?",
+    "p": [
+     "At very different scales, and in Ethiopia and Sierra Leone on top of the national ID system. Kenya’s KIAMIS had 7.1 million farmers when FAO handed it to the ministry in November 2025 [4] and more than 7.2 million by the end of 2025 [5]; Techweez reports a government figure of 8.9 million in November 2026 [3]. The 2026/27 fertiliser subsidy has Ksh18 billion for 1.26 million farmers, and the price of a subsidised bag has fallen from about Ksh7,500 to Ksh2,000 [6].",
+     "Ethiopia’s farmer registry, built on the Fayda national ID, reached nearly 1 million farmers in 385 districts of seven regions by November 2026. Its target is 4 million of an estimated 20 million farmers by 2028, and registration of pastoralists has not yet begun [10][11].",
+     "Sierra Leone’s pilot registry requires a national ID first and records biometrics, farm geolocation, farm size and crops. It had 2,000 farmers by 30 December 2026, aims for 300,000 in phase one and plans a national rollout in the first half of 2027, funded by the World Bank’s Food System Resilience Program [8].",
+     "Nigeria’s US$500 million World Bank AGROW credit, approved in March 2026, will set up a national digital farm and farmer registry [22]. US$16 million of it pays states up to US$1 million each for adopting regulations for a common registry, with coverage targets of 40% and 70% of farmers [23]."
+    ]
+   },
+   {
+    "h": "What is happening in the rest of South Asia?",
+    "p": [
+     "Registries are spreading, but delivery lags behind registration. Bangladesh’s Farmers’ Card aims to put 24 million landless, marginal and small farmers into a verified, bank-linked database over four years [14]; in February 2026 the government planned 22 million farmer IDs by 2028 [17]. By 4 December 2026 it had collected data on about 2.8 million farmers and bank details for 1.672 million, and 390,462 farmers had received Tk 80.44 crore in input aid through bank transfers of Tk 2,500 a year. Only 31,325 cards had been handed out, against a plan of 4.3 million in FY2026-27, 9.3 million in 2027-28 and 9.9 million in 2028-29 [15]. On 13 December the Prime Minister launched Farmers’ Cards for about 2.17 lakh farmers in 45 districts [16].",
+     "In Nepal, 2,698,882 farm households were registered by 20 December 2026, but only 905,025 had been verified and about 180,000 had received an ID number. No cards have been issued, and the software was hacked and offline from October 2025 to April 2026 [18].",
+     "Sri Lanka launched CROPIX in early 2026 with FAO and Gates Foundation funding, linking government agricultural data systems with a national crop registry and yield forecasting [19]. In October it became the first South Asian country to join the World Bank’s AgriConnect, with US$550 million from the World Bank Group and US$115 million from IFAD, aiming to reach 900,000 farmers by 2030 [20]. Pakistan’s Punjab had issued 900,000 Kissan Cards by July 2026 and disbursed Rs360 billion in interest-free loans, about 80% of it spent on fertiliser [21]."
+    ]
+   },
+   {
+    "h": "Do registries get subsidies to farmers?",
+    "p": [
+     "They can, when payments are linked to them, and e-vouchers are replacing bulk input distribution. Zambia’s FISP e-voucher grew from about 220,000 farmers in 17 districts in 2023-24 to about 740,000 in 74 districts in 2024-25, with all districts and more than 1 million farmers planned for 2025-26. In a survey, 97% of farmers had redeemed their inputs by the end of December 2024 and 86% of agro-dealers had hired extra staff [35]. The World Bank says it advises more than 40 countries on agricultural spending [35].",
+     "Others link money directly to the register. Bangladesh pays input aid straight into farmers’ bank accounts [15], India links fertiliser distribution to the Farmer ID in 556 districts [2], and Kenya ties subsidised fertiliser to KIAMIS registration [3][6].",
+     "Registration alone does not bring benefits. A 2024 study found about 7.2 million farmers registered on Tanzania’s M-Kilimo, but farmers told Al Jazeera that answers can take up to two weeks and that USSD access on basic phones is hard [34]. In Nepal, many registered farmers say they have received no benefit [18]."
+    ]
+   },
+   {
+    "h": "What are agricultural data exchanges for?",
+    "p": [
+     "They let registries, lenders, subsidy systems and advisory services share data under common rules, and several countries are now building them. Ethiopia’s Agricultural Transformation Institute launched Ethiopia OpenAgriNet in February 2026 with India’s Protean eGov Technologies: an interoperable, consent-based data network linked to Fayda, with a voice-based interface [12]. Ethiopia says farmers control when their data is released to lenders, and that it may eventually charge institutions for access, though not within three years [10][11].",
+     "Kenya’s draft policy of August 2026 proposes a National Integrated Agricultural Information System built on common standards and secure data exchange, a ‘single source of truth’ for official agricultural data, and new coordination bodies [5].",
+     "In October 2026 Google.org gave US$2.5 million to the World Bank Group’s AgriConnect for an Open Network for Agriculture. It connects farmer IDs, credit, subsidy payments, markets and voice advice, aims to reach 1 million farmers by the end of 2027, and starts with a pilot in India [25]. AgriConnect aims to serve 300 million smallholders by 2030; Sierra Leone’s compact under it, about US$1 billion for 2026–2030, includes a national digital farmer registry [9]."
+    ]
+   },
+   {
+    "h": "How are satellites changing crop statistics?",
+    "p": [
+     "Governments are starting to produce their own crop maps and forecasts from space. Kenya’s CroME, launched in February 2026 by the Kenya Space Agency and the agriculture ministry with NASA Harvest and Microsoft’s AI for Good Lab, produces crop maps, yield forecasts and crop-damage detection. In July 2026 Nigeria signed with OCP Africa and Ground Truth Analytics for NAPS, described as its first national crop-monitoring platform using satellites and AI [24].",
+     "Not every contract works out: Namibia ended a remote-sensing contract worth about N$39.5 million in August 2026 after a review found it did not meet procurement rules [24]. India’s digital crop survey now records GPS data for 36.93 crore plots [1].",
+     "Early warning is widening too. WMO reported in November 2026 that 136 countries (70%) have some multi-hazard early warning capability, 17 more than in March 2025. Coverage in Africa reached 77%, and anticipatory action reached 9.6 million people in 54 countries in 2025 [32]."
+    ]
+   },
+   {
+    "h": "What does the EU Deforestation Regulation require?",
+    "p": [
+     "Proof, down to the plot, that seven commodities do not come from recently deforested land. Since 30 December 2026 the regulation has applied to large and medium operators, and to micro and small operators already covered by the EU Timber Regulation [26]. Cattle, wood, cocoa, soy, oil palm, coffee and rubber must not come from land deforested after 31 December 2020, and before goods are placed on the market or exported the operator must submit a due diligence statement, or a simplified declaration, with the geolocation of the production plots [27].",
+     "Most micro and small operators have until 30 June 2027, and product codes added in September 2026 apply only from 30 December 2027. Countries are rated high, standard or low risk [27]. The EU and its Member States have mobilised €81.5 million for partner countries, including support for smallholders in more than 26 countries [27].",
+     "For exporting countries, farm and livestock registries become trade infrastructure. Kenya presents its integrated KIAMIS and ANITRAC livestock-traceability systems as a foundation for export traceability [4]."
+    ]
+   }
+  ],
+  "tracker": {
+   "title": "Who is doing what",
+   "cols": [
+    "Country or bloc",
+    "Initiative",
+    "Scale or stage",
+    "Status"
+   ],
+   "rows": [
+    [
+     "India",
+     "AgriStack Farmer IDs and digital crop survey",
+     "11.64 crore IDs by 30 Nov 2026; 36.93 crore plots surveyed (rabi 2026-27) [1]",
+     "Target met early; now in use for MSP and fertiliser [2]"
+    ],
+    [
+     "India",
+     "Bharat-VISTAAR AI advisory",
+     "~70 lakh users, 1 crore+ questions; expanding to 13 languages [2]",
+     "Live, scaling"
+    ],
+    [
+     "Kenya",
+     "KIAMIS registry and fertiliser e-vouchers",
+     "8.9 million farmers reported (Nov 2026) [3]; Ksh18 bn subsidy for 1.26 million farmers, 2026/27 [6]",
+     "Operating; data policy in draft [5]"
+    ],
+    [
+     "Ethiopia",
+     "Fayda-linked farmer registry and OpenAgriNet",
+     "~1 million registered in 385 districts; 4 million target by 2028 [10][11]",
+     "Scaling"
+    ],
+    [
+     "Sierra Leone",
+     "ID-linked digital farmer registry (FSRP)",
+     "2,000 registered; 300,000 phase-one target [8]",
+     "Pilot; national rollout H1 2027"
+    ],
+    [
+     "Nigeria",
+     "National digital farm and farmer registry under World Bank AGROW",
+     "US$500 m credit; up to 1 m farmers; US$16 m paid to states that adopt registry rules [22][23]",
+     "Approved Mar 2026; states onboarding"
+    ],
+    [
+     "Bangladesh",
+     "Farmers’ Card (bank-linked)",
+     "390,462 farmers paid Tk 80.44 crore; 23.5 m target by 2028-29 [15]",
+     "Phased rollout"
+    ],
+    [
+     "Nepal",
+     "Farmer registration system",
+     "2.70 m households registered, 0.91 m verified, ~180,000 IDs issued (20 Dec 2026) [18]",
+     "Stalled; no cards yet"
+    ],
+    [
+     "Sri Lanka",
+     "CROPIX data platform and AgriConnect plan",
+     "US$550 m World Bank Group + US$115 m IFAD; 900,000 farmers by 2030 [19][20]",
+     "Live / implementation started"
+    ],
+    [
+     "Pakistan (Punjab)",
+     "Kissan Card",
+     "900,000 cards; Rs360 bn interest-free loans (Jul 2026) [21]",
+     "Operating"
+    ],
+    [
+     "Zambia",
+     "FISP e-voucher",
+     "~740,000 farmers in 74 districts (2024-25); all districts planned for 2025-26 [35]",
+     "National rollout"
+    ],
+    [
+     "Tanzania",
+     "M-Kilimo digital advisory and registry",
+     "~7.2 m farmers registered (2024 study); slow replies reported [34]",
+     "Operating, uptake weak"
+    ],
+    [
+     "Kenya / Nigeria",
+     "Satellite crop monitoring (CroME; NAPS)",
+     "CroME launched Feb 2026; NAPS agreement Jul 2026 [24]",
+     "Early operation / development"
+    ],
+    [
+     "European Union",
+     "Deforestation Regulation traceability",
+     "Applies to large and medium operators from 30 Dec 2026; most micro and small from 30 Jun 2027 [26][27]",
+     "In application"
+    ]
+   ]
+  },
+  "watch": [
+   "Whether Sierra Leone’s farmer registry moves from 2,000 pilot farmers towards 300,000 and starts its national rollout in the first half of 2027 [8].",
+   "How EU importers and exporting countries cope in the first months of EUDR application, and the 30 June 2027 date for most micro and small operators [27].",
+   "Whether Bangladesh reaches 4.3 million Farmers’ Cards in FY2026-27, given that 31,325 had been distributed by early December [15].",
+   "Which Nigerian states adopt common registry regulations to unlock AGROW payments, and whether they reach the 40% and 70% coverage targets [23].",
+   "Whether Nepal’s Cabinet approves ID cards with QR codes and national ID numbers, and whether the country reaches 3.2 million registrations this fiscal year [18].",
+   "Bharat-VISTAAR’s expansion to 13 languages, and whether Kenya adopts its final digital agriculture data policy [2][5]."
+  ],
+  "sources": [
+   [
+    "AgriStack reaches 11.64 crore Farmer IDs as digital crop surveys expand",
+    "The Policy Edge, 5 Dec 2026",
+    "https://www.policyedge.in/p/agristack-reaches-1164-crore-farmer-ids-as-digital-crop-surveys-expand"
+   ],
+   [
+    "India's agriculture growth surpasses Green Revolution, rice production overtakes China: Shri Shivraj Singh Chouhan",
+    "Press Information Bureau, Government of India, 30 Dec 2026",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357080&reg=3&lang=1"
+   ],
+   [
+    "How to register on KIAMIS and access government fertiliser, seeds and bonuses",
+    "Techweez, 25 Nov 2026",
+    "https://techweez.com/2026/11/25/how-to-register-on-kiamis-and-access-government-fertiliser-seeds-and-bonuses/"
+   ],
+   [
+    "New dawn for over 7 million farmers as Gov't launches digital agriculture system",
+    "Citizen Digital, 28 Nov 2025",
+    "https://citizen.digital/article/new-dawn-for-over-7-million-farmers-as-govt-launches-digital-agriculture-system-n373716"
+   ],
+   [
+    "Updated Draft Kenya Agricultural Data, Information and Digital Policy",
+    "Ministry of Agriculture and Livestock Development, Kenya, Aug 2026",
+    "https://kilimo.go.ke/wp-content/uploads/2026/08/UPDATED-Draft-Kenya-Agricultural-Data-Information-and-Digital-Agriculture-Policy-05-08-2026.pdf"
+   ],
+   [
+    "Sh18bn fertiliser subsidy targets 1.26m farmers",
+    "Sacco Review, 6 Nov 2026",
+    "https://saccoreview.co.ke/sh18bn-fertiliser-subsidy-targets-1-26m-farmers/"
+   ],
+   [
+    "Nakuru farmers to get digital support via FarmerChat",
+    "Kenya News Agency, 4 Nov 2026",
+    "https://www.kenyanews.go.ke/nakuru-farmers-to-get-digital-support-via-farmerchat/"
+   ],
+   [
+    "Sierra Leone links digital farmer registry to national ID infrastructure",
+    "Biometric Update, 30 Dec 2026",
+    "https://www.biometricupdate.com/202612/sierra-leone-links-digital-farmer-registry-to-national-id-infrastructure"
+   ],
+   [
+    "Sierra Leone launches AgriConnect Compact to boost food security and jobs",
+    "World Bank, 18 Nov 2026",
+    "https://www.worldbank.org/en/news/press-release/2026/11/17/sierra-leone-launches-agriconnect-compact-to-boost-food-security-and-jobs"
+   ],
+   [
+    "Ethiopia uses Fayda digital ID to scale farmer registry initiative",
+    "Biometric Update, 10 Nov 2026",
+    "https://www.biometricupdate.com/202611/ethiopia-uses-fayda-digital-id-to-scale-farmer-registry-initiative"
+   ],
+   [
+    "Ethiopia targets four million farmers for digital registration by 2028",
+    "Capital (Ethiopia), 8 Nov 2026",
+    "https://capitalethiopia.com/2026/11/08/ethiopia-targets-four-million-farmers-for-digital-registration-by-2028/"
+   ],
+   [
+    "OpenAgriNet digital network initiative launched to modernize agricultural data systems",
+    "Ethiopian News Agency, 3 Feb 2026",
+    "https://www.ena.et/web/eng/w/eng_8239492"
+   ],
+   [
+    "HaFAS takes center stage as Ethiopia's national digital agriculture extension service",
+    "CGIAR, 7 Jul 2026",
+    "https://www.cgiar.org/news-events/news/hafas-takes-center-stage-ethiopias-national-digital-agriculture-extension-service"
+   ],
+   [
+    "Bangladesh rolls out coordinated farm aid to boost rural economy",
+    "BSS (Bangladesh Sangbad Sangstha), 1 Dec 2026",
+    "https://www.bssnews.net/agriculture-news/452310"
+   ],
+   [
+    "New momentum in northern agriculture as farmer card programme expands",
+    "BSS (Bangladesh Sangbad Sangstha), 4 Dec 2026",
+    "https://www.bssnews.net/news/453245"
+   ],
+   [
+    "PM launches Family Card for 1 lakh women, Farmers' Card for 2.17 lakh farmers",
+    "BSS (Bangladesh Sangbad Sangstha), 13 Dec 2026",
+    "https://www.bssnews.net/news-flash/456429"
+   ],
+   [
+    "Bangladesh plans to issue 22M farmer IDs by 2028, pilot imminent",
+    "Biometric Update, 27 Feb 2026",
+    "https://www.biometricupdate.com/202602/bangladesh-plans-to-issue-22m-farmer-ids-by-2028-pilot-imminent"
+   ],
+   [
+    "Seven years on, farmer registration system has yet to deliver promised benefits",
+    "The Kathmandu Post, 27 Dec 2026",
+    "https://kathmandupost.com/national/2026/12/27/seven-years-on-farmer-registration-system-has-yet-to-deliver-promised-benefits"
+   ],
+   [
+    "Sri Lanka launches CROPIX DPI to bridge gaps in agriculture",
+    "Biometric Update, 22 Feb 2026",
+    "https://www.biometricupdate.com/202602/sri-lanka-launches-cropix-dpi-to-bridge-gaps-in-agriculture"
+   ],
+   [
+    "Sri Lanka launches AgriConnect Joint Implementation Plan to transform agriculture",
+    "World Bank, 30 Oct 2026",
+    "https://www.worldbank.org/en/news/press-release/2026/10/29/sri-lanka-launches-agriconnect-joint-implementation-plan-to-transform-agriculture"
+   ],
+   [
+    "900,000 Kissan Cards distributed among farmers in Punjab",
+    "Daily Times (Pakistan), 2 Jul 2026",
+    "https://dailytimes.com.pk/1516322/900000-kissan-cards-distributed-among-farmers-in-punjab/"
+   ],
+   [
+    "Nigeria: World Bank approves project to expand agricultural value chains and jobs",
+    "World Bank, 31 Mar 2026",
+    "https://www.worldbank.org/en/news/press-release/2026/03/31/nigeria-world-bank-approves-project-to-expand-agricultural-value-chains-and-jobs"
+   ],
+   [
+    "World Bank ties $500m agric loan to reforms, digital farmer registry",
+    "Economic Confidential, 23 Nov 2026",
+    "https://economicconfidential.com/world-bank-agric-loan-reforms/"
+   ],
+   [
+    "Africa's agricultural data race accelerates as satellites and AI reshape crop monitoring",
+    "African Sustainability Matters, 22 Sep 2026",
+    "https://africasustainabilitymatters.com/africas-agricultural-data-race-accelerates-as-satellites-and-ai-reshape-crop-monitoring/"
+   ],
+   [
+    "We're helping farmers around the world connect to essential services online",
+    "Google (Google.org blog), 26 Oct 2026",
+    "https://blog.google/company-news/outreach-and-initiatives/google-org/digital-public-infrastructure-farmers/"
+   ],
+   [
+    "EU Deforestation Regulation enters into application on 30 December 2026",
+    "EU Delegation to the Republic of Korea (EEAS), 22 Dec 2026",
+    "https://www.eeas.europa.eu/delegations/south-korea/eu-deforestation-regulation-enters-application-30-december-2026_en"
+   ],
+   [
+    "EU Deforestation Regulation (EUDR) applies from 30 December 2026",
+    "European Commission press corner (via Lovguiden), 21 Dec 2026",
+    "https://www.lovguiden.dk/en/det-offentlige/europa-kommissionen-press-corner/2026-12-21-eu-deforestation-regulation-eudr-applies-from-30-december-2026"
+   ],
+   [
+    "Small family farmers produce a third of the world's food",
+    "FAO, 23 Apr 2021",
+    "https://www.fao.org/newsroom/detail/small-family-farmers-produce-a-third-of-the-world-s-food/en"
+   ],
+   [
+    "Employment indicators 2000–2023 (July 2025 update)",
+    "FAO Statistics (FAOSTAT), 24 Jul 2025",
+    "https://www.fao.org/statistics/highlights-archive/highlights-detail/employment-indicators-2000-2023-%28july-2025-update%29/en"
+   ],
+   [
+    "Digital Villages Initiative in Africa",
+    "FAO, page last modified 18 Sep 2025",
+    "https://www.fao.org/digital-villages-initiative/africa/home/en"
+   ],
+   [
+    "FarmerChat V2 launch performance",
+    "Digital Green, 9 Jul 2026",
+    "https://www.digitalgreen.org/insights/v2-launch-performance"
+   ],
+   [
+    "Early warning protection expands worldwide",
+    "World Meteorological Organization, 11 Nov 2026",
+    "https://wmo.int/media/press-release/early-warning-protection-expands-worldwide"
+   ],
+   [
+    "GSMA warns of emerging global AI divide as three billion people remain offline and smartphone component costs soar",
+    "GSMA, 15 Sep 2026",
+    "https://www.gsma.com/newsroom/press-release/gsma-warns-of-emerging-global-ai-divide-as-three-billion-people-remain-offline-and-smartphone-component-costs-soar/"
+   ],
+   [
+    "Tanzania's smallholder farmers struggle to benefit from digital agriculture",
+    "Al Jazeera, 6 Nov 2026",
+    "https://aljazeera.com/economy/2026/11/6/tanzanias-smallholder-farmers-struggle-to-benefit-from-digital-agriculture"
+   ],
+   [
+    "A smarter way to support farmers in Zambia",
+    "World Bank, 23 Feb 2026",
+    "https://www.worldbank.org/en/news/feature/2026/02/22/a-smarter-way-to-support-farmers-in-zambia"
+   ]
+  ]
+ }
+},
+{
  "key": "2026-12",
  "label": "December 2026",
  "published": "2 Dec 2026",
