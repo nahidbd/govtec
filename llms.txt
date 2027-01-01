@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 1 Jan 2027. 378 news items, 10 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 126 upcoming events and 134 open grants, fellowships and jobs.
+Updated 1 Jan 2027. 378 news items, 10 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 126 upcoming events and 133 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
