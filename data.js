@@ -2,7 +2,7 @@
    The daily update edits this file only. Keep the structure: arrays of plain objects.
    NEWSORDER lists news ids newest first; UPDATED is the date shown on the site. */
 (function(){
-const UPDATED = '1 Jan 2027';
+const UPDATED = '2 Jan 2027';
 const THEMES = [
   {id:'egov',code:'EGOV',label:'E-governance & services',desc:'Online services, service design, GovTech, digital transformation of ministries and local government.'},
   {id:'dpi',code:'DPI',label:'Digital Public Infrastructure',desc:'Digital ID, payments, data exchange, civil and business registries, CRVS, digital public goods.'},

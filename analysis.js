@@ -19,6 +19,1109 @@
 */
 const ANALYSES = [
 {
+ "id": "a11",
+ "theme": "pol",
+ "sector": "Fintech & payments",
+ "region": "Africa",
+ "country": "nigeria",
+ "date": "2 Jan 2027",
+ "readMins": 16,
+ "kicker": "Digital policy · Nigeria in global context",
+ "title": "Keeping payment data at home: what Nigeria’s nine-month reprieve says about data localisation in finance",
+ "standfirst": "On 31 December 2026, one day before the deadline, the Central Bank of Nigeria gave banks, fintechs and payment firms until 30 September 2027 to move Nigerian payment data onto servers in Nigeria, after a readiness check found preparedness uneven. The rule itself stands, and no new offshore arrangements are allowed from 1 January. GovTec traces how payment data localisation spread from China, Russia and India to Africa, what the evidence says about its costs and benefits, how Kenya, South Africa, Rwanda, the EU and others handle the same question, and what Nigeria has to get right in the next nine months.",
+ "infographic": {
+  "title": "Nigeria’s payment data localisation, at a glance",
+  "sub": "A June 2026 circular, a firm 1 January deadline, and a last-minute move to 30 September 2027.",
+  "blocks": [
+   {
+    "type": "stats",
+    "title": "The scale",
+    "items": [
+     {
+      "icon": "transfer",
+      "v": "11.2 bn",
+      "l": "NIBSS Instant Payment transactions in 2024, worth N1.07 quadrillion",
+      "c": 15
+     },
+     {
+      "icon": "server",
+      "v": "~28 MW",
+      "l": "live critical IT load in Nigeria’s commercial data centres (2025 estimate)",
+      "c": 18
+     },
+     {
+      "icon": "bank",
+      "v": "44",
+      "l": "financial institutions in the CBN and NITDA readiness survey (Dec 2026)",
+      "c": 10
+     },
+     {
+      "icon": "globe",
+      "v": "92",
+      "l": "data localisation measures in 39 countries by 2021, counted by the OECD",
+      "c": 43
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "title": "The timetable",
+    "steps": [
+     {
+      "icon": "law",
+      "date": "15 Jun 2026",
+      "status": "done",
+      "label": "CBN circular: payment data to be stored and managed in Nigeria",
+      "c": [
+       7
+      ]
+     },
+     {
+      "icon": "check",
+      "date": "4 Nov 2026",
+      "status": "done",
+      "label": "CBN FAQ: no offshore processing, backup or disaster recovery",
+      "c": [
+       5
+      ]
+     },
+     {
+      "icon": "server",
+      "date": "22 Dec 2026",
+      "status": "done",
+      "label": "CBN, NITDA and NIBSS inspect Lagos data centres",
+      "c": [
+       11
+      ]
+     },
+     {
+      "icon": "clock",
+      "date": "31 Dec 2026",
+      "status": "done",
+      "label": "Deadline moved from 1 Jan to 30 Sep 2027",
+      "c": [
+       1,
+       2
+      ]
+     },
+     {
+      "icon": "data",
+      "date": "31 Mar 2027",
+      "status": "target",
+      "label": "Contracts with domestic providers due",
+      "c": [
+       4
+      ]
+     },
+     {
+      "icon": "shield",
+      "date": "1 Oct 2027",
+      "status": "target",
+      "label": "CBN verification and sanctions begin",
+      "c": [
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "type": "meters",
+    "title": "How ready were institutions in December?",
+    "items": [
+     {
+      "label": "Said they were ready",
+      "pct": 59,
+      "text": "59%"
+     },
+     {
+      "label": "Had executive approval and budget",
+      "pct": 25,
+      "text": "25%"
+     },
+     {
+      "label": "Had contracted local providers",
+      "pct": 23,
+      "text": "23%"
+     },
+     {
+      "label": "Had started migration",
+      "pct": 18,
+      "text": "18%"
+     }
+    ],
+    "c": [
+     10
+    ]
+   },
+   {
+    "type": "iconArray",
+    "title": "Finance is a favourite target",
+    "pct": 23,
+    "icon": "bank",
+    "big": "23%",
+    "label": "of the data localisation measures mapped by the OECD target finance, banking or payments",
+    "c": 43,
+    "legend": [
+     "finance, banking or payments",
+     "other sectors"
+    ]
+   }
+  ]
+ },
+ "keynums": [
+  {
+   "v": "30 Sep 2027",
+   "l": "new deadline for localising Nigerian payment data, set by the CBN on 31 December 2026 (was 1 January 2027)",
+   "c": 1
+  },
+  {
+   "v": "23%",
+   "l": "of 44 institutions surveyed by the CBN and NITDA had contracted local hosting providers (reported 9 December 2026)",
+   "c": 10
+  },
+  {
+   "v": "11.2 bn",
+   "l": "NIBSS Instant Payment transactions in 2024, up from 9.7 billion in 2023",
+   "c": 15
+  },
+  {
+   "v": "~28 MW",
+   "l": "live critical IT load in Nigeria’s commercial data centres, 2025 estimate, with about 45 MW under construction",
+   "c": 18
+  },
+  {
+   "v": "62",
+   "l": "countries with data localisation measures in 2021, up from 35 in 2017 (ITIF, July 2021)",
+   "c": 45
+  },
+  {
+   "v": "15 Oct 2018",
+   "l": "date by which India’s payment firms had to report that all payment data was stored in India",
+   "c": 26
+  }
+ ],
+ "body": [
+  {
+   "h": "What did Nigeria’s central bank change on 31 December?",
+   "p": [
+    "On 31 December 2026 the Central Bank of Nigeria (CBN) moved the deadline for storing and managing Nigerian payment transaction data inside Nigeria from 1 January 2027 to 30 September 2027, in circular PSS/DIR/PUB/CIR/001/005 [1][2]. The bank said a readiness assessment found “varying levels of preparedness”: some institutions were fully compliant, while others still had to sign contracts with local providers, test systems and migrate live services [1][3]. Its spokesman, Michael Akuka, asked firms to finish the work without disrupting payments [1].",
+    "The policy itself is unchanged: payment data “must be stored and managed within Nigeria” [2]. The extension covers only localisation; the market-structure cap and the disclosure of beneficial owners set by the same June circular keep their original timetable [1]. From 1 January 2027 firms may not start new products or arrangements that host or process Nigerian payment data abroad, and reports of the circular set interim steps: board-approved localisation assessments by 31 January, contracts with domestic providers by 31 March, quarterly progress reports from April, and removal of offshore copies by 30 September [4]. Verification, and sanctions for firms that miss the date, start on 1 October 2027 [1]."
+   ]
+  },
+  {
+   "h": "What does the Nigerian rule actually require?",
+   "p": [
+    "The rule comes from Item 2 of CBN circular PSS/DIR/PUB/CIR/001/004 of 15 June 2026, signed by Rakiya Yusuf, Director of the Payments System Supervision Department [2][7]. It applies to commercial and microfinance banks, mobile money operators, switches and processors, payment terminal service providers, payment solution providers, super agents and other licensed operators [6]. Payment transaction data generated in Nigeria must be “stored and managed” in the country, in line with the Nigeria Data Protection Act 2023 [6].",
+    "The CBN’s FAQ of 4 November 2026 makes the scope wide: it covers backups, disaster-recovery sites, archives, logs and fraud-monitoring data, and it bars offshore processing as well as offshore backup [5]. Existing multi-year contracts get no exemption, and primary and backup sites should not be in the same city [5]. The FAQ still allows data to go abroad where card schemes, correspondent banks, SWIFT or remittance partners need it, and for chargebacks and fraud cases; foreign group companies may receive outputs, but the processing must happen in Nigeria [5]. Hosting providers must follow the national cloud rules under the National Sovereign Cloud Initiative [5].",
+    "Lawyers note that unlicensed fintechs are caught too, through their contracts with licensed partners [13]. PwC’s reading is that “location is not the same as localisation”: moving a server is not enough if control, access and support still sit abroad [6]."
+   ]
+  },
+  {
+   "h": "Where did payment data localisation come from?",
+   "p": [
+    "China was early. A People’s Bank of China notice of January 2011 requires personal financial information collected in China to be stored, processed and analysed in China and not sent abroad unless the law or the central bank allows it [32]; it took effect on 1 May 2011 [32]. Russia followed for security reasons: after Visa and Mastercard stopped processing for US-sanctioned Russian banks in March 2014, parliament required all domestic card transactions to go through a national processing system, with migration due by the end of March 2015, when the two networks carried 95% of Russian card payments [34]. The national processor was set up in June 2014, and because Mastercard agreed in 2015 to route its domestic transactions through it, Russian-issued cards kept working at home when the networks left in 2022 [35]. A separate law, 242-FZ, required Russian citizens’ personal data to be held in databases in Russia from 1 September 2015 [33].",
+    "India made payment localisation a template for regulators. On 6 April 2018 the Reserve Bank of India (RBI) told all payment system operators that the entire data on the payment systems they run must be “stored in a system only in India”, citing the need for “unfettered supervisory access”, and gave them until 15 October 2018 to report compliance [26]. FAQs in June 2019 softened the rule: processing abroad is allowed if the data returns to India within one business day or 24 hours and is deleted abroad [27]. Enforcement came three years later, when the RBI barred American Express and Diners Club from adding new domestic customers from 1 May 2021, and Mastercard from 22 July 2021 [28][29]; the bans were lifted after the firms complied, Mastercard’s on 16 June 2022 and American Express’s on 24 August 2022 [30][31].",
+    "Others chose narrower paths. Bank Indonesia’s 2017 National Payment Gateway rule requires switching companies to process domestic transactions on infrastructure owned in Indonesia and to be at least 80% Indonesian-owned [37], while the 2019 government regulation GR 71 limited general local-storage duties to public-sector operators [36]. Turkey’s payments law of 2013 and its 2021 central bank regulation include an obligation to keep data in the country [39][40]. Vietnam’s Decree 53, in force from 1 October 2022, lists credit card information among data that domestic firms must store locally, and lets the Ministry of Public Security order foreign firms to do the same [38].",
+    "Nigeria had moved in this direction before the CBN. NITDA’s Guidelines for Nigerian Content Development in ICT, in force from 2 August 2019, require ICT companies to host sovereign data in Nigeria [19], and section 41 of the Nigeria Data Protection Act 2023 restricts personal data transfers abroad unless safeguards such as adequacy, binding corporate rules or contract clauses apply [20]."
+   ]
+  },
+  {
+   "h": "What does the data show about the spread of localisation?",
+   "p": [
+    "Localisation rules have multiplied. ITIF counted 35 countries with data localisation measures in 2017 and 62 in 2021, and the number of measures rose from 67 to 144 [45]. The OECD’s 2022 mapping found 92 explicit measures in 39 countries, more than half adopted in the previous five years; two thirds combined a storage duty with a ban on transfers, and about 23% targeted finance, banking or payments [43]. By early 2023 the OECD counted 100 measures in 40 countries [44]. Outside the OECD, 83% of measures pair local storage with a transfer ban, the strictest form [43].",
+    "Nigeria’s rule lands on a large and fast-growing payment system. The NIBSS Instant Payment (NIP) system carried 11.2 billion transactions worth N1.07 quadrillion in 2024, against 9.7 billion and N600 trillion in 2023 [15], and the industry now handles more than 14 billion transactions a year [8][12]. NIBSS’s new National Payment Stack had processed more than N13 trillion in over 258 million transactions by 30 November 2026 [16]. Across Africa, instant payment systems carried 71.42 billion transactions worth $1.828 trillion in 2025 [17].",
+    "The hosting base is small by comparison. An EU-funded market brief estimates Nigeria’s commercial data centres at about 28 MW of live critical IT load in 2025, in around 15 facilities with about 70% occupancy, with some 45 MW under construction [18]. The same brief notes that only about 30% of generated electricity reaches end users, which makes diesel backup a large part of the cost [18]. Nigeria’s data protection commission told an October industry meeting that Africa hosts less than 1% of the world’s data centres [9]."
+   ]
+  },
+  {
+   "h": "How do other countries handle the same question?",
+   "p": [
+    "Three models stand out. The first is strict storage, as in China’s 2011 notice [32] and Nigeria’s rule [5]. The second is India’s “process abroad, store at home” rule, with a 24-hour return [27]. The third is the European Union’s “access, not location” approach: Regulation 2018/1807 prohibits data localisation requirements unless justified on public security grounds, required member states to repeal non-compliant rules by 30 May 2021, and guarantees that supervisors can obtain data held in another member state [41]. That last guarantee answers the RBI’s stated reason for localising, supervisory access [26], without forcing data onto local servers.",
+    "In Africa, rules differ widely. Kenya’s Data Protection (General) Regulations 2021 require data processed for the “strategic interest of the state”, such as civil registration, elections, public finance, basic education and primary health care, to run through a Kenyan data centre or keep at least one serving copy there; payments are not on the list [21]. Rwanda’s 2021 data protection law says personal data must be stored in Rwanda unless the regulator approves storage abroad [22]. South Africa went the other way: its 2021 draft proposed broad localisation, but the National Policy on Data and Cloud approved in March 2024 keeps only government data linked to national security in the country, and “no further data localisation requirements are imposed” [23]. Pakistan’s central bank lets banks place any workload with local cloud providers but approves material offshore workloads case by case [42].",
+    "At continental level the direction is towards open flows with exceptions. The African Union’s Data Policy Framework of July 2022 generally cautions against localisation and favours rules for specific categories of data [24]. The AfCFTA Protocol on Digital Trade, in its February 2024 text, says states shall allow cross-border data transfers and shall not require firms from other member states to locate computing facilities locally, subject to exceptions for legitimate public policy and essential security [25]. The protocol is not yet in force [25]."
+   ]
+  },
+  {
+   "h": "Is Nigeria ready?",
+   "p": [
+    "Not yet, on the regulator’s own numbers. A CBN and NITDA survey of 44 institutions, reported on 9 December, found that 59% said they were ready, but only 25% had executive approval and a budget, 23% had contracted local providers and 18% had started migrating [10]. As late as October the CBN insisted the date would not change [9], and after inspecting Lagos facilities run by Digital Realty, Equinix, 21st Century Technologies, MTN and others on 22 December, Rakiya Yusuf said: “It is not about the possibility of changing the date” [11]. Nine days later it changed [1].",
+    "The supply side says it is ready. Cloud and data-centre firms, including Nobus Cloud, Open Access Data Centres and Layer3, told the October meeting they could take the load [9], and the CBN judged local capacity sufficient after its inspections [11]. The doubts are about quality rather than floor space: fintech founders questioned the processing capacity of local facilities and the difficulty of disaster recovery when primary and backup sites must both be in Nigeria [8][5]. KPMG lists six gaps for operators to close: power and cooling resilience, security and compliance, capacity, disaster recovery, operations and skills [14]. The CBN’s own IT department warns that hidden dependencies, such as SMS gateways, fraud engines and monitoring tools run by vendors’ vendors, are where firms are most exposed [10]."
+   ]
+  },
+  {
+   "h": "What are the costs and benefits?",
+   "p": [
+    "The case for localisation rests on control. Regulators want to see and seize data without asking a foreign provider or court, as the RBI said in 2018 [26] and the CBN’s Alexander Akinsowon put it in December: “Trust is good, but control is better” [10]. Russia’s experience shows a resilience argument too: domestic processing kept local cards working when international networks withdrew [35]. Some authorities told the Financial Stability Board that localisation improves data security and transparency, and that its cost effect is unclear [47].",
+    "The economic evidence mostly points the other way. ECIPE estimated in 2014 that data localisation laws in force or proposed would cut GDP by 1.7% in Vietnam, 1.1% in China, 0.5% in Indonesia, 0.4% in the EU and 0.1% in India [46]. ITIF finds that one point more on its data restrictiveness index goes with 7% lower gross trade output, 2.9% lower productivity and 1.5% higher prices over five years [45]. Industry respondents told the FSB that localisation raises costs, can weaken fraud and money-laundering checks that depend on pooled data, and keeps smaller firms out [47]. The Center for Global Development calls localisation “a tax on the poor” and gives the example of the lender JUMO, which left a Rwanda partnership in 2018 because a Rwanda-only data set-up would have doubled the team needed [48]. ITIF, a US think tank close to the technology industry, calls Nigeria’s data transfer regime “digital mercantilism” [20]. The IMF has warned more broadly that divergent national data rules could fragment the global system and hurt smaller countries with smaller data pools most [50].",
+    "For Nigerian firms the immediate bill is migration. Daily Trust reported that moving a mid-sized fintech’s systems could cost tens of millions of naira [12], and Techpoint’s sources warned of downtime ranging from hours to weeks [8]. Those costs fall hardest on start-ups that built on global cloud platforms [8][13]."
+   ]
+  },
+  {
+   "h": "What happens next? Three scenarios",
+   "p": [
+    "Orderly migration (most likely if the interim dates hold): most institutions sign domestic contracts by 31 March [4], the largest banks and switches move first, and by October the CBN verifies compliance with few outages [1]. Local data-centre capacity grows as the 45 MW under construction comes online [18], helped by the government’s plan to become an anchor tenant when public bodies face their own localisation from late 2027 or 2028 [11].",
+    "Slippage: quarterly reports from April [4] show that smaller fintechs and foreign-owned processors are behind, and the CBN grants case-by-case relief or a second extension. This would keep the principle but weaken the bank’s credibility after two firm “no extension” messages [9][11].",
+    "Hard enforcement: the CBN follows India’s path and, from 1 October 2027 [1], restricts new customers for firms that have not complied, as the RBI did with card networks in 2021 [28][29]. This would bring compliance quickly but could cut services for users of the affected firms."
+   ]
+  },
+  {
+   "h": "GovTec’s assessment",
+   "p": [
+    "The extension was the right call, but it should be the last. A rule that covers backups, logs and fraud data [5] touches almost every system a payment firm runs, and the CBN’s own survey showed that fewer than a quarter of institutions had signed local contracts three weeks before the deadline [10]. Forcing a cut-over on 1 January would have risked outages in a system that carries billions of transactions a year [15]. Keeping the ban on new offshore arrangements [4] means the extra time is not a retreat.",
+    "What Nigeria needs now is clarity more than time. Three things would help: publishing the extension circular and interim milestones on the CBN website, so firms and the public can read the rules directly; publishing standards for domestic hosting, especially for disaster recovery in a country where power is unreliable [18]; and pairing localisation with agreements that let supervisors reach data held abroad when cross-border flows are allowed, the EU’s access model [41]. The AfCFTA digital trade protocol [25] and the AU framework [24] point towards open flows with exceptions; Nigeria’s rule fits the exception for essential interests, but if more African central banks copy it without the capacity behind it, the region’s payment systems risk fragmenting just as they start to link up."
+   ]
+  }
+ ],
+ "policy": {
+  "intro": "Nigeria’s rule sits on a growing stack of national and continental instruments.",
+  "rows": [
+   [
+    "NITDA Guidelines for Nigerian Content Development in ICT",
+    "2019 (in force 2 Aug 2019)",
+    "Require ICT companies to host sovereign data in Nigeria [19]",
+    "In force"
+   ],
+   [
+    "Nigeria Data Protection Act, section 41",
+    "2023",
+    "Restricts transfers of personal data abroad unless safeguards apply; fines up to N10 million or 2% of revenue [20]",
+    "In force"
+   ],
+   [
+    "CBN circular PSS/DIR/PUB/CIR/001/004, Item 2",
+    "15 Jun 2026",
+    "Payment transaction data generated in Nigeria must be stored and managed in Nigeria [6][7]",
+    "In force"
+   ],
+   [
+    "CBN Data Localisation FAQ",
+    "4 Nov 2026",
+    "Covers backups, DR, logs and fraud data; no offshore processing or backup; listed cross-border exceptions [5]",
+    "Guidance"
+   ],
+   [
+    "CBN circular PSS/DIR/PUB/CIR/001/005",
+    "31 Dec 2026",
+    "Moves the deadline to 30 Sep 2027; no new offshore arrangements from 1 Jan 2027 [1][4]",
+    "In force"
+   ],
+   [
+    "Kenya Data Protection (General) Regulations, reg. 26",
+    "2021",
+    "Local processing or a local serving copy for data of strategic state interest [21]",
+    "In force"
+   ],
+   [
+    "South Africa National Policy on Data and Cloud",
+    "2024",
+    "Only national-security government data must stay in the country [23]",
+    "Adopted"
+   ],
+   [
+    "AU Data Policy Framework",
+    "2022",
+    "Cautions against localisation; favours category-specific rules [24]",
+    "Adopted (guidance)"
+   ],
+   [
+    "AfCFTA Protocol on Digital Trade, Arts. 20 and 22",
+    "2024 text",
+    "Allow cross-border transfers; no local computing requirement, with exceptions [25]",
+    "Not yet in force"
+   ]
+  ]
+ },
+ "implementation": {
+  "intro": "The first milestones have passed; the hard part of the migration is still ahead.",
+  "rows": [
+   [
+    "Readiness survey of 44 institutions",
+    "Reported 9 Dec 2026",
+    "done",
+    "59% said ready, 23% had local contracts [10]"
+   ],
+   [
+    "Joint inspection of Lagos data centres",
+    "22 Dec 2026",
+    "done",
+    "CBN, NITDA and NIBSS judged local capacity sufficient [11]"
+   ],
+   [
+    "Ban on new offshore arrangements",
+    "From 1 Jan 2027",
+    "on track",
+    "In force under the extension circular [4]"
+   ],
+   [
+    "Board-approved localisation assessments",
+    "31 Jan 2027",
+    "not started",
+    "Reported milestone [4]"
+   ],
+   [
+    "Contracts with domestic providers",
+    "31 Mar 2027",
+    "not started",
+    "Reported milestone [4]"
+   ],
+   [
+    "Quarterly progress reports to the CBN",
+    "From Apr 2027",
+    "not started",
+    "Reported milestone [4]"
+   ],
+   [
+    "Offshore copies removed, foreign access ended",
+    "30 Sep 2027",
+    "not started",
+    "New deadline [1][4]"
+   ],
+   [
+    "Localisation for public institutions",
+    "Late 2027 or early 2028",
+    "unclear",
+    "Planned, with government as anchor tenant [11]"
+   ]
+  ]
+ },
+ "economics": {
+  "figures": [
+   {
+    "v": "N1.07 quadrillion",
+    "l": "value of NIBSS Instant Payments in 2024, up 79.6% on 2023",
+    "c": 15
+   },
+   {
+    "v": "$1.828 tn",
+    "l": "value of African instant payments in 2025 (71.42 billion transactions)",
+    "c": 17
+   },
+   {
+    "v": "~$45 m",
+    "l": "annual revenue of Nigeria’s commercial data-centre market (2025 estimate)",
+    "c": 18
+   },
+   {
+    "v": "Tens of millions of naira",
+    "l": "possible migration cost for a mid-sized fintech",
+    "c": 12
+   },
+   {
+    "v": "−7%",
+    "l": "gross trade output per point on ITIF’s data restrictiveness index, over five years",
+    "c": 45
+   }
+  ],
+  "p": [
+   "The sums at stake dwarf the hosting market that must absorb them. Nigeria’s instant payment system moved N1.07 quadrillion in 2024 [15], while the whole commercial data-centre market earns about $45 million a year [18]. That gap is the opportunity localisation is meant to create: guaranteed demand for local facilities, which the government plans to add to as an anchor tenant [11]. It is also the risk: if capacity, power and skills lag, costs rise for every firm at once [14][18].",
+   "Cost studies are mostly from bodies that favour open data flows and cover whole economies rather than payments [45][46][48], so they should be read as a warning, not a forecast for Nigeria. The FSB found regulators themselves divided on whether localisation raises costs [47]. The cleanest test will be Nigeria’s own: whether fees, outages or fraud losses rise after October 2027."
+  ]
+ },
+ "charts": [
+  {
+   "type": "group",
+   "title": "Data localisation has spread fast",
+   "sub": "Countries with data localisation measures and number of measures, ITIF count",
+   "fmt": "int",
+   "series": [
+    "Countries",
+    "Measures"
+   ],
+   "rows": [
+    [
+     "2017",
+     [
+      35,
+      67
+     ]
+    ],
+    [
+     "2021",
+     [
+      62,
+      144
+     ]
+    ]
+   ],
+   "c": [
+    45
+   ]
+  },
+  {
+   "type": "bar",
+   "title": "Nigeria’s instant payments keep growing",
+   "sub": "NIBSS Instant Payment transactions, billions",
+   "fmt": "dec",
+   "rows": [
+    [
+     "2023",
+     9.7,
+     ""
+    ],
+    [
+     "2024",
+     11.2,
+     "hl"
+    ]
+   ],
+   "c": [
+    15
+   ]
+  },
+  {
+   "type": "bar",
+   "title": "Estimated GDP loss from data localisation laws",
+   "sub": "Laws in force or proposed in 2014, % of GDP, ECIPE estimate",
+   "fmt": "dec",
+   "rows": [
+    [
+     "Vietnam",
+     1.7,
+     "hl"
+    ],
+    [
+     "China",
+     1.1,
+     ""
+    ],
+    [
+     "Indonesia",
+     0.5,
+     ""
+    ],
+    [
+     "EU",
+     0.4,
+     ""
+    ],
+    [
+     "India",
+     0.1,
+     ""
+    ]
+   ],
+   "c": [
+    46
+   ]
+  },
+  {
+   "type": "bar",
+   "title": "Nigeria’s data-centre capacity",
+   "sub": "Critical IT load, MW, 2025 estimates",
+   "fmt": "int",
+   "rows": [
+    [
+     "Live",
+     28,
+     "hl"
+    ],
+    [
+     "Under construction",
+     45,
+     ""
+    ],
+    [
+     "Full build of existing sites",
+     80,
+     ""
+    ]
+   ],
+   "c": [
+    18
+   ]
+  }
+ ],
+ "timeline": {
+  "title": "How payment data localisation spread",
+  "items": [
+   [
+    "Jan 2011",
+    "China’s central bank requires personal financial data to be stored and processed in China",
+    32
+   ],
+   [
+    "Jun 2013",
+    "Turkey’s payments law 6493 comes into force",
+    39
+   ],
+   [
+    "Mar 2014",
+    "Visa and Mastercard stop processing for sanctioned Russian banks; Russia orders domestic processing",
+    34
+   ],
+   [
+    "Sep 2015",
+    "Russia’s personal data localisation law 242-FZ applies",
+    33
+   ],
+   [
+    "2017",
+    "Bank Indonesia’s National Payment Gateway rule requires domestic processing on Indonesian-owned infrastructure",
+    37
+   ],
+   [
+    "6 Apr 2018",
+    "RBI orders all payment data stored only in India, compliance by 15 Oct 2018",
+    26
+   ],
+   [
+    "Nov 2018",
+    "EU regulation prohibits most data localisation requirements",
+    41
+   ],
+   [
+    "Jun 2019",
+    "RBI allows processing abroad if data returns within 24 hours",
+    27
+   ],
+   [
+    "Aug 2019",
+    "NITDA guidelines require sovereign data to be hosted in Nigeria",
+    19
+   ],
+   [
+    "Apr–Jul 2021",
+    "RBI bars American Express, Diners Club and Mastercard from adding new customers",
+    29
+   ],
+   [
+    "Dec 2021",
+    "Kenya’s data protection regulations require local copies of strategic state data",
+    21
+   ],
+   [
+    "Jun 2022",
+    "RBI lifts Mastercard restrictions after compliance",
+    30
+   ],
+   [
+    "Jul 2022",
+    "African Union Data Policy Framework cautions against localisation",
+    24
+   ],
+   [
+    "Oct 2022",
+    "Vietnam’s Decree 53 takes effect",
+    38
+   ],
+   [
+    "Mar 2024",
+    "South Africa’s final data and cloud policy drops broad localisation",
+    23
+   ],
+   [
+    "15 Jun 2026",
+    "CBN orders payment data stored and managed in Nigeria from 1 Jan 2027",
+    7
+   ],
+   [
+    "31 Dec 2026",
+    "CBN moves the deadline to 30 Sep 2027",
+    1
+   ],
+   [
+    "1 Oct 2027",
+    "CBN verification and sanctions begin",
+    1
+   ]
+  ]
+ },
+ "impact": [
+  {
+   "who": "Payment users",
+   "dir": "±",
+   "size": "Medium",
+   "text": "More supervisory control over data [10]; risk of outages during migration if it is rushed [8]."
+  },
+  {
+   "who": "Fintechs and start-ups",
+   "dir": "−",
+   "size": "High",
+   "text": "Migration costs of tens of millions of naira for mid-sized firms [12]; harder disaster recovery [8]."
+  },
+  {
+   "who": "Large banks and switches",
+   "dir": "±",
+   "size": "Medium",
+   "text": "Most able to absorb the cost; extra nine months reduces outage risk [1]."
+  },
+  {
+   "who": "Local data-centre and cloud firms",
+   "dir": "+",
+   "size": "High",
+   "text": "Guaranteed new demand on a market of about 28 MW live load [18]."
+  },
+  {
+   "who": "Foreign cloud providers and processors",
+   "dir": "−",
+   "size": "Medium",
+   "text": "No new offshore arrangements from 1 January [4]; must build or partner locally."
+  },
+  {
+   "who": "Central Bank of Nigeria",
+   "dir": "±",
+   "size": "Medium",
+   "text": "Gains direct access to data [10]; credibility tested after firm ‘no extension’ messages [9][11]."
+  },
+  {
+   "who": "Regional payment integration",
+   "dir": "−",
+   "size": "Low",
+   "text": "Strict local storage sits uneasily with AfCFTA commitments on data flows [25]."
+  }
+ ],
+ "voices": [
+  {
+   "who": "Michael Akuka, Director, Corporate Communications, Central Bank of Nigeria",
+   "group": "Government",
+   "stance": "support",
+   "view": "Institutions should use the extra time to finish migrating their systems without disrupting payment services.",
+   "c": 1
+  },
+  {
+   "who": "Rakiya Yusuf, Director, Payments System Supervision, Central Bank of Nigeria",
+   "group": "Government",
+   "stance": "support",
+   "view": "Before the extension, after inspecting Lagos data centres: “It is not about the possibility of changing the date.”",
+   "c": 11
+  },
+  {
+   "who": "Dr Alexander Akinsowon, Deputy Director, IT Department, Central Bank of Nigeria",
+   "group": "Government",
+   "stance": "support",
+   "view": "“Data localisation is not a ban on cloud computing or severing international connections.” “Trust is good, but control is better.”",
+   "c": 10
+  },
+  {
+   "who": "Kashifu Inuwa Abdullahi, Director-General, NITDA",
+   "group": "Government",
+   "stance": "support",
+   "view": "Financial information is sovereign data, but not all Nigerian data has to be stored in the country.",
+   "c": 11
+  },
+  {
+   "who": "Abidemi Asunmo, Chair, Committee of e-Business Industry Heads",
+   "group": "Industry",
+   "stance": "mixed",
+   "view": "“Your exposure sits with your vendors’ vendors.” Banks remain responsible even where a supplier holds the data.",
+   "c": 10
+  },
+  {
+   "who": "Adedapo Sobayo, co-founder and CTO, Rank",
+   "group": "Industry",
+   "stance": "concern",
+   "view": "There are data centres in Nigeria, but the problem is “the processing capacity of these data centres”.",
+   "c": 8
+  },
+  {
+   "who": "Musa Ganiyu, CEO, Payvessel",
+   "group": "Industry",
+   "stance": "concern",
+   "view": "“The main problem is going to be disaster recovery.”",
+   "c": 8
+  },
+  {
+   "who": "Temitope Osunrinde, Executive Director, Africa Hyperscalers",
+   "group": "Industry",
+   "stance": "mixed",
+   "view": "Called for clear guidelines, classification of workloads and coordinated regulation.",
+   "c": 9
+  },
+  {
+   "who": "David Medine, Center for Global Development",
+   "group": "Expert",
+   "stance": "concern",
+   "view": "“Localization is usually the wrong answer to legitimate data policy issues.”",
+   "c": 48
+  },
+  {
+   "who": "Rebeca Grynspan, Secretary-General, UNCTAD",
+   "group": "Development partner",
+   "stance": "mixed",
+   "view": "The world urgently needs a renewed focus on global digital and data governance; UNCTAD wants data to flow as freely as necessary and possible.",
+   "c": 49
+  }
+ ],
+ "world": {
+  "title": "How other countries treat payment and financial data",
+  "cols": [
+   "Country",
+   "Rule",
+   "Model",
+   "Lesson"
+  ],
+  "rows": [
+   [
+    "India",
+    "RBI circular of 6 Apr 2018; FAQs of Jun 2019 [26][27]",
+    "Store in India; process abroad only with 24-hour return [27]",
+    "Enforcement worked, but came three years after the deadline [28][29]"
+   ],
+   [
+    "China",
+    "PBoC notice of Jan 2011 [32]",
+    "Store, process and analyse in China [32]",
+    "The strictest model; ITIF counts 29 Chinese measures [45]"
+   ],
+   [
+    "Russia",
+    "National card processing from 2015; law 242-FZ [33][34]",
+    "Domestic processing system [34]",
+    "Kept domestic cards working when networks left in 2022 [35]"
+   ],
+   [
+    "Indonesia",
+    "National Payment Gateway rule 2017; GR 71/2019 [36][37]",
+    "Domestic switching on Indonesian-owned infrastructure [37]",
+    "Localise the switch, not every system [36]"
+   ],
+   [
+    "European Union",
+    "Regulation 2018/1807 [41]",
+    "Localisation prohibited; supervisors guaranteed access [41]",
+    "Access can replace location"
+   ],
+   [
+    "Kenya",
+    "Data Protection (General) Regulations 2021 [21]",
+    "Local copy for strategic state data; payments not listed [21]",
+    "Narrow, category-based rule"
+   ],
+   [
+    "South Africa",
+    "National Policy on Data and Cloud 2024 [23]",
+    "Only national-security government data kept local [23]",
+    "Pulled back from a broad 2021 draft [23]"
+   ],
+   [
+    "Pakistan",
+    "SBP cloud outsourcing framework 2023 [42]",
+    "Offshore material workloads need approval [42]",
+    "Approval instead of a ban"
+   ]
+  ]
+ },
+ "home": {
+  "title": "Inside Nigeria: who said what before the extension",
+  "cols": [
+   "Who",
+   "What was reported",
+   "Source date",
+   "Status"
+  ],
+  "rows": [
+   [
+    "CBN",
+    "“The compliance date hasn't changed. It's 1st of January, 2027.” [9]",
+    "Oct 2026",
+    "Superseded on 31 Dec [1]"
+   ],
+   [
+    "CBN and NITDA survey",
+    "59% of 44 institutions said they were ready; 18% had started migrating [10]",
+    "9 Dec 2026",
+    "Basis for the extension [1]"
+   ],
+   [
+    "CBN, NITDA and NIBSS",
+    "Inspected Digital Realty, Equinix, 21st Century and MTN facilities in Lagos [11]",
+    "23 Dec 2026",
+    "Local capacity judged sufficient [11]"
+   ],
+   [
+    "Data-centre and cloud firms",
+    "Nobus Cloud, Open Access Data Centres and Layer3 said they were ready [9]",
+    "Oct 2026",
+    "Contracts due 31 Mar 2027 [4]"
+   ],
+   [
+    "Fintech founders",
+    "Concerns over processing capacity, disaster recovery and downtime [8]",
+    "18 Jun 2026",
+    "Extra time granted [1]"
+   ],
+   [
+    "KPMG Nigeria",
+    "Six readiness gaps for data-centre operators [14]",
+    "Aug 2026",
+    "Open"
+   ],
+   [
+    "Government",
+    "Localisation for public institutions from late 2027 or 2028 [11]",
+    "23 Dec 2026",
+    "Planned"
+   ]
+  ]
+ },
+ "watch": [
+  "Whether the CBN publishes the 31 December extension circular and its interim milestones on its own website [1][4].",
+  "How many institutions file board-approved localisation assessments by 31 January 2027 [4].",
+  "Domestic hosting contracts due by 31 March 2027, and whether local data-centre capacity under construction comes online [4][18].",
+  "The first quarterly progress reports from April 2027, and any case-by-case relief [4].",
+  "Outages or fee increases during migration, especially at smaller fintechs [8][12].",
+  "Whether other African central banks copy the rule, and how it fits AfCFTA digital trade commitments [25].",
+  "The localisation timetable for Nigerian public institutions, expected from late 2027 or 2028 [11]."
+ ],
+ "sources": [
+  [
+   "CBN extends banks, fintechs data localisation deadline by nine months",
+   "The Guardian (Nigeria), 1 Jan 2027",
+   "https://guardian.ng/news/cbn-extends-banks-fintechs-data-localisation-deadline-by-nine-months/"
+  ],
+  [
+   "CBN grants conditional extension of data localisation deadline to September 30",
+   "Tribune Online, 1 Jan 2027",
+   "https://tribuneonlineng.com/cbn-grants-conditional-extension-of-data-localisation-deadline-to-september-30/"
+  ],
+  [
+   "CBN extends payment data localisation deadline to Sept 2027",
+   "Channels Television, 1 Jan 2027",
+   "https://www.channelstv.com/2027/01/01/cbn-extends-payment-data-localisation-deadline-to-sept-2027/"
+  ],
+  [
+   "CBN extends data localisation deadline to September 2027",
+   "Techeconomy, Jan 2027",
+   "https://techeconomy.ng/cbn-extends-data-localisation-deadline-september-2027"
+  ],
+  [
+   "Frequently asked questions on data localisation (updated 4 Nov 2026)",
+   "Central Bank of Nigeria, 4 Nov 2026",
+   "https://www.cbn.gov.ng/Out/2026/CCD/FAQ%20Data%20Localisation%20Updated%2004-11-2026.pdf"
+  ],
+  [
+   "CBN data localisation and market structure rules",
+   "PwC Nigeria, 2026",
+   "https://www.pwc.com/ng/en/assets/pdf/cbn-data-localisation-and-market-structure-rules.pdf"
+  ],
+  [
+   "Localise payment data, CBN tells fintechs",
+   "Techpoint Africa, 16 Jun 2026",
+   "https://techpoint.africa/news/localise-payment-data-cbn-tells-fintechs/"
+  ],
+  [
+   "CBN data localisation push raises concerns",
+   "Techpoint Africa, 18 Jun 2026",
+   "https://techpoint.africa/insight/cbn-data-localisation-push-raises-concerns/"
+  ],
+  [
+   "CBN insists on data localisation, says no extension in January 2027 deadline",
+   "ThisDay, 8 Oct 2026",
+   "https://www.thisdaylive.com/2026/10/08/cbn-insists-on-data-localisation-says-no-extension-in-january-2027-deadline/"
+  ],
+  [
+   "CBN warns banks over offshore vendors, says January 2027 data localisation deadline stands",
+   "Nairametrics, 9 Dec 2026",
+   "https://nairametrics.com/2026/12/09/cbn-warns-banks-over-offshore-vendors-says-january-2027-data-localisation-deadline-stands/"
+  ],
+  [
+   "Regulators assess local data centres ahead of 2027 payment data deadline",
+   "The Guardian (Nigeria), 23 Dec 2026",
+   "https://guardian.ng/news/regulators-assess-local-data-centres-ahead-of-2027-payment-data-deadline/"
+  ],
+  [
+   "2027 deadline: Financial institutions face high-stakes cloud migration",
+   "Daily Trust, 27 Aug 2026",
+   "https://dailytrust.com/?p=1945261"
+  ],
+  [
+   "CBN’s data localisation mandate: what Nigerian fintechs need to know",
+   "Mondaq (Tope Adebayo LP), 8 Jul 2026",
+   "https://www.mondaq.com/cbns-data-localisation-mandate-what-nigerian-fintechs-need-to-know/1813412"
+  ],
+  [
+   "CBN’s Data Localisation Directive",
+   "KPMG Nigeria, Aug 2026",
+   "https://assets.kpmg.com/content/dam/kpmgsites/ng/pdf/2026/08/CBN%E2%80%99s%20Data%20Localisation%20Directive.pdf.coredownload.inline.pdf"
+  ],
+  [
+   "E-payment transactions in Nigeria hit all-time high of N1.07 quadrillion in 2024",
+   "Nairametrics (NIBSS data), 29 Jan 2025",
+   "https://nairametrics.com/2025/01/29/e-payment-transactions-in-nigeria-hit-all-time-high-of-n1-07-quadrillion-in-2024"
+  ],
+  [
+   "NIBSS National Payment Stack processes N13trn in 258m transactions",
+   "ThisDay, 4 Dec 2026",
+   "https://www.thisdaylive.com/2026/12/04/nibss-national-payment-stack-processes-n13trn-in-258m-transactions/"
+  ],
+  [
+   "Africa’s instant payment transactions surge to $1.8 trillion in 2025 as Nigeria retains continental lead",
+   "Innovation Village (AfricaNenda SIIPS 2026), 19 Nov 2026",
+   "https://innovation-village.com/africas-instant-payment-transactions-surge-to-1-8-trillion-in-2025-as-nigeria-retains-continental-lead/"
+  ],
+  [
+   "Data Center Market Briefs: Nigeria 2026",
+   "Xalam Analytics for the EU D4D Hub Digital Investment Facility, Jan 2026",
+   "https://cms.d4dhub.eu/assets/Initiatives/Data-Governance-in-Africa/Digital-Investment-Facility/Data-Center-Market-Briefs-Nigeria-2026.pdf"
+  ],
+  [
+   "Data localisation requirement in NITDA’s Guidelines for Nigerian Content Development in ICT",
+   "Digital Policy Alert",
+   "https://digitalpolicyalert.org/change/13259-data-localisation-requirement-in-national-information-technology-development-agencys-guidelines-for-nigerian-content-development-in-information-and-communication-technology"
+  ],
+  [
+   "Nigeria’s Cross-Border Data Transfer Regulation",
+   "ITIF, 9 Jun 2025 (updated 5 Feb 2026)",
+   "https://itif.org/publications/2025/06/09/nigeria-cross-border-data-transfer-regulation/"
+  ],
+  [
+   "The Data Protection (General) Regulations, 2021 (Legal Notice No. 263)",
+   "Office of the Data Protection Commissioner, Kenya",
+   "https://www.odpc.go.ke/wp-content/uploads/2024/03/THE-DATA-PROTECTION-GENERAL-REGULATIONS-2021-1.pdf"
+  ],
+  [
+   "Law No. 058/2021 relating to the protection of personal data and privacy",
+   "Digital Policy Alert",
+   "https://digitalpolicyalert.org/event/24866-implemented-law-no-0582021-relating-to-the-protection-of-personal-data-and-privacy-including-business-registration-requirements"
+  ],
+  [
+   "South Africa: the National Policy on Data and Cloud, some highlights",
+   "Bowmans, 18 Jul 2024",
+   "https://bowmanslaw.com/insights/south-africa-the-national-policy-on-data-and-cloud-some-highlights/"
+  ],
+  [
+   "The African Union’s Data Policy Framework: context, key takeaways and implications",
+   "Future of Privacy Forum, 29 Mar 2023",
+   "https://fpf.org/blog/the-african-unions-data-policy-framework-context-key-takeaways-and-implications-for-data-protection-on-the-continent/"
+  ],
+  [
+   "Protocol to the Agreement Establishing the AfCFTA on Digital Trade (text as of 18 Feb 2024)",
+   "GhaLII",
+   "https://ghalii.org/akn/aa-au/act/protocol/2024/free_trade_area_on_digital_trade/eng@2024-02-18"
+  ],
+  [
+   "Storage of Payment System Data (RBI/2017-18/153)",
+   "Reserve Bank of India, 6 Apr 2018",
+   "https://website.rbi.org.in/web/rbi/-/notifications/storage-of-payment-system-data-11244"
+  ],
+  [
+   "FAQs on Storage of Payment System Data",
+   "Reserve Bank of India, 26 Jun 2019",
+   "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=130"
+  ],
+  [
+   "RBI takes supervisory action on card networks American Express Banking Corp. and Diners Club International Ltd",
+   "Reserve Bank of India, 23 Apr 2021",
+   "https://website.rbi.org.in/web/rbi/-/press-releases/rbi-takes-supervisory-action-on-card-networks-american-express-banking-corp.-and-diners-club-international-ltd-51471"
+  ],
+  [
+   "Reserve Bank of India takes supervisory action on Mastercard Asia/Pacific Pte. Ltd.",
+   "Reserve Bank of India, 14 Jul 2021",
+   "https://website.rbi.org.in/ta/web/rbi/-/press-releases/reserve-bank-of-india-takes-supervisory-action-on-mastercard-asia-pacific-pte.-ltd.-51895"
+  ],
+  [
+   "RBI lifts business restrictions on Mastercard Asia/Pacific Pte. Ltd.",
+   "Reserve Bank of India, 16 Jun 2022",
+   "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=53877"
+  ],
+  [
+   "RBI lifts business restrictions imposed on American Express Banking Corp",
+   "Business Standard, 24 Aug 2022",
+   "https://www.business-standard.com/amp/article/finance/rbi-lifts-business-restrictions-imposed-on-american-express-banking-corp-122082401129_1.html"
+  ],
+  [
+   "Notice of the People’s Bank of China on protecting personal financial information (Yin Fa (2011) No. 17)",
+   "State Council Gazette, China, Jan 2011",
+   "https://www.gov.cn/gongbao/content/2011/content_1918924.htm"
+  ],
+  [
+   "Deadline for compliance with Russian localization law set for September 1, 2015",
+   "Hunton & Williams Privacy and Cybersecurity Law Blog, 2 Jan 2015",
+   "https://www.hunton.com/privacy-and-cybersecurity-law-blog/2015/01/02/deadline-for-compliance-with-russian-localization-law-set-for-september-1-2015/"
+  ],
+  [
+   "BOFIT Weekly 19/2015",
+   "Bank of Finland Institute for Emerging Economies, 8 May 2015",
+   "https://bofit.fi/en/monitoring/weekly/2015/vw201519_2"
+  ],
+  [
+   "Russia credit card transactions: NSPK and Mir",
+   "Fortune, 1 Apr 2022",
+   "https://fortune.com/2022/04/01/russia-credit-card-transactions-nspk-mir/"
+  ],
+  [
+   "Cross-border data transfers: an Indonesian law update",
+   "Herbert Smith Freehills, May 2021",
+   "https://www.hsfkramer.com/notes/indonesia/2021-05/cross-border-data-transfers-an-indonesian-law-update"
+  ],
+  [
+   "FAQ on Bank Indonesia Regulation 19/8/PBI/2017 on the National Payment Gateway",
+   "Bank Indonesia, 2017",
+   "https://www.bi.go.id/en/publikasi/peraturan/Documents/FAQ_PBI_190817.pdf"
+  ],
+  [
+   "Vietnam issues new guidance on data localisation requirement",
+   "Allens, 25 Aug 2022",
+   "https://www.allens.com.au/insights-news/insights/2022/08/Vietnam-issues-new-guidance-on-data-localisation-requirement/"
+  ],
+  [
+   "Annual Report 2013: Law on Payment and Securities Settlement Systems",
+   "Central Bank of the Republic of Türkiye, 2014",
+   "https://www3.tcmb.gov.tr/yillikrapor/2013/en/m-2-4-5.php"
+  ],
+  [
+   "Turkey’s central bank adopts new secondary legislation on payment services and e-money",
+   "CMS, Dec 2021",
+   "https://cms.law/en/tur/legal-updates/turkey-s-central-bank-adopts-new-secondary-legislation-on-payment-services-and-e-money"
+  ],
+  [
+   "Regulation (EU) 2018/1807 on a framework for the free flow of non-personal data",
+   "Official Journal of the European Union, 28 Nov 2018",
+   "https://eur-lex.europa.eu/eli/reg/2018/1807/oj/eng"
+  ],
+  [
+   "SBP issues framework on outsourcing to CSPs",
+   "Business Recorder, 17 Jan 2023",
+   "https://www.brecorder.com/news/40220652/sbp-issues-framework-on-outsourcing-to-csps"
+  ],
+  [
+   "A preliminary mapping of data localisation measures",
+   "OECD Trade Policy Papers, 13 Jun 2022",
+   "https://one.oecd.org/document/TAD/TC/WP(2022)2/FINAL/en/pdf"
+  ],
+  [
+   "The nature, evolution and potential implications of data localisation measures",
+   "OECD, Nov 2023",
+   "https://search.oecd.org/science/the-nature-evolution-and-potential-implications-of-data-localisation-measures-179f718a-en.htm"
+  ],
+  [
+   "How barriers to cross-border data flows are spreading globally, what they cost, and how to address them",
+   "ITIF, 19 Jul 2021",
+   "https://itif.org/publications/2021/07/19/how-barriers-cross-border-data-flows-are-spreading-globally-what-they-cost/"
+  ],
+  [
+   "The costs of data localisation: a friendly fire on economic recovery",
+   "ECIPE, May 2014",
+   "https://ecipe.org/publications/dataloc"
+  ],
+  [
+   "Stocktake of international data standards relevant to cross-border payments",
+   "Financial Stability Board, 25 Sep 2023",
+   "https://fsb.org/uploads/P250923.pdf"
+  ],
+  [
+   "Data localization: a ‘tax’ on the poor (Working Paper 674)",
+   "Center for Global Development, Jan 2024",
+   "https://www.cgdev.org/sites/default/files/data-localization-tax-poor.pdf"
+  ],
+  [
+   "UNCTAD calls on countries to make digital data flow for the benefit of all",
+   "UNCTAD, 29 Sep 2021",
+   "https://unctad.org/press-material/unctad-calls-countries-make-digital-data-flow-benefit-all"
+  ],
+  [
+   "Needed: a global approach to data in the digital age",
+   "IMF Blog, 26 Oct 2021",
+   "https://www.imf.org/en/blogs/articles/2021/10/26/needed-a-global-approach-to-data-in-the-digital-age"
+  ]
+ ],
+ "related": [
+  "n373",
+  "n363",
+  "n350"
+ ]
+},
+{
  "id": "a10",
  "theme": "cyb",
  "sector": "Fintech & payments",
