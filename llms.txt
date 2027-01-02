@@ -2,7 +2,7 @@
 
 > Global news and intelligence on e-governance, digital public infrastructure (digital ID, digital payments, data exchange, civil registration), AI governance, cybersecurity and the digitalisation of sectors (fintech and payments, health, education, agriculture, social protection, telecom, trade, energy). Every item is written from original sources (governments, central banks, regulators, UN agencies, the World Bank, expert bodies and major media) and links to them. Free for everyone; content in English, with French, Spanish and Arabic versions of recent news.
 
-Updated 1 Jan 2027. 378 news items, 10 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 126 upcoming events and 133 open grants, fellowships and jobs.
+Updated 2 Jan 2027. 378 news items, 11 in-depth analyses, 51 full country profiles and pages for all 193 UN member states, 130 upcoming events and 138 open grants, fellowships and jobs.
 
 ## Main sections
 - [News](https://govtec.org/news/): daily news, newest first
@@ -19,6 +19,7 @@ Updated 1 Jan 2027. 378 news items, 10 in-depth analyses, 51 full country profil
 - [RSS feed](https://govtec.org/feed.xml)
 
 ## Latest analysis
+- [Keeping payment data at home: what Nigeria’s nine-month reprieve says about data localisation in finance](https://govtec.org/analysis/a11/) (2 Jan 2027): On 31 December 2026, one day before the deadline, the Central Bank of Nigeria gave banks, fintechs and payment firms until 30 September 2027 to move Nigerian payment data onto servers in Nigeria, after a readiness check…
 - [Switched off for safety: what Bangladesh’s digital banking freeze says about cyber resilience in South Asian finance](https://govtec.org/analysis/a10/) (26 Dec 2026): In the week before Christmas, at least 34 Bangladeshi banks shut or limited internet banking, apps and wallet links after a wave of cyberattacks, and the central bank told them not to reopen fully until the national…
 - [No number, no treatment? What Nepal’s health insurance rule says about making national ID the key to public services](https://govtec.org/analysis/a9/) (19 Dec 2026): Since 16 December, people insured under Nepal’s public health programme must give a national ID number, and those who come back a second time without it get emergency care only. Two days later came reports of the full…
 - [Public money goes digital: what Europe’s digital euro deal means, and what the world’s other experiments teach](https://govtec.org/analysis/a8/) (12 Dec 2026): After three and a half years of negotiation, the EU agreed on 10 December to create a digital euro: free for people, usable offline, capped at a few thousand euros per wallet and backed by a guarantee that shops must…
